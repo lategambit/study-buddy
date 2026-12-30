@@ -1,0 +1,76 @@
+{
+  "slug": "beispiel-heft-ordnen",
+  "title": "Ordnung im Heft",
+  "author": "Study Buddy",
+  "accentColor": "#0ea5e9",
+  "tagline": "So findest du alles wieder.",
+  "kind": "book",
+  "lessons": [
+    {
+      "id": "l1",
+      "title": "Seiten, die du wiederfindest",
+      "cards": [
+        {
+          "type": "binary",
+          "question": "Du suchst den Eintrag von letzter Woche. Was hilft mehr?",
+          "options": [
+            "Jede Seite hat Datum und Überschrift",
+            "Alles steht fortlaufend ohne Titel"
+          ],
+          "answer": 0,
+          "explanation": "Mit Datum und Überschrift findest du Seiten schnell."
+        },
+        {
+          "type": "idea",
+          "text": "Beginne jeden Eintrag gleich: Datum, Überschrift, dann der Inhalt. Lass etwas Platz für Nachträge.",
+          "icon": "📓"
+        },
+        {
+          "type": "sort",
+          "prompt": "Ordne den Aufbau einer Heftseite.",
+          "items": [
+            "Datum und Überschrift",
+            "Inhalt",
+            "Kurzer Merksatz"
+          ],
+          "explanation": "Oben findest du die Orientierung, unten das Wichtigste in Kürze."
+        },
+        {
+          "type": "classify",
+          "prompt": "Wohin gehört das?",
+          "buckets": [
+            "Ins Heft",
+            "Nicht ins Heft"
+          ],
+          "items": [
+            {
+              "text": "Eigene Skizze zum Thema",
+              "bucket": 0
+            },
+            {
+              "text": "Alter Kassenzettel",
+              "bucket": 1
+            },
+            {
+              "text": "Berichtigte Hausaufgabe",
+              "bucket": 0
+            },
+            {
+              "text": "Kaugummipapier",
+              "bucket": 1
+            }
+          ],
+          "explanation": "Ins Heft kommt, was du zum Lernen wieder brauchst."
+        },
+        {
+          "type": "recap",
+          "points": [
+            "Jeder Eintrag bekommt Datum und Überschrift.",
+            "Lass Platz für Nachträge.",
+            "Ein Merksatz fasst die Seite zusammen."
+          ]
+        }
+      ]
+    }
+  ]
+}

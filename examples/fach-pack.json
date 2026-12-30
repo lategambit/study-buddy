@@ -1,0 +1,254 @@
+{
+  "subject": "geografie",
+  "name": "Geographie",
+  "emoji": "🌍",
+  "hasSchulaufgaben": false,
+  "topics": [
+    {
+      "id": "vulkane",
+      "name": "Vulkane & Platten"
+    }
+  ],
+  "path": {
+    "units": [
+      {
+        "id": "u1",
+        "title": "Bewegte Erde",
+        "lessons": [
+          {
+            "id": "u1l1",
+            "title": "Platten und Vulkane",
+            "topic": "vulkane",
+            "cards": [
+              {
+                "type": "predict",
+                "question": "Warum gibt es auf Island so viele Vulkane?",
+                "options": [
+                  "Dort driften zwei Platten auseinander",
+                  "Dort ist es besonders kalt",
+                  "Dort ist das Meer besonders tief"
+                ],
+                "answer": 0,
+                "reveal": "Island liegt auf dem Mittelatlantischen Rücken. Dort entfernen sich Platten, und Magma steigt auf. Zusätzlich liegt ein Hotspot darunter."
+              },
+              {
+                "type": "idea",
+                "text": "Die äußere feste Hülle der Erde heißt Lithosphäre. Sie ist in Platten zerteilt, die sich langsam bewegen.",
+                "icon": "🌍"
+              },
+              {
+                "type": "idea",
+                "text": "Die Platten wandern nur wenige Zentimeter pro Jahr. Über Millionen Jahre werden daraus große Strecken.",
+                "icon": "🐌"
+              },
+              {
+                "type": "binary",
+                "question": "Wie heißt geschmolzenes Gestein, solange es noch unter der Erdoberfläche ist?",
+                "options": [
+                  "Magma",
+                  "Lava"
+                ],
+                "answer": 0,
+                "explanation": "Unter der Erde heißt es Magma. Tritt es aus, spricht man von Lava."
+              },
+              {
+                "type": "idea",
+                "text": "An Plattengrenzen gibt es drei Bewegungen: auseinander, aufeinander zu oder seitlich aneinander vorbei.",
+                "icon": "↔️"
+              },
+              {
+                "type": "classify",
+                "prompt": "Welche Bewegung passt?",
+                "buckets": [
+                  "Auseinander",
+                  "Aufeinander zu",
+                  "Aneinander vorbei"
+                ],
+                "items": [
+                  {
+                    "text": "Mittelatlantischer Rücken",
+                    "bucket": 0
+                  },
+                  {
+                    "text": "Anden",
+                    "bucket": 1
+                  },
+                  {
+                    "text": "San-Andreas-Verwerfung",
+                    "bucket": 2
+                  },
+                  {
+                    "text": "Himalaya",
+                    "bucket": 1
+                  }
+                ],
+                "explanation": "Rücken: Platten trennen sich. Anden und Himalaya: Platten stoßen zusammen. San Andreas: Sie gleiten vorbei."
+              },
+              {
+                "type": "idea",
+                "text": "Trifft eine ozeanische Platte auf eine kontinentale, taucht die schwerere ozeanische ab. Das heißt Subduktion.",
+                "icon": "⬇️"
+              },
+              {
+                "type": "sort",
+                "prompt": "Wie entsteht ein Vulkan an einer Subduktionszone?",
+                "items": [
+                  "Ozeanische Platte taucht ab",
+                  "In der Tiefe wird Wasser aus der Platte frei",
+                  "Gestein darüber schmilzt teilweise",
+                  "Magma steigt auf",
+                  "Ein Vulkan bricht aus"
+                ],
+                "explanation": "Das Wasser senkt die Schmelztemperatur des Gesteins darüber. So entsteht Magma."
+              },
+              {
+                "type": "quiz",
+                "question": "Wo sind trotz starker Erdbeben kaum Vulkane zu erwarten?",
+                "options": [
+                  "Wo Platten seitlich aneinander vorbeigleiten",
+                  "Wo eine Platte abtaucht",
+                  "Wo Platten auseinanderdriften"
+                ],
+                "answer": 0,
+                "explanation": "Beim seitlichen Vorbeigleiten entsteht normalerweise kaum Magma."
+              },
+              {
+                "type": "idea",
+                "text": "Dünnflüssige Lava fließt weit und baut flache Schildvulkane. Zähe Lava und lockeres Material bauen steile Schichtvulkane.",
+                "icon": "🌋"
+              },
+              {
+                "type": "classify",
+                "prompt": "Schildvulkan oder Schichtvulkan?",
+                "buckets": [
+                  "Schildvulkan",
+                  "Schichtvulkan"
+                ],
+                "items": [
+                  {
+                    "text": "Flache, breite Form",
+                    "bucket": 0
+                  },
+                  {
+                    "text": "Steiler Kegel",
+                    "bucket": 1
+                  },
+                  {
+                    "text": "Oft explosive Ausbrüche",
+                    "bucket": 1
+                  },
+                  {
+                    "text": "Mauna Loa auf Hawaii",
+                    "bucket": 0
+                  }
+                ],
+                "explanation": "Zähes, gasreiches Magma staut Druck auf. Dünnflüssiges lässt Gase leichter entweichen."
+              },
+              {
+                "type": "example",
+                "text": "Eine Platte schafft 3 cm pro Jahr. In 1 Million Jahren sind das 3 000 000 cm, also 30 km.",
+                "icon": "📏"
+              },
+              {
+                "type": "quiz",
+                "question": "Hawaii liegt mitten auf der Pazifischen Platte. Wie erklärt man die Vulkane dort?",
+                "options": [
+                  "Durch einen Hotspot",
+                  "Durch eine Subduktionszone",
+                  "Durch eine Grenze mit seitlicher Bewegung"
+                ],
+                "answer": 0,
+                "explanation": "Ein Hotspot ist eine ortsfeste Stelle mit Aufschmelzung tief unter der Platte. Die Platte wandert darüber hinweg."
+              },
+              {
+                "type": "fillgap",
+                "text": "Das Abtauchen einer Platte unter eine andere heißt ___.",
+                "chips": [
+                  "Subduktion",
+                  "Erosion",
+                  "Kondensation"
+                ],
+                "answer": 0
+              },
+              {
+                "type": "recap",
+                "points": [
+                  "Die Lithosphäre besteht aus beweglichen Platten.",
+                  "Vulkane häufen sich an vielen Plattengrenzen und über Hotspots.",
+                  "Dünnflüssig baut flach, zäh baut steil."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "geo-c1",
+      "topic": "vulkane",
+      "type": "classic",
+      "front": "Was ist der Unterschied zwischen Magma und Lava?",
+      "back": "Magma ist Gesteinsschmelze unter der Erde. Lava ist ausgetretenes Magma an der Oberfläche."
+    },
+    {
+      "id": "geo-c2",
+      "topic": "vulkane",
+      "type": "cloze",
+      "cloze": "Taucht eine Platte unter eine andere ab, nennt man das {{Subduktion}}.",
+      "hint": "Fachwort mit S"
+    },
+    {
+      "id": "geo-c3",
+      "topic": "vulkane",
+      "type": "cloze",
+      "cloze": "Dünnflüssige Lava baut flache {{Schildvulkane}}."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "geo-q1",
+      "topic": "vulkane",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Was passiert am Mittelatlantischen Rücken?",
+      "options": [
+        "Platten driften auseinander",
+        "Eine Platte taucht unter einen Kontinent ab",
+        "Zwei Kontinente stoßen zusammen",
+        "Die Platten stehen still"
+      ],
+      "answer": 0,
+      "explanation": "Am Rücken entfernen sich die Platten voneinander. Magma steigt auf und bildet neuen Meeresboden."
+    },
+    {
+      "id": "geo-q2",
+      "topic": "vulkane",
+      "type": "number",
+      "difficulty": 2,
+      "question": "Eine Platte bewegt sich gleichmäßig 4 cm pro Jahr. Wie viele Kilometer sind das in 2,5 Millionen Jahren? Gib eine ganze Zahl in km an.",
+      "answer": 100,
+      "tolerance": 0,
+      "explanation": "4 cm · 2 500 000 = 10 000 000 cm. 1 km = 100 000 cm. 10 000 000 : 100 000 = 100 km."
+    }
+  ],
+  "drills": [
+    {
+      "id": "geo-d1",
+      "topic": "vulkane",
+      "title": "Wie lange dauert das Auseinanderdriften?",
+      "question": "Zwei Platten entfernen sich gleichmäßig um 1,8 cm pro Jahr voneinander. Nach wie vielen Jahren ist der Abstand um 45 km gewachsen?",
+      "steps": [
+        "Rechne 45 km in Zentimeter um: 4 500 000 cm.",
+        "Teile die Strecke durch den Weg pro Jahr: 4 500 000 : 1,8.",
+        "Schreib das Ergebnis mit Einheit und einem Antwortsatz auf."
+      ],
+      "result": "2 500 000 Jahre",
+      "tips": [
+        "1 km = 100 000 cm"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

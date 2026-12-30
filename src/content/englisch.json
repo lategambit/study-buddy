@@ -1,0 +1,1756 @@
+{
+ "subject": "englisch",
+ "name": "Englisch",
+ "emoji": "🇬🇧",
+ "active": true,
+ "hasSchulaufgaben": true,
+ "topics": [
+  {
+   "id": "conditionals",
+   "name": "Conditionals"
+  },
+  {
+   "id": "reported",
+   "name": "Reported Speech"
+  },
+  {
+   "id": "passive",
+   "name": "Passive Voice"
+  },
+  {
+   "id": "participles",
+   "name": "Participle Clauses"
+  },
+  {
+   "id": "linking",
+   "name": "Linking Words"
+  },
+  {
+   "id": "vocabulary",
+   "name": "Words in Context"
+  },
+  {
+   "id": "writing",
+   "name": "Writing a Paragraph"
+  }
+ ],
+ "path": {
+  "units": [
+   {
+    "id": "u1",
+    "title": "Ifs and Reports",
+    "lessons": [
+     {
+      "id": "u1l1",
+      "title": "If this, then what?",
+      "topic": "conditionals",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Deine Freundin sagt: „If I had a boat, I would live on it.“ Hat sie ein Boot?",
+        "options": [
+         "Nein, sie stellt es sich nur vor",
+         "Ja, und sie wohnt darauf",
+         "Das lässt sich nicht sagen"
+        ],
+        "answer": 0,
+        "reveal": "had steht hier nicht für die Vergangenheit. Es zeigt: Das ist nur gedacht. Sie hat kein Boot."
+       },
+       {
+        "type": "idea",
+        "text": "Ein Conditional ist ein Bedingungssatz. Er hat zwei Teile: den if-Satz (Bedingung) und den Hauptsatz (Folge).",
+        "icon": "🔀"
+       },
+       {
+        "type": "idea",
+        "text": "Zero Conditional: Das passiert immer so. In beiden Teilen steht das Simple Present.\nIf you freeze water, it expands.",
+        "icon": "❄️"
+       },
+       {
+        "type": "example",
+        "text": "First Conditional: echt möglich in der Zukunft.\nIf the bus is late, I will walk.\nif + Simple Present, Hauptsatz mit will + Grundform.",
+        "icon": "🚌"
+       },
+       {
+        "type": "binary",
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+         "If it rains tonight, we will stay in.",
+         "If it will rain tonight, we will stay in."
+        ],
+        "answer": 0,
+        "explanation": "Im if-Satz steht kein will, auch wenn du die Zukunft meinst."
+       },
+       {
+        "type": "fillgap",
+        "text": "If my phone ___ flat, I will borrow your charger.",
+        "chips": [
+         "will go",
+         "goes",
+         "would go"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "Second Conditional: unwahrscheinlich oder nur gedacht, jetzt oder später.\nif + Simple Past, Hauptsatz mit would + Grundform.",
+        "icon": "💭"
+       },
+       {
+        "type": "example",
+        "text": "If I had more shelves, I would unpack these boxes.\nIn Wahrheit fehlen die Regale. Die Vergangenheitsform schafft Abstand zur Wirklichkeit.",
+        "icon": "📦"
+       },
+       {
+        "type": "quiz",
+        "question": "If I ___ a cat, I would call it Biscuit. (Du hast keine.)",
+        "options": [
+         "had",
+         "have",
+         "would have",
+         "will have"
+        ],
+        "answer": 0,
+        "explanation": "Nur gedacht: Second Conditional. Im if-Satz steht das Simple Past."
+       },
+       {
+        "type": "idea",
+        "text": "Third Conditional: zu spät, die Vergangenheit ist vorbei.\nif + Past Perfect (had + 3. Form), Hauptsatz mit would have + 3. Form.",
+        "icon": "⏳"
+       },
+       {
+        "type": "example",
+        "text": "If we had left at seven, we would have caught the ferry.\nWirklichkeit: Wir sind zu spät los und haben die Fähre verpasst.",
+        "icon": "⛴️"
+       },
+       {
+        "type": "steps",
+        "intro": "Du hast den Kuchen vergessen, er ist verbrannt. Baue den Satz dazu.",
+        "steps": [
+         {
+          "prompt": "Wann war das?",
+          "options": [
+           "Vorbei",
+           "Noch offen"
+          ],
+          "answer": 0,
+          "explanation": "Der Kuchen ist schon verbrannt: Third Conditional."
+         },
+         {
+          "prompt": "If I ___ the timer, …",
+          "options": [
+           "set",
+           "had set",
+           "would have set"
+          ],
+          "answer": 1,
+          "explanation": "Im if-Satz steht das Past Perfect."
+         },
+         {
+          "prompt": "… the cake ___.",
+          "options": [
+           "would not burn",
+           "had not burnt",
+           "would not have burnt"
+          ],
+          "answer": 2,
+          "explanation": "Die Folge: would have + 3. Form, hier mit not."
+         }
+        ],
+        "outro": "If I had set the timer, the cake would not have burnt."
+       },
+       {
+        "type": "classify",
+        "prompt": "Real möglich oder nur gedacht?",
+        "buckets": [
+         "real",
+         "irreal"
+        ],
+        "items": [
+         {
+          "text": "If you heat butter, it melts.",
+          "bucket": 0
+         },
+         {
+          "text": "If I were taller, I would reach that shelf.",
+          "bucket": 1
+         },
+         {
+          "text": "If she calls, I will tell her.",
+          "bucket": 0
+         },
+         {
+          "text": "If he had asked, I would have helped.",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Present im if-Satz: real. Past oder Past Perfect im if-Satz: nur gedacht."
+       },
+       {
+        "type": "binary",
+        "question": "Typischer Fehler: Welcher Satz stimmt?",
+        "options": [
+         "If I would have known, I would have come.",
+         "If I had known, I would have come."
+        ],
+        "answer": 1,
+        "explanation": "would have gehört in den Hauptsatz. Im if-Satz steht had + 3. Form."
+       },
+       {
+        "type": "idea",
+        "text": "Steht der if-Satz vorne, trennt ein Komma die Teile. Steht er hinten, brauchst du keins.\nI will walk if the bus is late.",
+        "icon": "✏️"
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Zero: if + Present, Present. First: if + Present, will.",
+         "Second: if + Past, would. Third: if + Past Perfect, would have.",
+         "In den if-Satz kommt bei diesen Mustern kein will oder would."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u1l2",
+      "title": "She said that …",
+      "topic": "reported",
+      "cards": [
+       {
+        "type": "example",
+        "text": "Am Montag sagt Sam: „I am tired.“\nSpäter erzählst du: Sam said that he was tired.",
+        "icon": "💬"
+       },
+       {
+        "type": "idea",
+        "text": "Reported Speech (indirekte Rede) gibt wieder, was jemand gesagt hat. Steht das Verb davor in der Vergangenheit (said), rutscht die Zeit meist einen Schritt zurück. Das heißt Backshift.",
+        "icon": "⏪"
+       },
+       {
+        "type": "idea",
+        "text": "am/is → was\nSimple Present → Simple Past\nSimple Past und Present Perfect → Past Perfect\nwill → would\ncan → could",
+        "icon": "🔁"
+       },
+       {
+        "type": "fillgap",
+        "text": "„I will text you.“ → Ava said she ___ text me.",
+        "chips": [
+         "is",
+         "would",
+         "did"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "classify",
+        "prompt": "Wohin rutscht das Verb bei Backshift?",
+        "buckets": [
+         "Simple Past",
+         "Past Perfect",
+         "would/could"
+        ],
+        "items": [
+         {
+          "text": "„I like olives.“",
+          "bucket": 0
+         },
+         {
+          "text": "„I have lost my key.“",
+          "bucket": 1
+         },
+         {
+          "text": "„I will help.“",
+          "bucket": 2
+         },
+         {
+          "text": "„We missed the train.“",
+          "bucket": 1
+         },
+         {
+          "text": "„I can swim.“",
+          "bucket": 2
+         }
+        ],
+        "explanation": "Present → Past. Past und Present Perfect → Past Perfect. will → would, can → could."
+       },
+       {
+        "type": "idea",
+        "text": "say steht oft ohne Person: He said that …\ntell braucht eine Person: He told me that …",
+        "icon": "🗣️"
+       },
+       {
+        "type": "binary",
+        "question": "Was ist richtig?",
+        "options": [
+         "She told that she was busy.",
+         "She told me that she was busy."
+        ],
+        "answer": 1,
+        "explanation": "tell braucht hier eine Person."
+       },
+       {
+        "type": "idea",
+        "text": "Zeit- und Ortswörter passen sich an, wenn du später und woanders berichtest:\ntonight → that night\nhere → there\nyesterday → the day before\ntoday → that day",
+        "icon": "🗓️"
+       },
+       {
+        "type": "quiz",
+        "question": "Letzte Woche sagte Ben: „I will call tomorrow.“ Wie berichtest du das heute?",
+        "options": [
+         "Ben said he would call the next day.",
+         "Ben said he will call tomorrow.",
+         "Ben said he would call the day before.",
+         "Ben told he would call the next day."
+        ],
+        "answer": 0,
+        "explanation": "will → would, tomorrow → the next day. told ohne Person geht nicht."
+       },
+       {
+        "type": "idea",
+        "text": "Fragen: Wortstellung wie im Aussagesatz, ohne do/does/did und ohne Fragezeichen.\nMit Fragewort: She asked what I needed.\nOhne Fragewort: He asked if (oder whether) I was ready.",
+        "icon": "❓"
+       },
+       {
+        "type": "sort",
+        "prompt": "Bilde den Satz zu: „Where is the station?“",
+        "items": [
+         "He",
+         "asked",
+         "me",
+         "where",
+         "the station",
+         "was."
+        ],
+        "explanation": "Nach dem Fragewort kommt zuerst das Subjekt, dann das Verb."
+       },
+       {
+        "type": "fillgap",
+        "text": "„Do you play chess?“ → Mia asked me ___ I played chess.",
+        "chips": [
+         "do",
+         "that",
+         "if"
+        ],
+        "answer": 2
+       },
+       {
+        "type": "idea",
+        "text": "Aufforderungen: tell oder ask + Person + to + Grundform.\n„Close the window.“ → She told me to close the window.\nVerneint: not to.\nHe asked us not to shout.",
+        "icon": "👉"
+       },
+       {
+        "type": "binary",
+        "question": "„Don’t touch the paint!“ Was passt?",
+        "options": [
+         "He told me not to touch the paint.",
+         "He told me to don’t touch the paint."
+        ],
+        "answer": 0,
+        "explanation": "Verneinte Aufforderung: not to + Grundform."
+       },
+       {
+        "type": "idea",
+        "text": "Kein Backshift nötig, wenn das Verb davor im Present steht (She says …). Bei Dingen, die immer noch gelten, darf die Zeit bleiben:\nHe said that the Moon goes around the Earth.",
+        "icon": "🌙"
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Nach said meist eine Zeitstufe zurück.",
+         "Fragen ohne do und mit normaler Wortstellung. Ja/Nein-Fragen mit if.",
+         "Aufforderungen: told/asked + Person + (not) to.",
+         "Present davor oder immer gültig: Die Zeit darf bleiben."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "u2",
+    "title": "Shift the Focus",
+    "lessons": [
+     {
+      "id": "u2l1",
+      "title": "Who did it? Who cares?",
+      "topic": "passive",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Du öffnest den Kühlschrank, deine Lasagne ist weg. Welchen Satz rufst du eher?",
+        "options": [
+         "My lasagne has been eaten!",
+         "Somebody has eaten my lasagne!",
+         "Beide passen, aber mit anderem Blickpunkt"
+        ],
+        "answer": 2,
+        "reveal": "Der erste Satz (Passive) schaut auf die Lasagne. Der zweite (Active) schaut auf den Täter. Richtig sind beide."
+       },
+       {
+        "type": "idea",
+        "text": "Passive Voice (Passiv): Das, womit etwas passiert, wird zum Subjekt.\nBildung: Form von be + Past Participle (3. Form des Verbs).",
+        "icon": "🔄"
+       },
+       {
+        "type": "example",
+        "text": "Active: The baker sells the rolls.\nPassive: The rolls are sold.\nThe rolls rückt nach vorn, der Bäcker kann wegfallen.",
+        "icon": "🥐"
+       },
+       {
+        "type": "idea",
+        "text": "Die Zeit steckt nur in be:\nis sold (Present)\nwas sold (Past)\nhas been sold (Present Perfect)\nwill be sold (will-Future)",
+        "icon": "🕰️"
+       },
+       {
+        "type": "fillgap",
+        "text": "The museum ___ built in 1962.",
+        "chips": [
+         "was",
+         "is",
+         "has"
+        ],
+        "answer": 0
+       },
+       {
+        "type": "idea",
+        "text": "Verlaufsform: be + being + 3. Form.\nThe lift is being repaired. (gerade jetzt)\nThe road was being repaired. (damals im Verlauf)",
+        "icon": "🛠️"
+       },
+       {
+        "type": "binary",
+        "question": "Gerade jetzt streicht jemand die Tür. Was passt?",
+        "options": [
+         "The door is painted.",
+         "The door is being painted."
+        ],
+        "answer": 1,
+        "explanation": "is being painted: Die Handlung läuft. is painted beschreibt eher einen Zustand oder eine Regel."
+       },
+       {
+        "type": "idea",
+        "text": "Mit Modalverben (can, must, should): Modalverb + be + 3. Form.\nThe form must be signed.",
+        "icon": "📝"
+       },
+       {
+        "type": "sort",
+        "prompt": "Bilde den Passivsatz.",
+        "items": [
+         "The results",
+         "will",
+         "be",
+         "published",
+         "on Friday."
+        ],
+        "explanation": "Subjekt, will, be, 3. Form, dann die Zeitangabe."
+       },
+       {
+        "type": "steps",
+        "intro": "Forme um: Someone has cleaned the windows.",
+        "steps": [
+         {
+          "prompt": "Was wird Subjekt?",
+          "options": [
+           "someone",
+           "the windows"
+          ],
+          "answer": 1,
+          "explanation": "Mit den Fenstern passiert etwas."
+         },
+         {
+          "prompt": "Welche Form von be brauchst du?",
+          "options": [
+           "have been",
+           "were being",
+           "has been"
+          ],
+          "answer": 0,
+          "explanation": "Present Perfect, und windows ist Plural."
+         },
+         {
+          "prompt": "Welche Form hat clean jetzt?",
+          "options": [
+           "cleaning",
+           "cleaned",
+           "clean"
+          ],
+          "answer": 1,
+          "explanation": "Past Participle: cleaned."
+         }
+        ],
+        "outro": "The windows have been cleaned."
+       },
+       {
+        "type": "idea",
+        "text": "by-agent nennt, wer etwas tut. Nimm ihn nur, wenn die Info wichtig oder neu ist.\nThe song was written by my neighbour.",
+        "icon": "🎵"
+       },
+       {
+        "type": "classify",
+        "prompt": "by-agent behalten oder weglassen?",
+        "buckets": [
+         "behalten",
+         "weglassen"
+        ],
+        "items": [
+         {
+          "text": "The cake was baked by my grandad.",
+          "bucket": 0
+         },
+         {
+          "text": "My car was towed by someone.",
+          "bucket": 1
+         },
+         {
+          "text": "The goal was scored by the youngest player.",
+          "bucket": 0
+         },
+         {
+          "text": "English is spoken here by people.",
+          "bucket": 1
+         }
+        ],
+        "explanation": "by someone oder by people sagt nichts Neues. Ein bestimmter Urheber ist eine echte Info."
+       },
+       {
+        "type": "idea",
+        "text": "Wirkung: Passiv klingt sachlich. Du findest es oft in Berichten, Anleitungen und Nachrichten. Es kann auch verschweigen, wer verantwortlich ist.",
+        "icon": "📰"
+       },
+       {
+        "type": "binary",
+        "question": "„Mistakes were made.“ Was erfährst du nicht?",
+        "options": [
+         "wer die Fehler gemacht hat",
+         "dass Fehler passiert sind"
+        ],
+        "answer": 0,
+        "explanation": "Ohne by-agent bleibt offen, wer verantwortlich ist."
+       },
+       {
+        "type": "quiz",
+        "question": "Welcher Satz ist korrektes Passiv?",
+        "options": [
+         "The parcel was delivered yesterday.",
+         "The parcel was deliver yesterday.",
+         "The parcel delivered was yesterday.",
+         "The parcel has delivered yesterday."
+        ],
+        "answer": 0,
+        "explanation": "Passiv im Simple Past: was + 3. Form (delivered)."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Passive = be + Past Participle.",
+         "Die Zeit zeigt sich an be.",
+         "by-agent nur, wenn er etwas Wichtiges verrät.",
+         "Passiv lenkt den Blick auf das Geschehen."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u2l2",
+      "title": "Say it shorter",
+      "topic": "participles",
+      "cards": [
+       {
+        "type": "example",
+        "text": "Lang: The man who is waving at us is my coach.\nKurz: The man waving at us is my coach.",
+        "icon": "👋"
+       },
+       {
+        "type": "idea",
+        "text": "Participle Clause: ein verkürzter Nebensatz mit Partizip. Du sparst Relativpronomen oder Bindewort und Subjekt.",
+        "icon": "✂️"
+       },
+       {
+        "type": "idea",
+        "text": "-ing (Present Participle) steht für Aktiv:\npeople who live here → people living here\n-ed oder 3. Form (Past Participle) steht für Passiv:\na photo which was taken in May → a photo taken in May",
+        "icon": "⚖️"
+       },
+       {
+        "type": "fillgap",
+        "text": "The girl ___ the red helmet is my cousin.",
+        "chips": [
+         "worn",
+         "wearing",
+         "wears"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "binary",
+        "question": "„The letter which was sent on Monday“ wird zu …",
+        "options": [
+         "the letter sending on Monday",
+         "the letter sent on Monday"
+        ],
+        "answer": 1,
+        "explanation": "Der Brief wird geschickt, also Passiv: Past Participle."
+       },
+       {
+        "type": "classify",
+        "prompt": "Welches Partizip brauchst du?",
+        "buckets": [
+         "-ing (aktiv)",
+         "3. Form (passiv)"
+        ],
+        "items": [
+         {
+          "text": "the dog that barks all night",
+          "bucket": 0
+         },
+         {
+          "text": "the bridge that was closed",
+          "bucket": 1
+         },
+         {
+          "text": "students who study abroad",
+          "bucket": 0
+         },
+         {
+          "text": "a film which was made in Peru",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Tut das Nomen selbst etwas: -ing. Passiert etwas mit ihm: 3. Form."
+       },
+       {
+        "type": "idea",
+        "text": "Auch Nebensätze kannst du kürzen, etwa mit Grund oder Zeit:\nBecause she felt cold, she shut the window. → Feeling cold, she shut the window.",
+        "icon": "🧥"
+       },
+       {
+        "type": "idea",
+        "text": "Wichtigste Regel: Beide Satzteile brauchen dasselbe Subjekt. Bei -ing tut es die Handlung selbst, bei der 3. Form passiert etwas mit ihm.",
+        "icon": "🎯"
+       },
+       {
+        "type": "predict",
+        "question": "„Walking home, the rain soaked me.“ Wer läuft nach diesem Satzbau heim?",
+        "options": [
+         "der Regen",
+         "ich",
+         "niemand"
+        ],
+        "answer": 0,
+        "reveal": "Grammatisch gehört walking zum Subjekt the rain. Richtig: Walking home, I got soaked by the rain."
+       },
+       {
+        "type": "binary",
+        "question": "Welcher Satz ist sauber gebaut?",
+        "options": [
+         "Opening the box, I found two old keys.",
+         "Opening the box, two old keys appeared."
+        ],
+        "answer": 0,
+        "explanation": "Ich öffne die Kiste, also muss I das Subjekt sein."
+       },
+       {
+        "type": "idea",
+        "text": "War eine Handlung vorher abgeschlossen, nimm having + 3. Form:\nHaving finished the dishes, he sat down.",
+        "icon": "✅"
+       },
+       {
+        "type": "sort",
+        "prompt": "Bilde den Satz: Erst gegessen, dann gegangen.",
+        "items": [
+         "Having",
+         "eaten",
+         "her lunch,",
+         "she",
+         "left."
+        ],
+        "explanation": "having + 3. Form zeigt: Das Essen war schon vorbei."
+       },
+       {
+        "type": "idea",
+        "text": "Nach when und while kann das Partizip stehen:\nBe careful when crossing the street.\nI burnt my hand while making toast.",
+        "icon": "🚦"
+       },
+       {
+        "type": "quiz",
+        "question": "Kürze: „Because he didn’t know the way, he asked a driver.“",
+        "options": [
+         "Not knowing the way, he asked a driver.",
+         "Knowing not the way, he asked a driver.",
+         "Not known the way, he asked a driver.",
+         "Not knowing the way, a driver was asked."
+        ],
+        "answer": 0,
+        "explanation": "not steht vor dem Partizip, und he bleibt Subjekt des Hauptsatzes."
+       },
+       {
+        "type": "example",
+        "text": "Built from old bricks, the wall looks much older than it is.\n= Because it is built from old bricks, …",
+        "icon": "🧱"
+       },
+       {
+        "type": "recap",
+        "points": [
+         "-ing für Aktiv, 3. Form für Passiv.",
+         "Beide Satzteile haben dasselbe Subjekt.",
+         "having + 3. Form: vorher abgeschlossen.",
+         "Verneinung: not vor dem Partizip."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "u3",
+    "title": "Build Your Text",
+    "lessons": [
+     {
+      "id": "u3l1",
+      "title": "Glue for sentences",
+      "topic": "linking",
+      "cards": [
+       {
+        "type": "binary",
+        "question": "„I studied the map carefully. I still got lost.“ Welches Wort verbindet die Sätze?",
+        "options": [
+         "but",
+         "so"
+        ],
+        "answer": 0,
+        "explanation": "Trotz Karte verlaufen: Das ist ein Gegensatz. so würde eine Folge ausdrücken."
+       },
+       {
+        "type": "idea",
+        "text": "Linking Words (Verbindungswörter) zeigen, wie zwei Gedanken zusammenhängen: Gegensatz, Folge, Ergänzung oder Grund.",
+        "icon": "🔗"
+       },
+       {
+        "type": "idea",
+        "text": "Gegensatz: but, although, however, despite, whereas.\nFolge: so, therefore, as a result.\nErgänzung: and, also, moreover, in addition.\nGrund: because, since, because of, due to.",
+        "icon": "🗂️"
+       },
+       {
+        "type": "classify",
+        "prompt": "Was drückt das Wort aus?",
+        "buckets": [
+         "Gegensatz",
+         "Folge",
+         "Grund"
+        ],
+        "items": [
+         {
+          "text": "whereas",
+          "bucket": 0
+         },
+         {
+          "text": "therefore",
+          "bucket": 1
+         },
+         {
+          "text": "due to",
+          "bucket": 2
+         },
+         {
+          "text": "however",
+          "bucket": 0
+         },
+         {
+          "text": "as a result",
+          "bucket": 1
+         },
+         {
+          "text": "because",
+          "bucket": 2
+         }
+        ],
+        "explanation": "whereas und however stellen gegenüber, therefore und as a result zeigen die Folge, because und due to den Grund."
+       },
+       {
+        "type": "idea",
+        "text": "although und because leiten einen ganzen Satz ein: Subjekt + Verb.\nAlthough it was late, we kept talking.",
+        "icon": "🧩"
+       },
+       {
+        "type": "idea",
+        "text": "despite, because of und due to brauchen ein Nomen oder eine -ing-Form:\nDespite the noise, I slept.\nDespite feeling ill, she came.",
+        "icon": "🧱"
+       },
+       {
+        "type": "fillgap",
+        "text": "___ the heavy traffic, we arrived on time.",
+        "chips": [
+         "Although",
+         "Despite",
+         "However"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "binary",
+        "question": "Welcher Satz stimmt?",
+        "options": [
+         "The match was cancelled because of the pitch was flooded.",
+         "The match was cancelled because the pitch was flooded."
+        ],
+        "answer": 1,
+        "explanation": "Es folgt ein ganzer Satz, also because ohne of."
+       },
+       {
+        "type": "idea",
+        "text": "however, therefore und moreover verbinden zwei Sätze nur mit Punkt oder Semikolon davor. Danach kommt ein Komma.\nThe shoes were cheap. However, they hurt.",
+        "icon": "⛔"
+       },
+       {
+        "type": "quiz",
+        "question": "Welche Zeichensetzung ist richtig?",
+        "options": [
+         "It was raining. Therefore, we took the bus.",
+         "It was raining, therefore we took the bus.",
+         "It was raining therefore, we took the bus.",
+         "It was raining. Therefore we, took the bus."
+        ],
+        "answer": 0,
+        "explanation": "therefore kann zwei Hauptsätze nicht mit bloßem Komma verbinden. Punkt davor, Komma danach."
+       },
+       {
+        "type": "sort",
+        "prompt": "Ordne den Satz.",
+        "items": [
+         "Although",
+         "the soup",
+         "looked odd,",
+         "it",
+         "tasted",
+         "great."
+        ],
+        "explanation": "Nach Although kommt Subjekt + Verb, dann das Komma und der Hauptsatz."
+       },
+       {
+        "type": "idea",
+        "text": "Für „auch“ nimmst du am Satzende too oder as well. Am Satzanfang nimm In addition oder Moreover.",
+        "icon": "➕"
+       },
+       {
+        "type": "example",
+        "text": "The flat is small. In addition, it has no balcony.\nTherefore, we are still looking. However, the rent is low.",
+        "icon": "🏠"
+       },
+       {
+        "type": "predict",
+        "question": "„He is very shy. ___, he loves acting.“ Was passt in die Lücke?",
+        "options": [
+         "Therefore",
+         "However",
+         "Moreover"
+        ],
+        "answer": 1,
+        "reveal": "Schüchtern und trotzdem gern auf der Bühne: ein Gegensatz."
+       },
+       {
+        "type": "fillgap",
+        "text": "I stayed at home ___ I had a sore throat.",
+        "chips": [
+         "because",
+         "because of",
+         "therefore"
+        ],
+        "answer": 0
+       },
+       {
+        "type": "recap",
+        "points": [
+         "although/because + ganzer Satz.",
+         "despite/because of + Nomen oder -ing.",
+         "however/therefore: Punkt davor, Komma danach."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u3l2",
+      "title": "Paragraphs that work",
+      "topic": "writing",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Jemand schreibt: „School gardens are good. I like them. The end.“ Was fehlt am meisten?",
+        "options": [
+         "längere Wörter",
+         "ein Beleg und eine Erklärung",
+         "mehr Ausrufezeichen"
+        ],
+        "answer": 1,
+        "reveal": "Eine Meinung allein überzeugt nicht. Die Leser wollen wissen, woran man das sieht und warum es zählt."
+       },
+       {
+        "type": "idea",
+        "text": "PEEL ist ein Bauplan für einen Absatz: Point, Evidence, Explanation, Link. Die vier Blöcke stehen in dieser Reihenfolge.",
+        "visual": "peel-bloecke"
+       },
+       {
+        "type": "idea",
+        "text": "Point: dein Hauptgedanke in einem Satz. Ein Absatz hat nur einen Point.",
+        "icon": "📌"
+       },
+       {
+        "type": "idea",
+        "text": "Evidence: ein Beleg, etwa ein Beispiel, eine Beobachtung oder eine Stelle aus dem Text.",
+        "icon": "🔍"
+       },
+       {
+        "type": "quiz",
+        "question": "Welcher Satz ist ein guter Point?",
+        "options": [
+         "A shared garden helps neighbours get to know each other.",
+         "For example, two families swap seeds there.",
+         "This shows how trust can grow.",
+         "There are many things to say."
+        ],
+        "answer": 0,
+        "explanation": "Der Point nennt eine klare Behauptung. Die anderen sind Beleg, Erklärung oder leer."
+       },
+       {
+        "type": "idea",
+        "text": "Explanation: Erkläre, warum der Beleg deinen Point stützt. Wiederhole den Beleg nicht nur.",
+        "icon": "💡"
+       },
+       {
+        "type": "idea",
+        "text": "Link: Der letzte Satz führt zurück zur Frage oder weiter zum nächsten Absatz.",
+        "icon": "↩️"
+       },
+       {
+        "type": "sort",
+        "prompt": "Bringe den Absatz in PEEL-Reihenfolge.",
+        "items": [
+         "Cycling to work can improve your day.",
+         "For instance, I passed a heron by the canal this morning.",
+         "Small moments like this help you feel calm before work starts.",
+         "So the bike is more than just a way to get there."
+        ],
+        "explanation": "Behauptung, Beispiel, Erklärung, Rückbezug."
+       },
+       {
+        "type": "classify",
+        "prompt": "Welcher Baustein ist das?",
+        "buckets": [
+         "Evidence",
+         "Explanation"
+        ],
+        "items": [
+         {
+          "text": "In the text, Omar checks the door three times.",
+          "bucket": 0
+         },
+         {
+          "text": "This suggests that he is nervous.",
+          "bucket": 1
+         },
+         {
+          "text": "For example, the café opens at six.",
+          "bucket": 0
+         },
+         {
+          "text": "This matters because night workers need breakfast too.",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Evidence zeigt, was da ist. Explanation sagt, was es bedeutet."
+       },
+       {
+        "type": "idea",
+        "text": "Nützliche Satzanfänge:\nOne reason is that …\nFor example, …\nThis shows that …\nFor this reason, …",
+        "icon": "🧰"
+       },
+       {
+        "type": "binary",
+        "question": "Du willst deinen Beleg erklären. Was passt?",
+        "options": [
+         "This shows that …",
+         "For example, …"
+        ],
+        "answer": 0,
+        "explanation": "For example leitet einen Beleg ein. This shows that deutet ihn."
+       },
+       {
+        "type": "example",
+        "text": "Mini-Text: Every evening, Ruta leaves a lamp on in her shop window. She closed the shop months ago.",
+        "icon": "🕯️"
+       },
+       {
+        "type": "example",
+        "text": "P: Ruta has not let go of her shop.\nE: She still lights the window every evening.\nE: This suggests that the place still matters to her.\nL: The lamp stands for her hope.",
+        "icon": "🧱"
+       },
+       {
+        "type": "fillgap",
+        "text": "Schreibe sachlich: ___ that the lamp is important to her.",
+        "chips": [
+         "It is like, obvious",
+         "This suggests",
+         "I dunno but"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "binary",
+        "question": "Welcher Ton passt in einen Analyse-Absatz?",
+        "options": [
+         "The writer doesn’t really do much, lol.",
+         "The writer does not explain why the shop closed."
+        ],
+        "answer": 1,
+        "explanation": "Schreibe vollständig und sachlich, ohne Chat-Sprache."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Ein Absatz, ein Point.",
+         "Evidence zeigt, Explanation deutet.",
+         "Der Link führt zur Frage zurück."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "flashcards": [
+  {
+   "id": "en-c1",
+   "topic": "conditionals",
+   "type": "classic",
+   "front": "Wann nimmst du das Zero Conditional?",
+   "back": "Wenn etwas immer so passiert: if + Simple Present, Simple Present."
+  },
+  {
+   "id": "en-c2",
+   "topic": "conditionals",
+   "type": "cloze",
+   "cloze": "If the shop {{is}} still open, I will get some bread.",
+   "back": "First Conditional: Present im if-Satz.",
+   "hint": "be"
+  },
+  {
+   "id": "en-c3",
+   "topic": "conditionals",
+   "type": "cloze",
+   "cloze": "If I {{knew}} her number, I would ring her.",
+   "back": "Second Conditional: Simple Past im if-Satz.",
+   "hint": "know"
+  },
+  {
+   "id": "en-c4",
+   "topic": "conditionals",
+   "type": "cloze",
+   "cloze": "If they {{had booked}} earlier, they would have got seats.",
+   "back": "Third Conditional: Past Perfect im if-Satz.",
+   "hint": "book"
+  },
+  {
+   "id": "en-c5",
+   "topic": "conditionals",
+   "type": "cloze",
+   "cloze": "If you had told me, I {{would have waited}}.",
+   "back": "Folge im Third Conditional.",
+   "hint": "wait"
+  },
+  {
+   "id": "en-c6",
+   "topic": "conditionals",
+   "type": "classic",
+   "front": "Real oder irreal: Woran erkennst du den Unterschied?",
+   "back": "Real: Present im if-Satz. Irreal (nur gedacht oder vorbei): Past oder Past Perfect."
+  },
+  {
+   "id": "en-c7",
+   "topic": "reported",
+   "type": "classic",
+   "front": "Was bedeutet Backshift?",
+   "back": "Nach einem Verb wie said rutscht die Zeit in der indirekten Rede meist eine Stufe zurück."
+  },
+  {
+   "id": "en-c8",
+   "topic": "reported",
+   "type": "cloze",
+   "cloze": "„I am cooking.“ → He said he {{was}} cooking.",
+   "back": "am → was"
+  },
+  {
+   "id": "en-c9",
+   "topic": "reported",
+   "type": "cloze",
+   "cloze": "„We can stay.“ → They said they {{could}} stay.",
+   "back": "can → could"
+  },
+  {
+   "id": "en-c10",
+   "topic": "reported",
+   "type": "cloze",
+   "cloze": "yesterday → {{the day before}}",
+   "back": "Auch möglich: the previous day.",
+   "hint": "Zeitangabe beim späteren Berichten"
+  },
+  {
+   "id": "en-c11",
+   "topic": "reported",
+   "type": "cloze",
+   "cloze": "„Are you hungry?“ → She asked me {{if}} I was hungry.",
+   "back": "whether ist auch richtig."
+  },
+  {
+   "id": "en-c12",
+   "topic": "reported",
+   "type": "classic",
+   "front": "Wie berichtest du „Please sit down.“?",
+   "back": "He asked me to sit down. (asked + Person + to + Grundform)"
+  },
+  {
+   "id": "en-c13",
+   "topic": "passive",
+   "type": "classic",
+   "front": "Wie bildest du das Passiv?",
+   "back": "Form von be + Past Participle (3. Form)."
+  },
+  {
+   "id": "en-c14",
+   "topic": "passive",
+   "type": "cloze",
+   "cloze": "The bins {{are emptied}} every Tuesday.",
+   "back": "Passiv im Simple Present, Plural.",
+   "hint": "empty"
+  },
+  {
+   "id": "en-c15",
+   "topic": "passive",
+   "type": "cloze",
+   "cloze": "The tickets have already {{been}} sold.",
+   "back": "Present Perfect Passive: have/has been + 3. Form."
+  },
+  {
+   "id": "en-c16",
+   "topic": "passive",
+   "type": "cloze",
+   "cloze": "This bottle can {{be}} refilled.",
+   "back": "Modalverb + be + 3. Form"
+  },
+  {
+   "id": "en-c17",
+   "topic": "passive",
+   "type": "classic",
+   "front": "Wann nennst du den by-agent?",
+   "back": "Nur wenn wichtig oder neu ist, wer handelt. „by someone“ lässt du weg."
+  },
+  {
+   "id": "en-c18",
+   "topic": "participles",
+   "type": "cloze",
+   "cloze": "The woman {{sitting}} next to me was humming.",
+   "back": "= who was sitting",
+   "hint": "sit"
+  },
+  {
+   "id": "en-c19",
+   "topic": "participles",
+   "type": "cloze",
+   "cloze": "The bike {{found}} in the river belongs to Jo.",
+   "back": "= which was found",
+   "hint": "find"
+  },
+  {
+   "id": "en-c20",
+   "topic": "participles",
+   "type": "cloze",
+   "cloze": "{{Having}} locked the door, she went to bed.",
+   "back": "Erst abgeschlossen, dann ins Bett."
+  },
+  {
+   "id": "en-c21",
+   "topic": "participles",
+   "type": "classic",
+   "front": "Was muss bei „Seeing the time, …“ gelten?",
+   "back": "Das Subjekt des Hauptsatzes ist auch die Person, die die Zeit sieht."
+  },
+  {
+   "id": "en-c22",
+   "topic": "participles",
+   "type": "classic",
+   "front": "Kürze: people who work at night",
+   "back": "people working at night"
+  },
+  {
+   "id": "en-c23",
+   "topic": "linking",
+   "type": "cloze",
+   "cloze": "{{Although}} he was tired, he finished the puzzle.",
+   "back": "Gegensatz + ganzer Satz",
+   "hint": "obwohl"
+  },
+  {
+   "id": "en-c24",
+   "topic": "linking",
+   "type": "cloze",
+   "cloze": "{{Despite}} the cold, we ate outside.",
+   "back": "Gegensatz + Nomen",
+   "hint": "trotz, ein Wort"
+  },
+  {
+   "id": "en-c25",
+   "topic": "linking",
+   "type": "cloze",
+   "cloze": "The train was late {{because of}} a fallen tree.",
+   "back": "Grund + Nomen",
+   "hint": "wegen, zwei Wörter"
+  },
+  {
+   "id": "en-c26",
+   "topic": "linking",
+   "type": "classic",
+   "front": "Zeichensetzung bei however am Satzanfang?",
+   "back": "Davor Punkt oder Semikolon, danach ein Komma."
+  },
+  {
+   "id": "en-c27",
+   "topic": "linking",
+   "type": "classic",
+   "front": "Nenne zwei Wörter für eine Ergänzung am Satzanfang.",
+   "back": "Zum Beispiel: In addition, Moreover, Furthermore."
+  },
+  {
+   "id": "en-c28",
+   "topic": "linking",
+   "type": "cloze",
+   "cloze": "The path was icy. {{As a result}}, two people slipped.",
+   "back": "Auch möglich: Therefore, Consequently.",
+   "hint": "Folge, drei Wörter"
+  },
+  {
+   "id": "en-c29",
+   "topic": "vocabulary",
+   "type": "cloze",
+   "cloze": "Can you {{do}} me a favour?",
+   "back": "do a favour = einen Gefallen tun",
+   "hint": "do oder make?"
+  },
+  {
+   "id": "en-c30",
+   "topic": "vocabulary",
+   "type": "cloze",
+   "cloze": "Try not to {{make}} too much noise.",
+   "back": "make noise = Lärm machen",
+   "hint": "do oder make?"
+  },
+  {
+   "id": "en-c31",
+   "topic": "vocabulary",
+   "type": "classic",
+   "front": "borrow oder lend?",
+   "back": "borrow = sich etwas leihen (nehmen). lend = verleihen (geben). Can I borrow your pen? Can you lend me your pen?"
+  },
+  {
+   "id": "en-c32",
+   "topic": "vocabulary",
+   "type": "cloze",
+   "cloze": "Please {{remind}} me to water the plants.",
+   "back": "remind = jemanden erinnern. remember = sich erinnern.",
+   "hint": "erinnern"
+  },
+  {
+   "id": "en-c33",
+   "topic": "vocabulary",
+   "type": "classic",
+   "front": "What does „actually“ mean?",
+   "back": "eigentlich, tatsächlich. „aktuell“ heißt current oder currently."
+  },
+  {
+   "id": "en-c34",
+   "topic": "vocabulary",
+   "type": "cloze",
+   "cloze": "We had {{heavy}} rain all night.",
+   "back": "heavy rain = starker Regen",
+   "hint": "starker Regen"
+  },
+  {
+   "id": "en-c35",
+   "topic": "vocabulary",
+   "type": "classic",
+   "front": "become oder get: „Ich bekomme ein Paket.“",
+   "back": "I’m getting a parcel. become heißt „werden“."
+  },
+  {
+   "id": "en-c36",
+   "topic": "writing",
+   "type": "classic",
+   "front": "Wofür steht PEEL?",
+   "back": "Point, Evidence, Explanation, Link."
+  },
+  {
+   "id": "en-c37",
+   "topic": "writing",
+   "type": "cloze",
+   "cloze": "Die {{Explanation}} sagt, warum der Beleg deinen Point stützt.",
+   "back": "PEEL, dritter Baustein"
+  },
+  {
+   "id": "en-c38",
+   "topic": "writing",
+   "type": "classic",
+   "front": "Was leistet der Link am Ende eines Absatzes?",
+   "back": "Er führt zur Frage zurück oder leitet zum nächsten Gedanken über."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "en-q1",
+   "topic": "conditionals",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "If you leave ice cream in the sun, it ___.",
+   "options": [
+    "melts",
+    "would have melted",
+    "melted",
+    "had melted"
+   ],
+   "answer": 0,
+   "explanation": "Das passiert immer so: Zero Conditional mit Simple Present in beiden Teilen."
+  },
+  {
+   "id": "en-q2",
+   "topic": "conditionals",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "If Nora ___ time this evening, she will fix the lamp.",
+   "options": [
+    "has",
+    "will have",
+    "would have",
+    "having"
+   ],
+   "answer": 0,
+   "explanation": "First Conditional: Simple Present im if-Satz, will im Hauptsatz."
+  },
+  {
+   "id": "en-q3",
+   "topic": "conditionals",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "I don’t have a garden. If I ___ one, I would grow pumpkins.",
+   "options": [
+    "had",
+    "have",
+    "will have",
+    "would have"
+   ],
+   "answer": 0,
+   "explanation": "Nur gedacht: Second Conditional, also Simple Past im if-Satz."
+  },
+  {
+   "id": "en-q4",
+   "topic": "conditionals",
+   "type": "choice",
+   "difficulty": 3,
+   "question": "We didn’t check the map. If we ___ it, we would not have got lost.",
+   "options": [
+    "had checked",
+    "would check",
+    "have checked",
+    "check"
+   ],
+   "answer": 0,
+   "explanation": "Vorbei und anders gelaufen: Third Conditional mit Past Perfect im if-Satz."
+  },
+  {
+   "id": "en-q5",
+   "topic": "conditionals",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Make a third conditional sentence: I missed the alarm, so I was late.",
+   "answer": "If I had not missed the alarm, I would not have been late.",
+   "explanation": "Vergangenheit umdrehen: if + had not + missed, would not have + been. Auch richtig: If I had heard the alarm, I would not have been late."
+  },
+  {
+   "id": "en-q6",
+   "topic": "reported",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Lily: „I love this song.“ Apply backshift: Lily said she ___ that song.",
+   "options": [
+    "loved",
+    "love",
+    "has loved",
+    "will love"
+   ],
+   "answer": 0,
+   "explanation": "Mit Backshift wird Simple Present zu Simple Past."
+  },
+  {
+   "id": "en-q7",
+   "topic": "reported",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "„Why are you laughing?“ → He asked me ___.",
+   "options": [
+    "why I was laughing",
+    "why was I laughing",
+    "why am I laughing",
+    "why did I laughing"
+   ],
+   "answer": 0,
+   "explanation": "Indirekte Frage: erst Subjekt, dann Verb, wie im Aussagesatz. Mit Backshift wird are zu was."
+  },
+  {
+   "id": "en-q8",
+   "topic": "reported",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "The coach said to us: „Don’t be late.“ → The coach told us ___.",
+   "options": [
+    "not to be late",
+    "to not being late",
+    "don’t be late",
+    "that not be late"
+   ],
+   "answer": 0,
+   "explanation": "Verneinte Aufforderung: tell + Person + not to + Grundform."
+  },
+  {
+   "id": "en-q9",
+   "topic": "reported",
+   "type": "selfcheck",
+   "difficulty": 2,
+   "question": "Report it (one week later): Max said, „I saw a fox yesterday.“",
+   "answer": "Max said (that) he had seen a fox the day before.",
+   "explanation": "I → he, saw → had seen, yesterday → the day before (auch: the previous day)."
+  },
+  {
+   "id": "en-q10",
+   "topic": "reported",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Report the question: „Can you help me tomorrow?“ (Ava asked me, some weeks ago)",
+   "answer": "Ava asked me if I could help her the next day.",
+   "explanation": "Ja/Nein-Frage mit if oder whether, can → could, me → her, tomorrow → the next day (auch: the following day)."
+  },
+  {
+   "id": "en-q11",
+   "topic": "passive",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "The letters ___ every morning.",
+   "options": [
+    "are delivered",
+    "are deliver",
+    "is delivered",
+    "delivering"
+   ],
+   "answer": 0,
+   "explanation": "Passiv im Simple Present: are (Plural) + delivered."
+  },
+  {
+   "id": "en-q12",
+   "topic": "passive",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Right now, our kitchen ___, so we are eating in the hall.",
+   "options": [
+    "is being painted",
+    "is painting",
+    "has painting",
+    "painted"
+   ],
+   "answer": 0,
+   "explanation": "Die Handlung läuft gerade: is being + 3. Form."
+  },
+  {
+   "id": "en-q13",
+   "topic": "passive",
+   "type": "selfcheck",
+   "difficulty": 2,
+   "question": "Put into the passive: Someone has moved my chair.",
+   "answer": "My chair has been moved.",
+   "explanation": "my chair wird Subjekt, has been + moved. someone fällt weg, weil es nichts verrät."
+  },
+  {
+   "id": "en-q14",
+   "topic": "passive",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Put into the passive: The nurse will give the visitors a badge. (Start with: The visitors …)",
+   "answer": "The visitors will be given a badge (by the nurse).",
+   "explanation": "Die Person kann Subjekt werden: will be + given. a badge bleibt als Objekt stehen."
+  },
+  {
+   "id": "en-q15",
+   "topic": "participles",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "The boy ___ by the door is waiting for a lift.",
+   "options": [
+    "standing",
+    "stand",
+    "stands",
+    "is standing"
+   ],
+   "answer": 0,
+   "explanation": "= who is standing. Aktiv: -ing-Form. „is standing“ bräuchte das Wort who."
+  },
+  {
+   "id": "en-q16",
+   "topic": "participles",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "___ from recycled glass, the vase has a green tint.",
+   "options": [
+    "Made",
+    "Making",
+    "Makes",
+    "Having made"
+   ],
+   "answer": 0,
+   "explanation": "Die Vase wird hergestellt (Passiv): Past Participle."
+  },
+  {
+   "id": "en-q17",
+   "topic": "participles",
+   "type": "choice",
+   "difficulty": 3,
+   "question": "Which sentence is built correctly?",
+   "options": [
+    "Looking out of the window, I saw a balloon.",
+    "Looking out of the window, a balloon appeared.",
+    "Looking out of the window, there was a balloon.",
+    "Looking out of the window, the sky held a balloon."
+   ],
+   "answer": 0,
+   "explanation": "Das Subjekt nach dem Komma muss die Person sein, die hinausschaut: I."
+  },
+  {
+   "id": "en-q18",
+   "topic": "participles",
+   "type": "selfcheck",
+   "difficulty": 2,
+   "question": "Shorten with a participle clause: Because she wanted some fresh air, Priya went outside.",
+   "answer": "Wanting some fresh air, Priya went outside.",
+   "explanation": "Gleiches Subjekt: because und she fallen weg, wanted wird zu wanting. Der Name rückt in den Hauptsatz."
+  },
+  {
+   "id": "en-q19",
+   "topic": "linking",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "___ it was snowing, he wore sandals.",
+   "options": [
+    "Although",
+    "Despite",
+    "Because of",
+    "However"
+   ],
+   "answer": 0,
+   "explanation": "Gegensatz vor einem ganzen Satz: Although. Despite und Because of brauchen ein Nomen."
+  },
+  {
+   "id": "en-q20",
+   "topic": "linking",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "___ a power cut, the cinema closed early.",
+   "options": [
+    "Because of",
+    "Because",
+    "Although",
+    "Therefore"
+   ],
+   "answer": 0,
+   "explanation": "Nach der Lücke steht nur ein Nomen (a power cut): Because of."
+  },
+  {
+   "id": "en-q21",
+   "topic": "linking",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "The hotel was cheap. ___, it was very clean.",
+   "options": [
+    "Moreover",
+    "Whereas",
+    "Despite",
+    "Because"
+   ],
+   "answer": 0,
+   "explanation": "Zwei Vorteile: eine Ergänzung. Nach Moreover folgt ein Komma und ein ganzer Satz."
+  },
+  {
+   "id": "en-q22",
+   "topic": "linking",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Join with „despite“: He had a sore knee. He finished the race.",
+   "answer": "Despite having a sore knee, he finished the race.",
+   "explanation": "Nach despite steht -ing oder ein Nomen. Auch richtig: Despite his sore knee, he finished the race."
+  },
+  {
+   "id": "en-q23",
+   "topic": "vocabulary",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "I need to ___ my homework before dinner.",
+   "options": [
+    "do",
+    "make",
+    "build",
+    "create"
+   ],
+   "answer": 0,
+   "explanation": "Feste Verbindung: do homework."
+  },
+  {
+   "id": "en-q24",
+   "topic": "vocabulary",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Could you ___ me your umbrella until tomorrow?",
+   "options": [
+    "lend",
+    "borrow",
+    "rent from",
+    "loan from"
+   ],
+   "answer": 0,
+   "explanation": "lend = jemandem etwas geben. borrow wäre: Could I borrow your umbrella?"
+  },
+  {
+   "id": "en-q25",
+   "topic": "vocabulary",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Prices continue to ___.",
+   "options": [
+    "rise",
+    "raise",
+    "arise up",
+    "rose"
+   ],
+   "answer": 0,
+   "explanation": "rise = steigen (ohne Objekt). raise = etwas erhöhen (mit Objekt)."
+  },
+  {
+   "id": "en-q26",
+   "topic": "vocabulary",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "The loud music will ___ your sleep.",
+   "options": [
+    "affect",
+    "effect",
+    "advice",
+    "accept"
+   ],
+   "answer": 0,
+   "explanation": "affect ist hier das Verb „beeinflussen“. effect ist meist das Nomen „Wirkung“."
+  },
+  {
+   "id": "en-q27",
+   "topic": "writing",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Which sentence works best as a Point?",
+   "options": [
+    "Keeping a diary can help people notice small changes in their lives.",
+    "For example, Sol writes down the weather each night.",
+    "This shows that Sol pays attention.",
+    "Now I will write some sentences."
+   ],
+   "answer": 0,
+   "explanation": "Der Point ist eine klare Behauptung. Die anderen Sätze sind Beleg, Erklärung oder bloße Ankündigung."
+  },
+  {
+   "id": "en-q28",
+   "topic": "writing",
+   "type": "selfcheck",
+   "difficulty": 2,
+   "question": "Add an Explanation sentence. Point: Jon is worried about the exam. Evidence: He reads the same page four times.",
+   "answer": "This suggests that he cannot concentrate because his mind is on the exam.",
+   "explanation": "Deine Explanation muss den Beleg deuten und zum Point passen. Guter Start: This suggests that … oder This shows that …"
+  }
+ ],
+ "drills": [
+  {
+   "id": "en-d1",
+   "topic": "conditionals",
+   "title": "Three versions of one day",
+   "question": "Write three sentences about taking an umbrella and getting wet: a) first conditional (tonight), b) second conditional (imagined), c) third conditional (yesterday you had no umbrella and got wet).",
+   "steps": [
+    "a) Möglich: if + Present, will: If I take my umbrella, I will stay dry.",
+    "b) Gedacht: if + Past, would: If I had a huge umbrella, I would share it with the whole bus stop.",
+    "c) Vorbei: if + Past Perfect, would have: If I had taken my umbrella, I would not have got wet."
+   ],
+   "result": "a) If I take my umbrella, I will stay dry. b) If I had a huge umbrella, I would share it with the whole bus stop. c) If I had taken my umbrella, I would not have got wet.",
+   "tips": [
+    "Kein will oder would in den if-Satz."
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "en-d2",
+   "topic": "reported",
+   "title": "Pass on the message",
+   "question": "Yesterday Kim said to you on the phone: „I have found your scarf. I will bring it tomorrow. Are you at home in the evening? Don’t buy a new one!“ Report all four sentences today. Use backshift.",
+   "steps": [
+    "Present Perfect wird Past Perfect: Kim said she had found my scarf.",
+    "will wird would. Kims „tomorrow“ ist von heute aus gesehen today: She said she would bring it today.",
+    "Ja/Nein-Frage: She asked if I was at home in the evening.",
+    "Verneinte Aufforderung: She told me not to buy a new one."
+   ],
+   "result": "Kim said she had found my scarf. She said she would bring it today. She asked if I was at home in the evening. She told me not to buy a new one.",
+   "tips": [
+    "Überlege bei Zeitwörtern, von welchem Tag aus du berichtest."
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "en-d3",
+   "topic": "passive",
+   "title": "A notice for the hallway",
+   "question": "Rewrite as a notice in the passive: „We will repair the lift on Monday. We have locked the back door. You must leave bikes in the yard.“",
+   "steps": [
+    "The lift: will be + repaired: The lift will be repaired on Monday.",
+    "The back door: has been + locked: The back door has been locked.",
+    "Bikes: must be + left: Bikes must be left in the yard.",
+    "we und you fallen weg, weil klar oder unwichtig ist, wer handelt."
+   ],
+   "result": "The lift will be repaired on Monday. The back door has been locked. Bikes must be left in the yard.",
+   "difficulty": 2
+  },
+  {
+   "id": "en-d4",
+   "topic": "participles",
+   "title": "Cut it down",
+   "question": "Shorten each sentence with a participle clause: a) The cyclist who is waiting at the lights is my uncle. b) The soup which was cooked last night tastes even better today. c) After he had fed the rabbits, Leo went to work.",
+   "steps": [
+    "a) Aktiv: who is waiting wird waiting.",
+    "b) Passiv: which was cooked wird cooked.",
+    "c) Vorher abgeschlossen, gleiches Subjekt: Having fed the rabbits, Leo …"
+   ],
+   "result": "a) The cyclist waiting at the lights is my uncle. b) The soup cooked last night tastes even better today. c) Having fed the rabbits, Leo went to work.",
+   "difficulty": 2
+  },
+  {
+   "id": "en-d5",
+   "topic": "writing",
+   "title": "One PEEL paragraph",
+   "question": "Read: „Every Sunday, old Mr Fenn bakes two loaves. He eats one. The other he wraps in a cloth and puts on the wall next door. The new neighbours have never spoken to him, but the cloth always comes back folded.“ Write a PEEL paragraph: How do the neighbours and Mr Fenn communicate?",
+   "steps": [
+    "Point: Mr Fenn and his neighbours communicate without words.",
+    "Evidence: He leaves bread on the wall, and the cloth comes back folded.",
+    "Explanation: This suggests that the bread is a welcome and the folded cloth is a thank-you.",
+    "Link: In this way, small actions start a friendship before anyone speaks."
+   ],
+   "result": "Mr Fenn and his neighbours communicate without words. Every Sunday he leaves a loaf on the wall, and the cloth always comes back folded. This suggests that the bread is a welcome and the neat cloth is a quiet thank-you. In this way, small actions can start a friendship before anyone speaks.",
+   "tips": [
+    "Nur ein Point.",
+    "Die Explanation deutet, sie erzählt nicht nach."
+   ],
+   "difficulty": 3
+  }
+ ]
+}

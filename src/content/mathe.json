@@ -1,0 +1,2362 @@
+{
+ "subject": "mathe",
+ "name": "Mathe",
+ "emoji": "📐",
+ "active": true,
+ "hasSchulaufgaben": true,
+ "topics": [
+  {
+   "id": "parabeln",
+   "name": "Quadratische Funktionen"
+  },
+  {
+   "id": "extremwert",
+   "name": "Größter und kleinster Wert"
+  },
+  {
+   "id": "pythagoras",
+   "name": "Satz des Pythagoras"
+  },
+  {
+   "id": "aenderungsrate",
+   "name": "Mittlere Änderungsrate"
+  },
+  {
+   "id": "trigonometrie",
+   "name": "Trigonometrie"
+  }
+ ],
+ "path": {
+  "units": [
+   {
+    "id": "u1",
+    "title": "Parabeln verstehen",
+    "lessons": [
+     {
+      "id": "u1l1",
+      "title": "a, d, e: die Parabel steuern",
+      "topic": "parabeln",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Du entwirfst ein Logo mit einem Bogen nach y = x². Was passiert, wenn du y = x² + 3 zeichnest?",
+        "options": [
+         "Der Bogen rutscht 3 nach rechts",
+         "Der Bogen rutscht 3 nach oben",
+         "Der Bogen wird dreimal so steil"
+        ],
+        "answer": 1,
+        "reveal": "Zu jedem y-Wert kommen 3 dazu. Die ganze Kurve wandert also 3 Einheiten nach oben."
+       },
+       {
+        "type": "idea",
+        "text": "Eine quadratische Funktion hat ein x². Ihr Graph heißt Parabel. Die einfachste ist f(x) = x², die Normalparabel.",
+        "icon": "📈"
+       },
+       {
+        "type": "idea",
+        "text": "Die Scheitelform lautet f(x) = a(x − d)² + e. Der Scheitel S(d | e) ist der tiefste oder höchste Punkt.",
+        "icon": "🎯",
+        "visual": "parabel-scheitel"
+       },
+       {
+        "type": "quiz",
+        "question": "Wo liegt der Scheitel von f(x) = (x − 7)² + 2?",
+        "options": [
+         "S(7 | 2)",
+         "S(−7 | 2)",
+         "S(2 | 7)",
+         "S(7 | −2)"
+        ],
+        "answer": 0,
+        "explanation": "In der Klammer steht x − 7, also d = 7. Hinten steht + 2, also e = 2."
+       },
+       {
+        "type": "binary",
+        "question": "g(x) = (x + 4)². In welche Richtung ist die Normalparabel verschoben?",
+        "options": [
+         "4 nach rechts",
+         "4 nach links"
+        ],
+        "answer": 1,
+        "explanation": "x + 4 ist dasselbe wie x − (−4). Also ist d = −4."
+       },
+       {
+        "type": "fillgap",
+        "text": "Bei f(x) = (x − 1)² − 5 hat der Scheitel die y-Koordinate ___ .",
+        "chips": [
+         "1",
+         "5",
+         "−5"
+        ],
+        "answer": 2
+       },
+       {
+        "type": "idea",
+        "text": "Der Faktor a bestimmt die Form. a > 0: nach oben offen. a < 0: nach unten offen.",
+        "icon": "↕️"
+       },
+       {
+        "type": "idea",
+        "text": "Ist |a| > 1, wird die Parabel schmaler. Ist |a| < 1, wird sie breiter. |a| ist die Zahl ohne Vorzeichen.",
+        "icon": "📏"
+       },
+       {
+        "type": "binary",
+        "question": "Welche Parabel ist breiter: y = 0,4x² oder y = 0,9x²?",
+        "options": [
+         "y = 0,4x²",
+         "y = 0,9x²"
+        ],
+        "answer": 0,
+        "explanation": "Je kleiner |a|, desto flacher steigt die Kurve. 0,4 ist kleiner als 0,9."
+       },
+       {
+        "type": "classify",
+        "prompt": "Ordne nach der Form.",
+        "buckets": [
+         "schmaler als normal",
+         "breiter als normal"
+        ],
+        "items": [
+         {
+          "text": "y = 4x²",
+          "bucket": 0
+         },
+         {
+          "text": "y = 0,3x²",
+          "bucket": 1
+         },
+         {
+          "text": "y = −2,5x²",
+          "bucket": 0
+         },
+         {
+          "text": "y = −0,6x²",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Es zählt nur der Betrag von a. Das Minus dreht die Parabel nur um."
+       },
+       {
+        "type": "example",
+        "text": "h(x) = −2(x − 3)² + 8: nach unten offen, schmal, höchster Punkt S(3 | 8).",
+        "icon": "🔍"
+       },
+       {
+        "type": "quiz",
+        "question": "Welche Parabel ist nach unten offen und hat den Scheitel S(−2 | 5)?",
+        "options": [
+         "y = −(x + 2)² + 5",
+         "y = (x + 2)² + 5",
+         "y = −(x − 2)² + 5",
+         "y = −(x + 2)² − 5"
+        ],
+        "answer": 0,
+        "explanation": "Nach unten offen heißt a < 0. d = −2 ergibt x + 2, e = 5 steht hinten."
+       },
+       {
+        "type": "steps",
+        "intro": "Gesucht ist der Term: Scheitel S(2 | 1), die Parabel geht durch P(4 | 13).",
+        "steps": [
+         {
+          "prompt": "Welcher Ansatz passt?",
+          "options": [
+           "a(x + 2)² + 1",
+           "a(x − 2)² + 1",
+           "a(x − 1)² + 2"
+          ],
+          "answer": 1,
+          "explanation": "d = 2 und e = 1."
+         },
+         {
+          "prompt": "Setze P ein. Welche Gleichung entsteht?",
+          "options": [
+           "13 = a · 4 + 1",
+           "13 = a · 2 + 1",
+           "4 = a · 121 + 1"
+          ],
+          "answer": 0,
+          "explanation": "(4 − 2)² = 4."
+         },
+         {
+          "prompt": "Wie groß ist a?",
+          "options": [
+           "a = 6",
+           "a = 2",
+           "a = 3"
+          ],
+          "answer": 2,
+          "explanation": "12 = 4a, also a = 3."
+         }
+        ],
+        "outro": "Der Term ist f(x) = 3(x − 2)² + 1."
+       },
+       {
+        "type": "binary",
+        "question": "Stimmt das? f(x) = 5(x − 1)² + 4 schneidet die x-Achse nie.",
+        "options": [
+         "stimmt",
+         "stimmt nicht"
+        ],
+        "answer": 0,
+        "explanation": "Der tiefste Punkt liegt bei y = 4, und die Parabel ist nach oben offen."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "f(x) = a(x − d)² + e hat den Scheitel S(d | e).",
+         "Das Vorzeichen von a gibt die Öffnung an, |a| die Breite.",
+         "Für den Term: Scheitel einsetzen, dann a mit einem Punkt berechnen."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u1l2",
+      "title": "Vom Term zum Scheitel",
+      "topic": "parabeln",
+      "cards": [
+       {
+        "type": "quiz",
+        "question": "f(x) = x² − 10x + 31. Was verrät dir diese Form direkt?",
+        "options": [
+         "Den Schnittpunkt mit der y-Achse: (0 | 31)",
+         "Den Scheitel: (−10 | 31)",
+         "Eine Nullstelle: x = 31",
+         "Die Öffnung nach unten"
+        ],
+        "answer": 0,
+        "explanation": "Für x = 0 bleibt nur 31. Den Scheitel sieht man hier noch nicht."
+       },
+       {
+        "type": "idea",
+        "text": "Die allgemeine Form ist f(x) = ax² + bx + c. Den Scheitel liest du erst in der Scheitelform ab.",
+        "icon": "🔄"
+       },
+       {
+        "type": "idea",
+        "text": "Der Weg dorthin heißt quadratische Ergänzung. Du baust eine binomische Formel: x² − 10x + 25 = (x − 5)².",
+        "icon": "🧩"
+       },
+       {
+        "type": "fillgap",
+        "text": "x² + 12x + ___ = (x + 6)²",
+        "chips": [
+         "12",
+         "36",
+         "144"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "example",
+        "text": "f(x) = x² − 10x + 31 = (x² − 10x + 25) − 25 + 31 = (x − 5)² + 6. Also S(5 | 6).",
+        "icon": "✏️"
+       },
+       {
+        "type": "sort",
+        "prompt": "Bringe die Schritte für x² + 8x + 3 in die richtige Reihenfolge.",
+        "items": [
+         "Halbiere die Zahl vor x: 4",
+         "Quadriere sie: 16",
+         "Addiere und subtrahiere 16: x² + 8x + 16 − 16 + 3",
+         "Fasse zusammen: (x + 4)² − 13"
+        ],
+        "explanation": "So bleibt der Wert des Terms gleich, nur die Schreibweise ändert sich."
+       },
+       {
+        "type": "binary",
+        "question": "Welcher Scheitel gehört zu x² + 8x + 3?",
+        "options": [
+         "S(−4 | −13)",
+         "S(4 | −13)"
+        ],
+        "answer": 0,
+        "explanation": "(x + 4)² − 13 hat d = −4 und e = −13."
+       },
+       {
+        "type": "idea",
+        "text": "Steht vor x² eine andere Zahl als 1, klammerst du sie zuerst aus den ersten beiden Gliedern aus.",
+        "icon": "⚠️"
+       },
+       {
+        "type": "steps",
+        "intro": "Forme f(x) = 3x² − 24x + 55 um.",
+        "steps": [
+         {
+          "prompt": "Klammere 3 aus den x-Gliedern aus.",
+          "options": [
+           "3(x² − 24x) + 55",
+           "3(x² − 8x) + 55",
+           "3(x² − 8x + 55)"
+          ],
+          "answer": 1,
+          "explanation": "24 : 3 = 8."
+         },
+         {
+          "prompt": "Ergänze in der Klammer.",
+          "options": [
+           "3(x² − 8x + 16 − 16) + 55",
+           "3(x² − 8x + 64 − 64) + 55",
+           "3(x² − 8x + 4 − 4) + 55"
+          ],
+          "answer": 0,
+          "explanation": "Die Hälfte von 8 ist 4, und 4² = 16."
+         },
+         {
+          "prompt": "Wie lautet die Scheitelform?",
+          "options": [
+           "3(x − 4)² + 39",
+           "3(x − 4)² + 103",
+           "3(x − 4)² + 7"
+          ],
+          "answer": 2,
+          "explanation": "−16 · 3 = −48 und −48 + 55 = 7."
+         }
+        ]
+       },
+       {
+        "type": "idea",
+        "text": "Abkürzung: Die x-Koordinate des Scheitels ist xₛ = −b : (2a). Setze xₛ in f ein, dann hast du yₛ.",
+        "icon": "⚡"
+       },
+       {
+        "type": "example",
+        "text": "f(x) = 2x² + 12x + 23: xₛ = −12 : 4 = −3. f(−3) = 18 − 36 + 23 = 5. S(−3 | 5).",
+        "icon": "🧮"
+       },
+       {
+        "type": "quiz",
+        "question": "Wie groß ist xₛ bei f(x) = −x² + 14x − 1?",
+        "options": [
+         "7",
+         "−7",
+         "14",
+         "−14"
+        ],
+        "answer": 0,
+        "explanation": "xₛ = −14 : (2 · (−1)) = 7."
+       },
+       {
+        "type": "classify",
+        "prompt": "Hat die Parabel einen höchsten oder einen tiefsten Punkt?",
+        "buckets": [
+         "höchster Punkt",
+         "tiefster Punkt"
+        ],
+        "items": [
+         {
+          "text": "y = −3x² + 5x",
+          "bucket": 0
+         },
+         {
+          "text": "y = x² − 9",
+          "bucket": 1
+         },
+         {
+          "text": "y = 7 − 2x²",
+          "bucket": 0
+         },
+         {
+          "text": "y = 0,5x² + x + 4",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Entscheidend ist das Vorzeichen vor x²."
+       },
+       {
+        "type": "fillgap",
+        "text": "f(x) = x² − 6x + 2 hat den Scheitel S(3 | ___ ).",
+        "chips": [
+         "−7",
+         "2",
+         "11"
+        ],
+        "answer": 0
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Quadratische Ergänzung: halbieren, quadrieren, addieren und abziehen.",
+         "Ein Faktor a wird zuerst ausgeklammert.",
+         "Schnell geht es mit xₛ = −b : (2a) und yₛ = f(xₛ)."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u1l3",
+      "title": "Nullstellen finden",
+      "topic": "parabeln",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Eine nach oben offene Parabel hat ihren Scheitel unterhalb der x-Achse. Wie oft schneidet sie die x-Achse?",
+        "options": [
+         "gar nicht",
+         "genau einmal",
+         "zweimal"
+        ],
+        "answer": 2,
+        "reveal": "Sie startet unter der Achse und steigt auf beiden Seiten. Dabei kreuzt sie die Achse zweimal."
+       },
+       {
+        "type": "idea",
+        "text": "Eine Nullstelle ist ein x-Wert, für den die Funktion null ergibt. Der Graph berührt oder schneidet dort die x-Achse.",
+        "icon": "0️⃣",
+        "visual": "parabel-nullstellen"
+       },
+       {
+        "type": "idea",
+        "text": "Fehlt die Zahl ohne x, klammerst du x aus. Ein Produkt ist 0, wenn einer der Faktoren 0 ist.",
+        "icon": "✂️"
+       },
+       {
+        "type": "example",
+        "text": "2x² − 14x = 0 → 2x · (x − 7) = 0 → x₁ = 0 und x₂ = 7.",
+        "icon": "✏️"
+       },
+       {
+        "type": "quiz",
+        "question": "Welche Nullstellen hat f(x) = x² + 9x?",
+        "options": [
+         "0 und −9",
+         "0 und 9",
+         "nur −9",
+         "3 und −3"
+        ],
+        "answer": 0,
+        "explanation": "x · (x + 9) = 0, also x = 0 oder x = −9."
+       },
+       {
+        "type": "idea",
+        "text": "Fehlt das Glied mit x, stellst du nach x² um und ziehst die Wurzel. Denk an beide Vorzeichen: ±.",
+        "icon": "√"
+       },
+       {
+        "type": "fillgap",
+        "text": "3x² − 75 = 0 hat die Lösungen x = ___ .",
+        "chips": [
+         "5",
+         "±5",
+         "±25"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "Für ax² + bx + c = 0 gibt es die Lösungsformel: x = (−b ± √(b² − 4ac)) : (2a).",
+        "icon": "🗝️"
+       },
+       {
+        "type": "example",
+        "text": "x² − 3x − 10 = 0: a = 1, b = −3, c = −10. x = (3 ± √49) : 2. Also x₁ = 5 und x₂ = −2.",
+        "icon": "🧮"
+       },
+       {
+        "type": "idea",
+        "text": "D = b² − 4ac heißt Diskriminante. D > 0: zwei Lösungen. D = 0: eine. D < 0: keine.",
+        "icon": "🔦"
+       },
+       {
+        "type": "classify",
+        "prompt": "Wie viele Nullstellen?",
+        "buckets": [
+         "zwei",
+         "eine",
+         "keine"
+        ],
+        "items": [
+         {
+          "text": "x² − 4x + 4",
+          "bucket": 1
+         },
+         {
+          "text": "x² + x + 5",
+          "bucket": 2
+         },
+         {
+          "text": "x² − 7x + 6",
+          "bucket": 0
+         },
+         {
+          "text": "2x² + 3x − 1",
+          "bucket": 0
+         }
+        ],
+        "explanation": "D ist der Reihe nach 0, −19, 25 und 17."
+       },
+       {
+        "type": "steps",
+        "intro": "Löse 2x² + 5x − 3 = 0.",
+        "steps": [
+         {
+          "prompt": "Wie groß ist D?",
+          "options": [
+           "1",
+           "49",
+           "19"
+          ],
+          "answer": 1,
+          "explanation": "25 − 4 · 2 · (−3) = 49."
+         },
+         {
+          "prompt": "Was steht in der Formel?",
+          "options": [
+           "(−5 ± 7) : 4",
+           "(5 ± 7) : 4",
+           "(−5 ± 7) : 2"
+          ],
+          "answer": 0,
+          "explanation": "−b = −5 und 2a = 4."
+         },
+         {
+          "prompt": "Wie lauten die Lösungen?",
+          "options": [
+           "1 und −6",
+           "2 und −12",
+           "0,5 und −3"
+          ],
+          "answer": 2,
+          "explanation": "2 : 4 = 0,5 und −12 : 4 = −3."
+         }
+        ]
+       },
+       {
+        "type": "idea",
+        "text": "Kennst du die Nullstellen x₁ und x₂, kannst du so ansetzen: f(x) = a(x − x₁)(x − x₂).",
+        "icon": "🔁"
+       },
+       {
+        "type": "quiz",
+        "question": "Nullstellen −1 und 6, a = 2. Welcher Term passt?",
+        "options": [
+         "2(x + 1)(x − 6)",
+         "2(x − 1)(x + 6)",
+         "(x + 2)(x − 6)",
+         "2(x + 1)(x + 6)"
+        ],
+        "answer": 0,
+        "explanation": "Jede Klammer muss bei ihrer Nullstelle 0 werden."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Ohne c: x ausklammern. Ohne bx: Wurzel ziehen mit ±.",
+         "Sonst hilft die Lösungsformel.",
+         "D = b² − 4ac zeigt, wie viele Lösungen es gibt.",
+         "Aus Nullstellen: f(x) = a(x − x₁)(x − x₂)."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "u2",
+    "title": "Das Beste herausholen",
+    "lessons": [
+     {
+      "id": "u2l1",
+      "title": "Größter und kleinster Wert",
+      "topic": "extremwert",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Du verkaufst gravierte Anhänger. Machst du immer mehr Einnahmen, wenn du den Preis erhöhst?",
+        "options": [
+         "Ja, immer",
+         "Nein, irgendwann kaufen zu wenige",
+         "Der Preis ist egal"
+        ],
+        "answer": 1,
+        "reveal": "Ein höherer Preis bringt mehr pro Stück, aber weniger Käufer. Dazwischen liegt ein bester Preis."
+       },
+       {
+        "type": "idea",
+        "text": "Beim Optimieren suchst du den größten oder kleinsten Wert. Ist die Funktion quadratisch, liegt er im Scheitel.",
+        "icon": "🏆"
+       },
+       {
+        "type": "sort",
+        "prompt": "So gehst du vor. Ordne die Schritte.",
+        "items": [
+         "Variable x festlegen",
+         "Gesuchte Größe als Term mit x aufschreiben",
+         "Scheitel berechnen",
+         "Ergebnis in der Sachsituation deuten"
+        ],
+        "explanation": "Erst übersetzen, dann rechnen, zum Schluss antworten."
+       },
+       {
+        "type": "example",
+        "text": "Ein Anhänger kostet 6,50 €, du verkaufst 84 Stück. Je 0,50 € Aufschlag verlierst du 4 Käufe.",
+        "icon": "🔑"
+       },
+       {
+        "type": "quiz",
+        "question": "x zählt die Aufschläge. Wie lautet der Preis in Euro?",
+        "options": [
+         "6,50 + 0,5x",
+         "6,50 + x",
+         "6,50x + 0,5",
+         "6,50 − 0,5x"
+        ],
+        "answer": 0,
+        "explanation": "Jeder Aufschlag bringt 0,50 € zum alten Preis dazu."
+       },
+       {
+        "type": "fillgap",
+        "text": "Die Stückzahl ist dann 84 − ___ .",
+        "chips": [
+         "0,5x",
+         "x",
+         "4x"
+        ],
+        "answer": 2
+       },
+       {
+        "type": "idea",
+        "text": "Einnahmen = Preis · Stückzahl. Also E(x) = (6,5 + 0,5x)(84 − 4x) = −2x² + 16x + 546.",
+        "icon": "💶"
+       },
+       {
+        "type": "steps",
+        "intro": "Finde den besten Preis für E(x) = −2x² + 16x + 546.",
+        "steps": [
+         {
+          "prompt": "Wo liegt der Scheitel?",
+          "options": [
+           "x = −4",
+           "x = 4",
+           "x = 8"
+          ],
+          "answer": 1,
+          "explanation": "xₛ = −16 : (−4) = 4."
+         },
+         {
+          "prompt": "Wie hoch sind die Einnahmen dort?",
+          "options": [
+           "578 €",
+           "546 €",
+           "610 €"
+          ],
+          "answer": 0,
+          "explanation": "E(4) = −32 + 64 + 546 = 578."
+         },
+         {
+          "prompt": "Welcher Preis gehört dazu?",
+          "options": [
+           "6,50 €",
+           "10,50 €",
+           "8,50 €"
+          ],
+          "answer": 2,
+          "explanation": "6,50 + 4 · 0,50 = 8,50."
+         }
+        ],
+        "outro": "Antwort: Bei 8,50 € nimmst du 578 € ein."
+       },
+       {
+        "type": "binary",
+        "question": "Warum ist der Scheitel hier ein Maximum?",
+        "options": [
+         "weil a = −2 negativ ist",
+         "weil 546 positiv ist"
+        ],
+        "answer": 0,
+        "explanation": "Bei a < 0 ist die Parabel nach unten offen."
+       },
+       {
+        "type": "idea",
+        "text": "xₛ und yₛ bedeuten Verschiedenes. xₛ sagt, wann das Beste eintritt. yₛ sagt, wie groß es ist.",
+        "icon": "🧭"
+       },
+       {
+        "type": "example",
+        "text": "Kosten je Teil beim 3D-Druck: K(x) = 0,5x² − 14x + 130, K in Cent, x in Teilen pro Ladung. xₛ = 14, K(14) = 32.",
+        "icon": "🖨️"
+       },
+       {
+        "type": "quiz",
+        "question": "Was bedeutet K(14) = 32?",
+        "options": [
+         "Bei 14 Teilen sind die Kosten je Teil am kleinsten: 32 Cent",
+         "Bei 32 Teilen kostet jedes 14 Cent",
+         "14 Teile kosten zusammen 32 Cent",
+         "Mehr als 32 Teile gehen nicht"
+        ],
+        "answer": 0,
+        "explanation": "K misst hier die Kosten je Teil in Cent. a > 0, also ist es ein Minimum."
+       },
+       {
+        "type": "classify",
+        "prompt": "Was wird gesucht?",
+        "buckets": [
+         "Maximum",
+         "Minimum"
+        ],
+        "items": [
+         {
+          "text": "Einnahmen eines Standes",
+          "bucket": 0
+         },
+         {
+          "text": "Materialverbrauch einer Dose",
+          "bucket": 1
+         },
+         {
+          "text": "Fläche eines Zuschnitts",
+          "bucket": 0
+         },
+         {
+          "text": "Fahrzeit einer Strecke",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Mehr Ertrag ist gut, weniger Aufwand auch."
+       },
+       {
+        "type": "binary",
+        "question": "Dein Scheitel liegt bei x = −3, aber x zählt Teile. Was tust du?",
+        "options": [
+         "−3 als Antwort nehmen",
+         "den erlaubten Bereich prüfen"
+        ],
+        "answer": 1,
+        "explanation": "Negative Stückzahlen gibt es nicht. Dann liegt das Beste am Rand des erlaubten Bereichs."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Variable wählen und die Zielgröße als Term schreiben.",
+         "Der Scheitel liefert das Optimum.",
+         "a < 0: Maximum. a > 0: Minimum.",
+         "Antworte immer mit Einheit und im Sachzusammenhang."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "u3",
+    "title": "Längen und Veränderungen",
+    "lessons": [
+     {
+      "id": "u3l1",
+      "title": "Der Satz des Pythagoras",
+      "topic": "pythagoras",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Eine rechteckige Tischplatte ist 80 cm breit und 39 cm tief. Wie lang ist die Diagonale?",
+        "options": [
+         "119 cm",
+         "89 cm",
+         "41 cm"
+        ],
+        "answer": 1,
+        "reveal": "Die Diagonale ist kürzer als beide Seiten zusammen: √(80² + 39²) = √7921 = 89 cm."
+       },
+       {
+        "type": "idea",
+        "text": "Im rechtwinkligen Dreieck heißt die Seite gegenüber dem rechten Winkel Hypotenuse. Die anderen zwei heißen Katheten.",
+        "icon": "📐"
+       },
+       {
+        "type": "idea",
+        "text": "Satz des Pythagoras: a² + b² = c². Dabei ist c die Hypotenuse. Die zwei kleinen Quadrate sind zusammen so groß wie das große.",
+        "icon": "🟦",
+        "visual": "pythagoras-squares"
+       },
+       {
+        "type": "binary",
+        "question": "Welche Seite ist immer die längste?",
+        "options": [
+         "die Hypotenuse",
+         "eine Kathete"
+        ],
+        "answer": 0,
+        "explanation": "Sie liegt dem größten Winkel gegenüber, nämlich dem von 90°."
+       },
+       {
+        "type": "example",
+        "text": "Katheten 20 cm und 21 cm: c² = 400 + 441 = 841, also c = 29 cm.",
+        "icon": "✏️"
+       },
+       {
+        "type": "quiz",
+        "question": "Die Katheten sind 9 m und 40 m lang. Wie lang ist die Hypotenuse?",
+        "options": [
+         "41 m",
+         "49 m",
+         "39 m",
+         "1681 m"
+        ],
+        "answer": 0,
+        "explanation": "81 + 1600 = 1681 und √1681 = 41."
+       },
+       {
+        "type": "idea",
+        "text": "Fehlt eine Kathete, ziehst du ab: a² = c² − b².",
+        "icon": "➖"
+       },
+       {
+        "type": "steps",
+        "intro": "Die Hypotenuse ist 37 cm, eine Kathete 35 cm. Wie lang ist die andere?",
+        "steps": [
+         {
+          "prompt": "Welche Rechnung stimmt?",
+          "options": [
+           "37² + 35²",
+           "37² − 35²",
+           "37 − 35"
+          ],
+          "answer": 1,
+          "explanation": "Gesucht ist eine Kathete."
+         },
+         {
+          "prompt": "Was ergibt 1369 − 1225?",
+          "options": [
+           "144",
+           "154",
+           "244"
+          ],
+          "answer": 0,
+          "explanation": "1369 − 1225 = 144."
+         },
+         {
+          "prompt": "Wie lang ist die Seite?",
+          "options": [
+           "72 cm",
+           "24 cm",
+           "12 cm"
+          ],
+          "answer": 2,
+          "explanation": "√144 = 12."
+         }
+        ]
+       },
+       {
+        "type": "fillgap",
+        "text": "Bei Katheten p und q und Hypotenuse r gilt: q² = ___ .",
+        "chips": [
+         "r² + p²",
+         "r² − p²",
+         "p² − r²"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "Es geht auch rückwärts: Stimmt die Gleichung für die drei Seiten (c ist die längste), hat das Dreieck einen rechten Winkel.",
+        "icon": "🔁"
+       },
+       {
+        "type": "example",
+        "text": "Ist ein Rahmen mit 48 cm, 55 cm und Diagonale 73 cm rechtwinklig? 2304 + 3025 = 5329 = 73². Ja.",
+        "icon": "🖼️"
+       },
+       {
+        "type": "classify",
+        "prompt": "Rechtwinklig oder nicht?",
+        "buckets": [
+         "rechtwinklig",
+         "nicht rechtwinklig"
+        ],
+        "items": [
+         {
+          "text": "11, 60, 61",
+          "bucket": 0
+         },
+         {
+          "text": "7, 8, 11",
+          "bucket": 1
+         },
+         {
+          "text": "28, 45, 53",
+          "bucket": 0
+         },
+         {
+          "text": "10, 12, 15",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Prüfe, ob die Quadrate der kurzen Seiten zusammen das Quadrat der längsten ergeben."
+       },
+       {
+        "type": "sort",
+        "prompt": "So prüfst du ein Dreieck. Ordne.",
+        "items": [
+         "Längste Seite suchen",
+         "Die zwei kürzeren Seiten quadrieren und addieren",
+         "Die längste Seite quadrieren",
+         "Beide Ergebnisse vergleichen"
+        ],
+        "explanation": "Nur bei Gleichheit liegt ein rechter Winkel vor."
+       },
+       {
+        "type": "quiz",
+        "question": "Katheten 5 cm und 7 cm: Wie lang ist die Hypotenuse ungefähr?",
+        "options": [
+         "8,6 cm",
+         "12 cm",
+         "74 cm",
+         "4,9 cm"
+        ],
+        "answer": 0,
+        "explanation": "√(25 + 49) = √74 ≈ 8,6."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "a² + b² = c², c ist die Hypotenuse.",
+         "Kathete gesucht: subtrahieren.",
+         "Umkehrung: Stimmt die Gleichung, ist ein rechter Winkel da."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u3l2",
+      "title": "Abstände und Raum",
+      "topic": "pythagoras",
+      "cards": [
+       {
+        "type": "quiz",
+        "question": "Auf einem Stadtplan gehst du 8 Kästchen nach Osten und 15 nach Norden. Wie weit ist die Luftlinie?",
+        "options": [
+         "17 Kästchen",
+         "23 Kästchen",
+         "7 Kästchen",
+         "19 Kästchen"
+        ],
+        "answer": 0,
+        "explanation": "Ost und Nord stehen senkrecht: √(64 + 225) = 17."
+       },
+       {
+        "type": "idea",
+        "text": "Im Koordinatensystem bildet der Abstand zweier Punkte die Hypotenuse. Die Katheten sind die Unterschiede in x und in y.",
+        "icon": "🗺️"
+       },
+       {
+        "type": "idea",
+        "text": "Abstand von P(x₁ | y₁) und Q(x₂ | y₂): d = √((x₂ − x₁)² + (y₂ − y₁)²).",
+        "icon": "📍"
+       },
+       {
+        "type": "example",
+        "text": "P(−2 | 1) und Q(10 | 6): Δx = 12, Δy = 5. d = √(144 + 25) = 13.",
+        "icon": "✏️"
+       },
+       {
+        "type": "fillgap",
+        "text": "Für A(3 | 4) und B(10 | 28) ist Δx = 7 und Δy = ___ .",
+        "chips": [
+         "24",
+         "32",
+         "6"
+        ],
+        "answer": 0
+       },
+       {
+        "type": "binary",
+        "question": "Spielt es eine Rolle, welcher Punkt zuerst kommt?",
+        "options": [
+         "Ja",
+         "Nein"
+        ],
+        "answer": 1,
+        "explanation": "Durch das Quadrieren verschwindet das Vorzeichen."
+       },
+       {
+        "type": "steps",
+        "intro": "Berechne den Abstand von R(1 | −3) und T(−8 | 9).",
+        "steps": [
+         {
+          "prompt": "Wie groß ist Δx?",
+          "options": [
+           "−7",
+           "−9",
+           "7"
+          ],
+          "answer": 1,
+          "explanation": "−8 − 1 = −9."
+         },
+         {
+          "prompt": "Wie groß ist Δy?",
+          "options": [
+           "12",
+           "6",
+           "−6"
+          ],
+          "answer": 0,
+          "explanation": "9 − (−3) = 12."
+         },
+         {
+          "prompt": "Wie groß ist der Abstand?",
+          "options": [
+           "21",
+           "3",
+           "15"
+          ],
+          "answer": 2,
+          "explanation": "√(81 + 144) = √225 = 15."
+         }
+        ]
+       },
+       {
+        "type": "idea",
+        "text": "Im Raum wendest du den Satz zweimal an. Erst die Diagonale am Boden, dann mit der Höhe weiter.",
+        "icon": "📦"
+       },
+       {
+        "type": "example",
+        "text": "Kühlbox innen 48 cm × 36 cm × 25 cm. Boden: √(48² + 36²) = 60. Raum: √(60² + 25²) = 65 cm.",
+        "icon": "🧊"
+       },
+       {
+        "type": "sort",
+        "prompt": "So findest du die längste Strecke in einem Quader. Ordne.",
+        "items": [
+         "Ein rechtwinkliges Dreieck am Boden suchen",
+         "Bodendiagonale berechnen",
+         "Dreieck aus Bodendiagonale und Höhe bilden",
+         "Raumdiagonale berechnen"
+        ],
+        "explanation": "Die Bodendiagonale wird im zweiten Dreieck zur Kathete."
+       },
+       {
+        "type": "idea",
+        "text": "Kurzform: d² = l² + b² + h². Du addierst alle drei Quadrate und ziehst dann die Wurzel.",
+        "icon": "⚡"
+       },
+       {
+        "type": "quiz",
+        "question": "Ein Fach misst 4 dm × 5 dm × 20 dm. Wie lang ist die Raumdiagonale?",
+        "options": [
+         "21 dm",
+         "29 dm",
+         "441 dm",
+         "20,6 dm"
+        ],
+        "answer": 0,
+        "explanation": "16 + 25 + 400 = 441 und √441 = 21."
+       },
+       {
+        "type": "classify",
+        "prompt": "Was brauchst du für die Aufgabe?",
+        "buckets": [
+         "ein Dreieck reicht",
+         "zwei Schritte im Raum"
+        ],
+        "items": [
+         {
+          "text": "Abstand zweier Punkte auf einer Karte",
+          "bucket": 0
+         },
+         {
+          "text": "Stab schräg durch eine Kiste",
+          "bucket": 1
+         },
+         {
+          "text": "Diagonale eines Posters",
+          "bucket": 0
+         },
+         {
+          "text": "Seil von einer Bodenecke zur gegenüberliegenden Deckenecke",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Sobald drei Richtungen beteiligt sind, rechnest du räumlich."
+       },
+       {
+        "type": "binary",
+        "question": "Passt ein 66 cm langer, starrer Stab in die Kühlbox mit 65 cm Raumdiagonale?",
+        "options": [
+         "Nein",
+         "Ja"
+        ],
+        "answer": 0,
+        "explanation": "Keine Strecke im Quader ist länger als die Raumdiagonale."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Abstand: √(Δx² + Δy²).",
+         "Im Raum: √(l² + b² + h²).",
+         "Suche immer zuerst das rechtwinklige Dreieck."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u3l3",
+      "title": "Mittlere Änderungsrate",
+      "topic": "aenderungsrate",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Dein Akku fällt in 3 Stunden von 82 % auf 46 %. Wie viel verliert er im Schnitt pro Stunde?",
+        "options": [
+         "36 Prozentpunkte",
+         "12 Prozentpunkte",
+         "15 Prozentpunkte"
+        ],
+        "answer": 1,
+        "reveal": "(82 − 46) : 3 = 12."
+       },
+       {
+        "type": "idea",
+        "text": "Die mittlere Änderungsrate sagt, wie stark sich ein Wert im Schnitt pro Einheit ändert.",
+        "icon": "⏱️"
+       },
+       {
+        "type": "idea",
+        "text": "Differenzenquotient: (f(b) − f(a)) : (b − a). Oben steht die Änderung des Werts, unten die Länge des Intervalls.",
+        "icon": "➗"
+       },
+       {
+        "type": "quiz",
+        "question": "f(2) = 7 und f(6) = 31. Wie groß ist die mittlere Änderungsrate?",
+        "options": [
+         "6",
+         "24",
+         "4",
+         "9,5"
+        ],
+        "answer": 0,
+        "explanation": "(31 − 7) : (6 − 2) = 24 : 4 = 6."
+       },
+       {
+        "type": "idea",
+        "text": "Im Graphen ist das die Steigung der Sekante. Eine Sekante ist eine Gerade durch zwei Punkte der Kurve.",
+        "icon": "📉",
+        "visual": "sekante"
+       },
+       {
+        "type": "example",
+        "text": "f(x) = x² von 1 bis 4: (16 − 1) : (4 − 1) = 5.",
+        "icon": "✏️"
+       },
+       {
+        "type": "idea",
+        "text": "Die Einheit ist immer „Einheit oben pro Einheit unten“, zum Beispiel cm pro Tag.",
+        "icon": "🏷️"
+       },
+       {
+        "type": "fillgap",
+        "text": "Ein Trieb wächst in 5 Tagen von 14 cm auf 49 cm: 7 ___ .",
+        "chips": [
+         "cm",
+         "Tage pro cm",
+         "cm pro Tag"
+        ],
+        "answer": 2
+       },
+       {
+        "type": "binary",
+        "question": "Eine Regentonne hat eine Änderungsrate von −8 Litern pro Minute. Was heißt das?",
+        "options": [
+         "Sie wird leerer",
+         "Sie wird voller"
+        ],
+        "answer": 0,
+        "explanation": "Ein negatives Vorzeichen bedeutet: Der Wert nimmt ab."
+       },
+       {
+        "type": "classify",
+        "prompt": "Welches Vorzeichen hat die Rate?",
+        "buckets": [
+         "positiv",
+         "negativ",
+         "null"
+        ],
+        "items": [
+         {
+          "text": "Sparbetrag wächst",
+          "bucket": 0
+         },
+         {
+          "text": "Tee kühlt ab",
+          "bucket": 1
+         },
+         {
+          "text": "Fahrrad parkt: zurückgelegte Strecke",
+          "bucket": 2
+         },
+         {
+          "text": "Kerze brennt: Länge",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Zunahme ist positiv, Abnahme negativ, Stillstand null."
+       },
+       {
+        "type": "steps",
+        "intro": "f(x) = x². Du näherst dich der Stelle x = 3.",
+        "steps": [
+         {
+          "prompt": "Rate von 3 bis 4?",
+          "options": [
+           "7",
+           "6",
+           "16"
+          ],
+          "answer": 0,
+          "explanation": "(16 − 9) : 1 = 7."
+         },
+         {
+          "prompt": "Rate von 3 bis 3,1?",
+          "options": [
+           "0,61",
+           "6,1",
+           "9,61"
+          ],
+          "answer": 1,
+          "explanation": "(9,61 − 9) : 0,1 = 6,1."
+         },
+         {
+          "prompt": "Rate von 3 bis 3,01?",
+          "options": [
+           "6,1",
+           "0,0601",
+           "6,01"
+          ],
+          "answer": 2,
+          "explanation": "(9,0601 − 9) : 0,01 = 6,01."
+         }
+        ]
+       },
+       {
+        "type": "predict",
+        "question": "Das Intervall wird immer kürzer. Welchem Wert nähern sich die Raten an der Stelle 3?",
+        "options": [
+         "6",
+         "0",
+         "9"
+        ],
+        "answer": 0,
+        "reveal": "7, 6,1, 6,01 rücken immer näher an 6. Das ist die lokale Änderungsrate."
+       },
+       {
+        "type": "idea",
+        "text": "Die lokale Änderungsrate beschreibt einen einzigen Moment. Ein Tacho zeigt fast genau so einen Wert.",
+        "icon": "🚲"
+       },
+       {
+        "type": "binary",
+        "question": "Ein Wert steigt erst und fällt dann auf den Start zurück. Wie groß ist die mittlere Rate?",
+        "options": [
+         "0",
+         "sehr groß"
+        ],
+        "answer": 0,
+        "explanation": "Nur Anfang und Ende zählen. Dazwischen kann viel passieren."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "(f(b) − f(a)) : (b − a) ist die mittlere Änderungsrate.",
+         "Im Graphen siehst du sie als Steigung der Sekante.",
+         "Vorzeichen: Zunahme oder Abnahme. Einheit angeben.",
+         "Ganz kurze Intervalle führen zur lokalen Rate."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "u4",
+    "title": "Winkel und Seiten",
+    "lessons": [
+     {
+      "id": "u4l1",
+      "title": "sin, cos, tan und der Einheitskreis",
+      "topic": "trigonometrie",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Ein Förderband ist 6,4 m lang und steigt mit 23°. Reicht der Winkel, um die Höhe zu berechnen?",
+        "options": [
+         "Nein, man muss messen",
+         "Ja, mit Trigonometrie"
+        ],
+        "answer": 1,
+        "reveal": "Winkel und eine Seite genügen. Die Höhe ist etwa 2,5 m."
+       },
+       {
+        "type": "idea",
+        "text": "Vom Winkel α aus gesehen: Die Gegenkathete liegt gegenüber, die Ankathete liegt am Winkel. Die Hypotenuse liegt gegenüber dem rechten Winkel.",
+        "icon": "👀",
+        "visual": "sohcahtoa-dreieck"
+       },
+       {
+        "type": "idea",
+        "text": "sin α = Gegenkathete : Hypotenuse. cos α = Ankathete : Hypotenuse. tan α = Gegenkathete : Ankathete.",
+        "icon": "🧠"
+       },
+       {
+        "type": "classify",
+        "prompt": "Welches Verhältnis verbindet die beiden Seiten?",
+        "buckets": [
+         "Sinus",
+         "Kosinus",
+         "Tangens"
+        ],
+        "items": [
+         {
+          "text": "Gegenkathete und Hypotenuse",
+          "bucket": 0
+         },
+         {
+          "text": "Ankathete und Hypotenuse",
+          "bucket": 1
+         },
+         {
+          "text": "Gegenkathete und Ankathete",
+          "bucket": 2
+         }
+        ],
+        "explanation": "Schau, welche zwei Seiten vorkommen."
+       },
+       {
+        "type": "example",
+        "text": "Förderband: h = 6,4 m · sin 23° ≈ 2,50 m.",
+        "icon": "🏭"
+       },
+       {
+        "type": "steps",
+        "intro": "Eine Rutsche ist 4,2 m lang und 1,9 m hoch. Wie steil ist sie?",
+        "steps": [
+         {
+          "prompt": "Welches Verhältnis passt?",
+          "options": [
+           "cos α",
+           "sin α",
+           "tan α"
+          ],
+          "answer": 1,
+          "explanation": "Höhe ist Gegenkathete, Länge ist Hypotenuse."
+         },
+         {
+          "prompt": "Wie findest du α?",
+          "options": [
+           "α = sin⁻¹(1,9 : 4,2)",
+           "α = sin(1,9 : 4,2)",
+           "α = 4,2 : 1,9"
+          ],
+          "answer": 0,
+          "explanation": "sin⁻¹ liefert zum Verhältnis den Winkel."
+         },
+         {
+          "prompt": "Was kommt heraus?",
+          "options": [
+           "45°",
+           "63°",
+           "27°"
+          ],
+          "answer": 2,
+          "explanation": "α ≈ 26,9°."
+         }
+        ]
+       },
+       {
+        "type": "idea",
+        "text": "Der Einheitskreis hat den Radius 1. Zum Winkel α gehört der Punkt P(cos α | sin α).",
+        "icon": "⭕",
+        "visual": "einheitskreis"
+       },
+       {
+        "type": "binary",
+        "question": "α liegt zwischen 90° und 180°. Welches Vorzeichen hat cos α?",
+        "options": [
+         "positiv",
+         "negativ"
+        ],
+        "answer": 1,
+        "explanation": "Der Punkt liegt links von der y-Achse, also ist x negativ."
+       },
+       {
+        "type": "manipulate",
+        "prompt": "sin 30° = 0,5. Finde jetzt den zweiten Winkel mit sin α = 0,5.",
+        "visual": "unit-circle-live",
+        "min": 0,
+        "max": 360,
+        "step": 1,
+        "start": 30,
+        "target": {
+         "min": 149,
+         "max": 151
+        },
+        "liveLabel": "Winkel: {v}°",
+        "explanation": "Bei 150° ist der Punkt genauso hoch wie bei 30°. Es gilt 180° − 30° = 150°."
+       },
+       {
+        "type": "idea",
+        "text": "Sinus: zweite Lösung 180° − α. Kosinus: zweite Lösung 360° − α.",
+        "icon": "🪞"
+       },
+       {
+        "type": "quiz",
+        "question": "cos α = 0,7 hat gerundet die Lösung 45,6°. Wie heißt die zweite zwischen 0° und 360°?",
+        "options": [
+         "314,4°",
+         "134,4°",
+         "225,6°",
+         "44,4°"
+        ],
+        "answer": 0,
+        "explanation": "360° − 45,6° = 314,4°."
+       },
+       {
+        "type": "example",
+        "text": "sin α = 0,35: Der Taschenrechner zeigt gerundet 20,5°. Die zweite Lösung ist 180° − 20,5° = 159,5°.",
+        "icon": "🧮"
+       },
+       {
+        "type": "binary",
+        "question": "sin α = −0,5. Der Rechner zeigt −30°. Welche Winkel liegen in 0° bis 360°?",
+        "options": [
+         "210° und 330°",
+         "30° und 150°"
+        ],
+        "answer": 0,
+        "explanation": "Der Sinus ist unterhalb der x-Achse negativ: 180° + 30° und 360° − 30°."
+       },
+       {
+        "type": "fillgap",
+        "text": "tan α wiederholt sich alle ___ .",
+        "chips": [
+         "90°",
+         "180°",
+         "360°"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "recap",
+        "points": [
+         "sin, cos, tan sind Seitenverhältnisse im rechtwinkligen Dreieck.",
+         "Am Einheitskreis: P(cos α | sin α).",
+         "Zweite Lösung: sin mit 180° − α, cos mit 360° − α."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u4l2",
+      "title": "Sinussatz und Kosinussatz",
+      "topic": "trigonometrie",
+      "cards": [
+       {
+        "type": "quiz",
+        "question": "Ein Dreieck hat keinen rechten Winkel. Darfst du sin α = Gegenkathete : Hypotenuse benutzen?",
+        "options": [
+         "Nein, es gibt dort keine Hypotenuse",
+         "Ja, immer",
+         "Ja, mit der längsten Seite",
+         "Nur bei spitzen Winkeln"
+        ],
+        "answer": 0,
+        "explanation": "Diese Verhältnisse gelten nur mit rechtem Winkel. Sonst helfen Sinussatz und Kosinussatz."
+       },
+       {
+        "type": "idea",
+        "text": "Im allgemeinen Dreieck liegt a gegenüber α, b gegenüber β und c gegenüber γ.",
+        "icon": "🔺",
+        "visual": "sinussatz-dreieck"
+       },
+       {
+        "type": "idea",
+        "text": "Sinussatz: a : sin α = b : sin β = c : sin γ.",
+        "icon": "⚖️"
+       },
+       {
+        "type": "binary",
+        "question": "Wann kannst du den Sinussatz direkt ansetzen?",
+        "options": [
+         "bei drei bekannten Seiten",
+         "bei einem Paar aus Seite und Gegenwinkel und einem weiteren Stück"
+        ],
+        "answer": 1,
+        "explanation": "Du brauchst ein vollständiges Paar. Bei drei Seiten fehlt jeder Winkel."
+       },
+       {
+        "type": "steps",
+        "intro": "Über einem Teich: c = 85 m, α = 48°, β = 67°. Gesucht ist a.",
+        "steps": [
+         {
+          "prompt": "Wie groß ist γ?",
+          "options": [
+           "65°",
+           "115°",
+           "75°"
+          ],
+          "answer": 0,
+          "explanation": "180° − 48° − 67° = 65°."
+         },
+         {
+          "prompt": "Welche Gleichung stimmt?",
+          "options": [
+           "a = 85 · sin 65° : sin 48°",
+           "a = 85 · sin 48° : sin 65°",
+           "a = 85 · sin 48°"
+          ],
+          "answer": 1,
+          "explanation": "a : sin α = c : sin γ."
+         },
+         {
+          "prompt": "Wie lang ist a?",
+          "options": [
+           "103,7 m",
+           "63,2 m",
+           "69,7 m"
+          ],
+          "answer": 2,
+          "explanation": "a ≈ 69,7 m."
+         }
+        ]
+       },
+       {
+        "type": "idea",
+        "text": "Kosinussatz: c² = a² + b² − 2ab · cos γ. γ liegt der gesuchten Seite c gegenüber.",
+        "icon": "🧷"
+       },
+       {
+        "type": "predict",
+        "question": "Was wird aus dem Kosinussatz bei γ = 90°?",
+        "options": [
+         "c² = a² + b²",
+         "c² = a² − b²",
+         "c = a + b"
+        ],
+        "answer": 0,
+        "reveal": "cos 90° = 0, der letzte Teil fällt weg. Übrig bleibt Pythagoras."
+       },
+       {
+        "type": "example",
+        "text": "Zwei Wege mit 3,4 km und 5,1 km, Winkel 72°: c² ≈ 26,85, also c ≈ 5,18 km.",
+        "icon": "🥾"
+       },
+       {
+        "type": "fillgap",
+        "text": "Für die Seite a gilt: a² = b² + c² − 2bc · cos ___ .",
+        "chips": [
+         "α",
+         "β",
+         "γ"
+        ],
+        "answer": 0
+       },
+       {
+        "type": "idea",
+        "text": "Drei Seiten bekannt? Stelle um: cos γ = (a² + b² − c²) : (2ab).",
+        "icon": "🔧"
+       },
+       {
+        "type": "quiz",
+        "question": "a = 7, b = 9, c = 12. Wie groß ist γ ungefähr?",
+        "options": [
+         "96,4°",
+         "83,6°",
+         "90°",
+         "48,2°"
+        ],
+        "answer": 0,
+        "explanation": "cos γ = (49 + 81 − 144) : 126 ≈ −0,111. Also γ ≈ 96,4°."
+       },
+       {
+        "type": "classify",
+        "prompt": "Welchen Satz brauchst du zuerst?",
+        "buckets": [
+         "Sinussatz",
+         "Kosinussatz"
+        ],
+        "items": [
+         {
+          "text": "zwei Winkel und eine Seite",
+          "bucket": 0
+         },
+         {
+          "text": "drei Seiten",
+          "bucket": 1
+         },
+         {
+          "text": "zwei Seiten und der Winkel dazwischen",
+          "bucket": 1
+         },
+         {
+          "text": "eine Seite, ihr Gegenwinkel und eine weitere Seite",
+          "bucket": 0
+         }
+        ],
+        "explanation": "Mit Paar aus Seite und Gegenwinkel: Sinussatz. Sonst: Kosinussatz."
+       },
+       {
+        "type": "idea",
+        "text": "Vorsicht: Suchst du mit dem Sinussatz einen Winkel, kann auch 180° − β passen. Prüfe die Winkelsumme.",
+        "icon": "⚠️"
+       },
+       {
+        "type": "binary",
+        "question": "α = 100°. Kann mit dem Sinussatz β = 130° herauskommen?",
+        "options": [
+         "Ja",
+         "Nein"
+        ],
+        "answer": 1,
+        "explanation": "100° + 130° ist schon mehr als 180°."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Sinussatz: braucht ein Paar aus Seite und Gegenwinkel.",
+         "Kosinussatz: zwei Seiten mit Zwischenwinkel oder drei Seiten.",
+         "Bei 90° wird der Kosinussatz zum Pythagoras."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "flashcards": [
+  {
+   "id": "ma-c1",
+   "topic": "parabeln",
+   "type": "cloze",
+   "cloze": "f(x) = a(x − d)² + e hat den Scheitel S( {{d}} | {{e}} )."
+  },
+  {
+   "id": "ma-c2",
+   "topic": "parabeln",
+   "type": "cloze",
+   "cloze": "Ist a negativ, ist die Parabel nach {{unten}} geöffnet."
+  },
+  {
+   "id": "ma-c3",
+   "topic": "parabeln",
+   "type": "cloze",
+   "cloze": "Bei |a| > 1 ist die Parabel {{schmaler}} als die Normalparabel."
+  },
+  {
+   "id": "ma-c4",
+   "topic": "parabeln",
+   "type": "classic",
+   "front": "Wohin verschiebt (x + 6)² die Normalparabel?",
+   "back": "Um 6 Einheiten nach links."
+  },
+  {
+   "id": "ma-c5",
+   "topic": "parabeln",
+   "type": "cloze",
+   "cloze": "Die x-Koordinate des Scheitels ist xₛ = {{−b : (2a)}}."
+  },
+  {
+   "id": "ma-c6",
+   "topic": "parabeln",
+   "type": "classic",
+   "front": "Wie ergänzt du x² + bx quadratisch?",
+   "back": "Halbiere b, quadriere, addiere das Ergebnis und ziehe es wieder ab."
+  },
+  {
+   "id": "ma-c7",
+   "topic": "parabeln",
+   "type": "classic",
+   "front": "Was sind Nullstellen?",
+   "back": "Stellen, an denen die Funktion null ergibt. Der Graph berührt oder schneidet dort die x-Achse."
+  },
+  {
+   "id": "ma-c8",
+   "topic": "parabeln",
+   "type": "cloze",
+   "cloze": "Die Diskriminante ist D = {{b² − 4ac}}."
+  },
+  {
+   "id": "ma-c9",
+   "topic": "parabeln",
+   "type": "cloze",
+   "cloze": "Ist D < 0, hat die Gleichung {{keine}} Lösung.",
+   "hint": "Denk an die Wurzel."
+  },
+  {
+   "id": "ma-c10",
+   "topic": "parabeln",
+   "type": "classic",
+   "front": "Wie lautet die Lösungsformel für ax² + bx + c = 0?",
+   "back": "x = (−b ± √(b² − 4ac)) : (2a)"
+  },
+  {
+   "id": "ma-c11",
+   "topic": "parabeln",
+   "type": "cloze",
+   "cloze": "Mit den Nullstellen x₁ und x₂ gilt f(x) = a · {{(x − x₁)(x − x₂)}}."
+  },
+  {
+   "id": "ma-c12",
+   "topic": "parabeln",
+   "type": "classic",
+   "front": "Wie löst du ax² + bx = 0 am schnellsten?",
+   "back": "x ausklammern und jeden Faktor gleich 0 setzen."
+  },
+  {
+   "id": "ma-c13",
+   "topic": "extremwert",
+   "type": "cloze",
+   "cloze": "Bei einer quadratischen Funktion liegt der größte oder kleinste Wert im {{Scheitel}}."
+  },
+  {
+   "id": "ma-c14",
+   "topic": "extremwert",
+   "type": "cloze",
+   "cloze": "Ein Maximum gibt es, wenn a {{kleiner}} als 0 ist."
+  },
+  {
+   "id": "ma-c15",
+   "topic": "extremwert",
+   "type": "classic",
+   "front": "Was bedeuten xₛ und yₛ in einer Optimierungsaufgabe?",
+   "back": "xₛ: bei welcher Wahl das Beste eintritt. yₛ: wie groß dieser beste Wert ist."
+  },
+  {
+   "id": "ma-c16",
+   "topic": "extremwert",
+   "type": "classic",
+   "front": "Was prüfst du nach dem Rechnen in einer Sachaufgabe?",
+   "back": "Ob das Ergebnis im erlaubten Bereich liegt, und die Einheit."
+  },
+  {
+   "id": "ma-c17",
+   "topic": "pythagoras",
+   "type": "cloze",
+   "cloze": "Im rechtwinkligen Dreieck gilt a² + b² = {{c²}}."
+  },
+  {
+   "id": "ma-c18",
+   "topic": "pythagoras",
+   "type": "classic",
+   "front": "Was ist die Hypotenuse?",
+   "back": "Die längste Seite. Sie liegt gegenüber dem rechten Winkel."
+  },
+  {
+   "id": "ma-c19",
+   "topic": "pythagoras",
+   "type": "cloze",
+   "cloze": "Die beiden Seiten am rechten Winkel heißen {{Katheten}}."
+  },
+  {
+   "id": "ma-c20",
+   "topic": "pythagoras",
+   "type": "classic",
+   "front": "Wie berechnest du eine fehlende Kathete?",
+   "back": "Hypotenuse² minus andere Kathete², dann die Wurzel ziehen."
+  },
+  {
+   "id": "ma-c21",
+   "topic": "pythagoras",
+   "type": "classic",
+   "front": "Was besagt die Umkehrung des Satzes von Pythagoras?",
+   "back": "Gilt a² + b² = c², dann liegt gegenüber von c ein rechter Winkel."
+  },
+  {
+   "id": "ma-c22",
+   "topic": "pythagoras",
+   "type": "cloze",
+   "cloze": "Abstand zweier Punkte: d = √( {{Δx² + Δy²}} )."
+  },
+  {
+   "id": "ma-c23",
+   "topic": "pythagoras",
+   "type": "cloze",
+   "cloze": "Raumdiagonale im Quader: d² = {{l² + b² + h²}}."
+  },
+  {
+   "id": "ma-c24",
+   "topic": "pythagoras",
+   "type": "classic",
+   "front": "Was bedeutet Δx?",
+   "back": "Der Unterschied der x-Werte, also x₂ − x₁."
+  },
+  {
+   "id": "ma-c25",
+   "topic": "pythagoras",
+   "type": "cloze",
+   "cloze": "Abstand zweier Punkte: Die Unterschiede in x und y erst {{quadrieren}}, dann addieren, zum Schluss die Wurzel ziehen."
+  },
+  {
+   "id": "ma-c26",
+   "topic": "aenderungsrate",
+   "type": "cloze",
+   "cloze": "Mittlere Änderungsrate: (f(b) − f(a)) : ( {{b − a}} )."
+  },
+  {
+   "id": "ma-c27",
+   "topic": "aenderungsrate",
+   "type": "classic",
+   "front": "Was ist eine Sekante?",
+   "back": "Eine Gerade, die eine Kurve in zwei Punkten schneidet."
+  },
+  {
+   "id": "ma-c28",
+   "topic": "aenderungsrate",
+   "type": "cloze",
+   "cloze": "Im Graphen zeigt sich die mittlere Änderungsrate als Steigung einer Geraden durch zwei Kurvenpunkte. Sie heißt {{Sekante}}."
+  },
+  {
+   "id": "ma-c29",
+   "topic": "aenderungsrate",
+   "type": "classic",
+   "front": "Was bedeutet eine negative Änderungsrate?",
+   "back": "Der Wert nimmt im Durchschnitt ab."
+  },
+  {
+   "id": "ma-c30",
+   "topic": "aenderungsrate",
+   "type": "classic",
+   "front": "Welche Einheit hat die Rate, wenn m gegen s aufgetragen ist?",
+   "back": "Meter pro Sekunde (m/s)."
+  },
+  {
+   "id": "ma-c31",
+   "topic": "aenderungsrate",
+   "type": "cloze",
+   "cloze": "Wird das Intervall immer kürzer, nähert man sich der {{lokalen}} Änderungsrate."
+  },
+  {
+   "id": "ma-c32",
+   "topic": "trigonometrie",
+   "type": "cloze",
+   "cloze": "sin α = {{Gegenkathete}} : Hypotenuse"
+  },
+  {
+   "id": "ma-c33",
+   "topic": "trigonometrie",
+   "type": "cloze",
+   "cloze": "cos α = {{Ankathete}} : Hypotenuse"
+  },
+  {
+   "id": "ma-c34",
+   "topic": "trigonometrie",
+   "type": "cloze",
+   "cloze": "tan α = Gegenkathete : {{Ankathete}}"
+  },
+  {
+   "id": "ma-c35",
+   "topic": "trigonometrie",
+   "type": "classic",
+   "front": "Welche Koordinaten hat der Punkt zum Winkel α am Einheitskreis?",
+   "back": "P(cos α | sin α)"
+  },
+  {
+   "id": "ma-c36",
+   "topic": "trigonometrie",
+   "type": "classic",
+   "front": "Wie findest du zu sin α den zweiten Winkel?",
+   "back": "180° − α. Zeigt der Rechner ein negatives α, addierst du zu diesem Wert noch 360°."
+  },
+  {
+   "id": "ma-c37",
+   "topic": "trigonometrie",
+   "type": "classic",
+   "front": "Wie findest du zu cos α den zweiten Winkel?",
+   "back": "360° − α"
+  },
+  {
+   "id": "ma-c38",
+   "topic": "trigonometrie",
+   "type": "cloze",
+   "cloze": "Sinussatz: a : sin α = b : {{sin β}}"
+  },
+  {
+   "id": "ma-c39",
+   "topic": "trigonometrie",
+   "type": "cloze",
+   "cloze": "Kosinussatz: c² = a² + b² − {{2ab · cos γ}}"
+  },
+  {
+   "id": "ma-c40",
+   "topic": "trigonometrie",
+   "type": "classic",
+   "front": "Wann nimmst du den Kosinussatz?",
+   "back": "Bei zwei Seiten mit Zwischenwinkel oder bei drei Seiten."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ma-q1",
+   "topic": "parabeln",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Welchen Scheitel hat f(x) = 4(x + 1)² − 9?",
+   "options": [
+    "S(−1 | −9)",
+    "S(1 | −9)",
+    "S(−1 | 9)",
+    "S(4 | −9)"
+   ],
+   "answer": 0,
+   "explanation": "x + 1 bedeutet d = −1. Hinten steht e = −9."
+  },
+  {
+   "id": "ma-q2",
+   "topic": "parabeln",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Wie sieht y = −0,2x² im Vergleich zur Normalparabel aus?",
+   "options": [
+    "breiter und nach unten offen",
+    "schmaler und nach unten offen",
+    "breiter und nach oben offen",
+    "um 0,2 nach unten verschoben"
+   ],
+   "answer": 0,
+   "explanation": "|a| = 0,2 < 1 macht breiter, das Minus dreht nach unten."
+  },
+  {
+   "id": "ma-q3",
+   "topic": "parabeln",
+   "type": "number",
+   "difficulty": 2,
+   "question": "f(x) = x² − 14x + 40. Wie groß ist die y-Koordinate des Scheitels?",
+   "answer": -9,
+   "tolerance": 0,
+   "explanation": "xₛ = 14 : 2 = 7. f(7) = 49 − 98 + 40 = −9.",
+   "tips": [
+    "Berechne zuerst xₛ."
+   ]
+  },
+  {
+   "id": "ma-q4",
+   "topic": "parabeln",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Berechne die größere Nullstelle von f(x) = x² − 2x − 24.",
+   "answer": 6,
+   "tolerance": 0,
+   "explanation": "x = (2 ± √(4 + 96)) : 2 = (2 ± 10) : 2. Die Lösungen sind 6 und −4."
+  },
+  {
+   "id": "ma-q5",
+   "topic": "parabeln",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Wie viele Nullstellen hat f(x) = 3x² − 5x + 4?",
+   "options": [
+    "keine",
+    "genau eine",
+    "zwei",
+    "unendlich viele"
+   ],
+   "answer": 0,
+   "explanation": "D = 25 − 48 = −23 < 0."
+  },
+  {
+   "id": "ma-q6",
+   "topic": "parabeln",
+   "type": "number",
+   "difficulty": 3,
+   "question": "Eine Parabel hat den Scheitel S(1 | −8) und geht durch P(3 | 12). Wie groß ist a?",
+   "answer": 5,
+   "tolerance": 0,
+   "explanation": "12 = a · (3 − 1)² − 8, also 20 = 4a und a = 5."
+  },
+  {
+   "id": "ma-q7",
+   "topic": "parabeln",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Bringe f(x) = 2x² − 20x + 53 in die Scheitelform.",
+   "answer": "f(x) = 2(x − 5)² + 3",
+   "explanation": "2(x² − 10x) + 53 = 2(x² − 10x + 25 − 25) + 53 = 2(x − 5)² − 50 + 53 = 2(x − 5)² + 3."
+  },
+  {
+   "id": "ma-q8",
+   "topic": "parabeln",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Welcher Term hat die Nullstellen 4 und −7?",
+   "options": [
+    "(x − 4)(x + 7)",
+    "(x + 4)(x − 7)",
+    "(x − 4)(x − 7)",
+    "x(x − 4) + 7"
+   ],
+   "answer": 0,
+   "explanation": "Bei x = 4 wird die erste Klammer 0, bei x = −7 die zweite."
+  },
+  {
+   "id": "ma-q9",
+   "topic": "extremwert",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Der Gewinn eines Verleihs ist G(x) = −3x² + 84x − 300 (in Euro), x ist die Leihgebühr in Euro. Bei welcher Gebühr ist der Gewinn am größten? Antwort in Euro.",
+   "answer": 14,
+   "tolerance": 0,
+   "explanation": "xₛ = −84 : (2 · (−3)) = 14."
+  },
+  {
+   "id": "ma-q10",
+   "topic": "extremwert",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Eine Teeprobe bewertet den Geschmack mit N(t) = −5t² + 18t + 1,2 Punkten bei t Minuten Ziehzeit. Wie viele Punkte sind höchstens möglich? Auf eine Nachkommastelle.",
+   "answer": 17.4,
+   "tolerance": 0.05,
+   "explanation": "tₛ = −18 : (−10) = 1,8. N(1,8) = −16,2 + 32,4 + 1,2 = 17,4.",
+   "tips": [
+    "Erst die beste Ziehzeit, dann die Punkte."
+   ]
+  },
+  {
+   "id": "ma-q11",
+   "topic": "extremwert",
+   "type": "number",
+   "difficulty": 3,
+   "question": "Aus einer dreieckigen Holzplatte mit rechtem Winkel und Katheten 72 cm und 48 cm wird an der Ecke mit dem rechten Winkel ein Rechteck ausgeschnitten. Für die Seite x (an der 72-cm-Kante) gilt A(x) = x · (48 − 2x : 3). Wie groß ist die größte Fläche in cm²?",
+   "answer": 864,
+   "tolerance": 0,
+   "explanation": "Die Nullstellen sind 0 und 72, der Scheitel liegt bei x = 36. A(36) = 36 · 24 = 864."
+  },
+  {
+   "id": "ma-q12",
+   "topic": "extremwert",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "K(x) = 2x² − 24x + 90 beschreibt Kosten. Was liefert der Scheitel (6 | 18)?",
+   "options": [
+    "Bei x = 6 sind die Kosten mit 18 am kleinsten",
+    "Bei x = 18 sind die Kosten mit 6 am kleinsten",
+    "Bei x = 6 sind die Kosten mit 18 am größten",
+    "Die Kosten sind bei x = 6 gleich null"
+   ],
+   "answer": 0,
+   "explanation": "a = 2 > 0, also ist der Scheitel ein Minimum."
+  },
+  {
+   "id": "ma-q13",
+   "topic": "pythagoras",
+   "type": "number",
+   "difficulty": 1,
+   "question": "Die Katheten sind 16 cm und 63 cm lang. Wie lang ist die Hypotenuse in cm?",
+   "answer": 65,
+   "tolerance": 0,
+   "explanation": "√(256 + 3969) = √4225 = 65."
+  },
+  {
+   "id": "ma-q14",
+   "topic": "pythagoras",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Ein rechteckiges Banner hat eine Diagonale von 8,5 m und ist 7,7 m hoch. Wie breit ist es? In Metern, auf eine Nachkommastelle.",
+   "answer": 3.6,
+   "tolerance": 0.05,
+   "explanation": "√(8,5² − 7,7²) = √(72,25 − 59,29) = √12,96 = 3,6.",
+   "tips": [
+    "Die Diagonale ist die Hypotenuse."
+   ]
+  },
+  {
+   "id": "ma-q15",
+   "topic": "pythagoras",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Welche Seitenlängen ergeben ein rechtwinkliges Dreieck?",
+   "options": [
+    "13, 84, 85",
+    "9, 11, 14",
+    "15, 17, 21",
+    "8, 12, 16"
+   ],
+   "answer": 0,
+   "explanation": "13² + 84² = 169 + 7056 = 7225 = 85²."
+  },
+  {
+   "id": "ma-q16",
+   "topic": "pythagoras",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Wie groß ist der Abstand zwischen A(−4 | 7) und B(5 | −5)?",
+   "answer": 15,
+   "tolerance": 0,
+   "explanation": "Δx = 9, Δy = −12. √(81 + 144) = 15."
+  },
+  {
+   "id": "ma-q17",
+   "topic": "pythagoras",
+   "type": "number",
+   "difficulty": 3,
+   "question": "Eine Transportkiste ist innen 90 cm lang, 60 cm breit und 40 cm hoch. Wie lang darf eine Stange höchstens sein? In cm, auf ganze Zentimeter abgerundet.",
+   "answer": 115,
+   "tolerance": 0,
+   "explanation": "√(8100 + 3600 + 1600) = √13300 ≈ 115,3. Abgerundet sind das 115 cm."
+  },
+  {
+   "id": "ma-q18",
+   "topic": "aenderungsrate",
+   "type": "number",
+   "difficulty": 1,
+   "question": "f(1) = 4 und f(5) = 32. Wie groß ist die mittlere Änderungsrate?",
+   "answer": 7,
+   "tolerance": 0,
+   "explanation": "(32 − 4) : (5 − 1) = 28 : 4 = 7."
+  },
+  {
+   "id": "ma-q19",
+   "topic": "aenderungsrate",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Ein Tank enthält anfangs 540 Liter, nach 12 Minuten 312 Liter. Welche Angabe stimmt?",
+   "options": [
+    "−19 Liter pro Minute",
+    "19 Liter pro Minute",
+    "−26 Liter pro Minute",
+    "−228 Liter pro Minute"
+   ],
+   "answer": 0,
+   "explanation": "(312 − 540) : 12 = −19. Das Minus zeigt die Abnahme."
+  },
+  {
+   "id": "ma-q20",
+   "topic": "aenderungsrate",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "f(x) = x². Berechne die mittlere Änderungsrate von 5 bis 5,1 und vermute die lokale Rate bei 5.",
+   "answer": "10,1; lokale Rate etwa 10",
+   "explanation": "(26,01 − 25) : 0,1 = 10,1. Bei kürzeren Intervallen nähert sich der Wert 10."
+  },
+  {
+   "id": "ma-q21",
+   "topic": "trigonometrie",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Im rechtwinkligen Dreieck kennst du α und die Ankathete. Gesucht ist die Gegenkathete. Was nimmst du?",
+   "options": [
+    "Tangens",
+    "Sinus",
+    "Kosinus",
+    "Pythagoras allein"
+   ],
+   "answer": 0,
+   "explanation": "tan α verbindet Gegenkathete und Ankathete."
+  },
+  {
+   "id": "ma-q22",
+   "topic": "trigonometrie",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Eine Dachschräge steigt mit 38° an. Waagerecht gemessen ist sie 2,35 m lang. Wie viel Höhe gewinnt sie? In Metern, auf eine Nachkommastelle.",
+   "answer": 1.8,
+   "tolerance": 0.05,
+   "explanation": "h = 2,35 · tan 38° ≈ 1,8 m."
+  },
+  {
+   "id": "ma-q23",
+   "topic": "trigonometrie",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Welche Winkel zwischen 0° und 360° erfüllen cos α = −0,4 (gerundet)?",
+   "options": [
+    "113,6° und 246,4°",
+    "66,4° und 293,6°",
+    "113,6° und 66,4°",
+    "162,5° und 197,5°"
+   ],
+   "answer": 0,
+   "explanation": "cos⁻¹(−0,4) ≈ 113,6°. Die zweite Lösung ist 360° − 113,6° = 246,4°."
+  },
+  {
+   "id": "ma-q24",
+   "topic": "trigonometrie",
+   "type": "number",
+   "difficulty": 2,
+   "question": "In einem Dreieck sind a = 11 cm, α = 40° und β = 75°. Wie lang ist b? In cm, auf eine Nachkommastelle.",
+   "answer": 16.5,
+   "tolerance": 0.05,
+   "explanation": "b = 11 · sin 75° : sin 40° ≈ 16,5 cm."
+  },
+  {
+   "id": "ma-q25",
+   "topic": "trigonometrie",
+   "type": "number",
+   "difficulty": 3,
+   "question": "Zwei Seilstücke von 8 m und 13 m gehen vom selben Pflock aus und schließen 60° ein. Wie weit sind ihre freien Enden auseinander (in m)? Auf eine Nachkommastelle.",
+   "answer": 11.4,
+   "tolerance": 0.05,
+   "explanation": "c² = 64 + 169 − 2 · 8 · 13 · cos 60° = 129. c ≈ 11,4."
+  },
+  {
+   "id": "ma-q26",
+   "topic": "trigonometrie",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Du kennst alle drei Seiten eines Dreiecks ohne rechten Winkel. Womit findest du einen Winkel?",
+   "options": [
+    "Kosinussatz",
+    "Sinussatz",
+    "Satz des Pythagoras",
+    "Winkelsumme allein"
+   ],
+   "answer": 0,
+   "explanation": "Der Sinussatz braucht schon ein Paar aus Seite und Gegenwinkel."
+  }
+ ],
+ "drills": [
+  {
+   "id": "ma-d1",
+   "topic": "parabeln",
+   "title": "Parabel beschreiben und zeichnen",
+   "question": "Gegeben ist f(x) = −0,5(x − 4)² + 6. Nenne Scheitel, Öffnung und Form. Berechne f(2) und f(6) und skizziere den Graphen.",
+   "steps": [
+    "Ablesen: S(4 | 6).",
+    "a = −0,5: nach unten offen und breiter als normal.",
+    "f(2) = −0,5 · 4 + 6 = 4.",
+    "f(6) = −0,5 · 4 + 6 = 4.",
+    "S und beide Punkte eintragen und symmetrisch verbinden."
+   ],
+   "result": "S(4 | 6), f(2) = f(6) = 4",
+   "difficulty": 1
+  },
+  {
+   "id": "ma-d2",
+   "topic": "parabeln",
+   "title": "Scheitel und Nullstellen",
+   "question": "Gegeben ist f(x) = 2x² − 16x + 14. Berechne den Scheitel und die Nullstellen.",
+   "steps": [
+    "xₛ = 16 : 4 = 4.",
+    "yₛ = f(4) = 32 − 64 + 14 = −18.",
+    "2x² − 16x + 14 = 0 durch 2 teilen: x² − 8x + 7 = 0.",
+    "x = (8 ± √36) : 2.",
+    "x₁ = 7 und x₂ = 1."
+   ],
+   "result": "S(4 | −18), Nullstellen 1 und 7",
+   "tips": [
+    "Die Nullstellen liegen symmetrisch zum Scheitel."
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ma-d3",
+   "topic": "parabeln",
+   "title": "Term aus zwei Nullstellen und einem Punkt",
+   "question": "Eine Parabel hat die Nullstellen −3 und 5 und geht durch P(1 | −32). Bestimme den Term in faktorisierter Form und in allgemeiner Form.",
+   "steps": [
+    "Ansatz: f(x) = a(x + 3)(x − 5).",
+    "P einsetzen: −32 = a · 4 · (−4).",
+    "a = 2.",
+    "Ausmultiplizieren: 2(x² − 2x − 15).",
+    "f(x) = 2x² − 4x − 30."
+   ],
+   "result": "f(x) = 2(x + 3)(x − 5) = 2x² − 4x − 30",
+   "difficulty": 3
+  },
+  {
+   "id": "ma-d4",
+   "topic": "extremwert",
+   "title": "Kursgebühr festlegen",
+   "question": "Ein Töpferkurs kostet 24 € und hat 30 Anmeldungen. Jede Erhöhung um 1 € kostet 1 Anmeldung. Bei welcher Gebühr sind die Einnahmen am größten?",
+   "steps": [
+    "x = Anzahl der Erhöhungen.",
+    "E(x) = (24 + x)(30 − x).",
+    "Ausmultiplizieren: E(x) = −x² + 6x + 720.",
+    "xₛ = −6 : (−2) = 3.",
+    "Gebühr: 24 + 3 = 27 €.",
+    "Anmeldungen: 30 − 3 = 27. Einnahmen: 27 · 27 = 729 €."
+   ],
+   "result": "27 € Gebühr, 729 € Einnahmen",
+   "difficulty": 2
+  },
+  {
+   "id": "ma-d5",
+   "topic": "extremwert",
+   "title": "Sparsam mit dem E-Bike",
+   "question": "Der Verbrauch eines E-Bikes ist V(v) = 0,02v² − 0,72v + 11 (in Wh pro km, v in km/h). Bei welchem Tempo ist er am kleinsten? Wie viel Energie brauchst du dann für 35 km?",
+   "steps": [
+    "xₛ-Formel: v = 0,72 : (2 · 0,02) = 18.",
+    "V(18) = 0,02 · 324 − 0,72 · 18 + 11.",
+    "V(18) = 6,48 − 12,96 + 11 = 4,52.",
+    "a = 0,02 > 0, also ist es ein Minimum.",
+    "35 km: 35 · 4,52 = 158,2 Wh."
+   ],
+   "result": "18 km/h, 4,52 Wh pro km, 158,2 Wh für 35 km",
+   "difficulty": 3
+  },
+  {
+   "id": "ma-d6",
+   "topic": "pythagoras",
+   "title": "Dreieck im Koordinatensystem",
+   "question": "Gegeben sind A(0 | 0), B(12 | 5) und C(−5 | 12). Berechne alle Seitenlängen und prüfe, ob ein rechter Winkel vorliegt.",
+   "steps": [
+    "AB = √(144 + 25) = 13.",
+    "AC = √(25 + 144) = 13.",
+    "BC = √(17² + 7²) = √338 ≈ 18,38.",
+    "Längste Seite ist BC.",
+    "13² + 13² = 338, also rechtwinklig bei A."
+   ],
+   "result": "AB = AC = 13, BC = √338; rechter Winkel bei A",
+   "difficulty": 2
+  },
+  {
+   "id": "ma-d7",
+   "topic": "pythagoras",
+   "title": "Lichterkette im Gartenhaus",
+   "question": "Ein quaderförmiger Raum ist 3,6 m lang, 2,7 m breit und 2,4 m hoch. Eine Kette soll gerade von einer Bodenecke zur gegenüberliegenden Deckenecke. Reichen 5 m?",
+   "steps": [
+    "Bodendiagonale: √(3,6² + 2,7²) = 4,5 m.",
+    "Raumdiagonale: √(4,5² + 2,4²).",
+    "4,5² + 2,4² = 26,01.",
+    "√26,01 = 5,1 m.",
+    "5 m sind 10 cm zu kurz."
+   ],
+   "result": "Nein, nötig sind 5,1 m",
+   "difficulty": 3
+  },
+  {
+   "id": "ma-d8",
+   "topic": "aenderungsrate",
+   "title": "Höhenprofil einer Radtour",
+   "question": "Nach 4 km bist du auf 310 m Höhe, nach 10 km auf 532 m, nach 16 km auf 406 m. Berechne die mittlere Änderungsrate für beide Abschnitte und für die ganze Strecke.",
+   "steps": [
+    "Erster Abschnitt: (532 − 310) : 6 = 37 m pro km.",
+    "Zweiter Abschnitt: (406 − 532) : 6 = −21 m pro km.",
+    "Gesamt: (406 − 310) : 12 = 8 m pro km.",
+    "Deutung: erst bergauf, dann bergab, im Mittel leicht bergauf."
+   ],
+   "result": "37 m/km, −21 m/km, 8 m/km",
+   "difficulty": 2
+  },
+  {
+   "id": "ma-d9",
+   "topic": "trigonometrie",
+   "title": "Böschung vermessen",
+   "question": "Eine gerade Böschung ist schräg gemessen 7,5 m lang und 2,9 m hoch. Berechne den Neigungswinkel und die waagerechte Länge.",
+   "steps": [
+    "sin α = 2,9 : 7,5.",
+    "α = sin⁻¹(2,9 : 7,5) ≈ 22,7°.",
+    "Waagerecht: √(7,5² − 2,9²).",
+    "√(56,25 − 8,41) = √47,84 ≈ 6,92 m."
+   ],
+   "result": "α ≈ 22,7°, waagerecht ≈ 6,92 m",
+   "difficulty": 2
+  },
+  {
+   "id": "ma-d10",
+   "topic": "trigonometrie",
+   "title": "Beet mit drei Ecken",
+   "question": "Ein dreieckiges Beet hat die Seiten a = 14 m und b = 9 m, dazwischen γ = 110°. Berechne die Seite c und den Winkel α.",
+   "steps": [
+    "c² = 14² + 9² − 2 · 14 · 9 · cos 110°.",
+    "c² ≈ 363,19, also c ≈ 19,06 m.",
+    "sin α = 14 · sin 110° : c.",
+    "sin α ≈ 0,6903.",
+    "α ≈ 43,7°. Stumpf kann α nicht sein, weil γ schon stumpf ist."
+   ],
+   "result": "c ≈ 19,06 m, α ≈ 43,7°",
+   "difficulty": 3
+  }
+ ]
+}

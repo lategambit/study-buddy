@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 250 250 250;
+    --surface: 255 255 255;
+    --surface-2: 244 244 245;
+    --border: 228 228 231;
+    --text: 24 24 27;
+    --muted: 113 113 122;
+    --accent: 79 70 229;
+  }
+
+  .dark {
+    --bg: 9 9 11;
+    --surface: 24 24 27;
+    --surface-2: 39 39 42;
+    --border: 39 39 42;
+    --text: 244 244 245;
+    --muted: 161 161 170;
+    --accent: 129 140 248;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-bg text-text antialiased;
+    font-family: theme('fontFamily.sans');
+    overscroll-behavior-y: none;
+    margin: 0;
+  }
+
+  /* The accent is overridable per-subject/book via an inline --accent. */
+  [data-accent] {
+    --accent: var(--accent-rgb);
+  }
+
+  ::selection {
+    background: rgb(var(--accent) / 0.25);
+  }
+}
+
+@layer utilities {
+  /* Apple-style glass — used ONLY for the floating tab bar and sheets. */
+  .glass {
+    background: rgb(var(--surface) / 0.72);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgb(var(--text) / 0.08);
+  }
+
+  .pad-safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pad-safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Reader-Typografie : ruhige Flächen, perfekte Lesbarkeit. */
+  .reader-prose {
+    line-height: 1.62;
+    word-wrap: break-word;
+  }
+  .reader-prose > *:first-child {
+    margin-top: 0;
+  }
+  .reader-prose h1 {
+    font-size: 1.5em;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 1.4em 0 0.5em;
+  }
+  .reader-prose h2 {
+    font-size: 1.26em;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 1.6em 0 0.45em;
+  }
+  .reader-prose h3 {
+    font-size: 1.08em;
+    font-weight: 700;
+    margin: 1.3em 0 0.3em;
+  }
+  .reader-prose p {
+    margin: 0 0 1em;
+  }
+  .reader-prose ul,
+  .reader-prose ol {
+    margin: 0 0 1em;
+    padding-left: 1.4em;
+  }
+  .reader-prose li {
+    margin: 0.3em 0;
+  }
+  .reader-prose li::marker {
+    opacity: 0.5;
+  }
+  .reader-prose blockquote {
+    margin: 1em 0;
+    padding: 0.55em 1em;
+    border-left: 3px solid currentColor;
+    border-radius: 0 10px 10px 0;
+    background: rgb(128 128 128 / 0.08);
+  }
+  .reader-prose code {
+    font-family: ui-monospace, 'JetBrains Mono', monospace;
+    font-size: 0.88em;
+    padding: 0.1em 0.35em;
+    border-radius: 5px;
+    background: rgb(128 128 128 / 0.18);
+  }
+  .reader-prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.1em 0;
+    font-size: 0.9em;
+  }
+  .reader-prose th,
+  .reader-prose td {
+    border: 1px solid rgb(128 128 128 / 0.3);
+    padding: 0.4em 0.6em;
+    text-align: left;
+  }
+  .reader-prose th {
+    font-weight: 700;
+    background: rgb(128 128 128 / 0.1);
+  }
+  .reader-prose strong {
+    font-weight: 700;
+  }
+  .reader-prose a {
+    color: inherit;
+    text-decoration: underline;
+  }
+  .reader-prose hr {
+    border: none;
+    border-top: 1px solid rgb(128 128 128 / 0.3);
+    margin: 1.7em 0;
+  }
+
+  /* respect reduced motion globally for CSS animations */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}

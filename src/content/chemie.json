@@ -1,0 +1,2209 @@
+{
+ "subject": "chemie",
+ "name": "Chemie",
+ "emoji": "🧪",
+ "active": true,
+ "hasSchulaufgaben": true,
+ "topics": [
+  {
+   "id": "redox",
+   "name": "Redoxreaktionen"
+  },
+  {
+   "id": "epa",
+   "name": "Molekülbau"
+  },
+  {
+   "id": "polaritaet",
+   "name": "Polarität"
+  },
+  {
+   "id": "ww",
+   "name": "Kräfte zwischen Teilchen"
+  },
+  {
+   "id": "kw",
+   "name": "Kohlenwasserstoffe und funktionelle Gruppen"
+  }
+ ],
+ "path": {
+  "units": [
+   {
+    "id": "u1",
+    "title": "Elektronen wandern",
+    "lessons": [
+     {
+      "id": "u1l1",
+      "title": "Geben und Nehmen",
+      "topic": "redox",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Ein Stück Magnesiumband verbrennt mit grellem Licht. Was passiert mit den Magnesiumatomen?",
+        "options": [
+         "Sie nehmen Elektronen auf",
+         "Sie geben Elektronen ab",
+         "An ihren Elektronen ändert sich nichts"
+        ],
+        "answer": 1,
+        "reveal": "Magnesium gibt Elektronen ab, und Sauerstoff nimmt sie auf. Genau dieses Weiterreichen schauen wir uns jetzt an."
+       },
+       {
+        "type": "idea",
+        "text": "Bei einer Redoxreaktion wandern Elektronen von einem Teilchen zum anderen. Ein Teilchen gibt ab, das andere nimmt auf.",
+        "icon": "🔁",
+        "visual": "redox-transfer"
+       },
+       {
+        "type": "idea",
+        "text": "Oxidation heißt Elektronenabgabe. Reduktion heißt Elektronenaufnahme. Beides passiert immer gleichzeitig.",
+        "icon": "⚖️"
+       },
+       {
+        "type": "binary",
+        "question": "Ein Kupfer-Ion Cu²⁺ wird zu einem Kupferatom Cu. Was ist das?",
+        "options": [
+         "Oxidation",
+         "Reduktion"
+        ],
+        "answer": 1,
+        "explanation": "Cu²⁺ + 2 e⁻ → Cu. Das Ion nimmt zwei Elektronen auf, also wird es reduziert."
+       },
+       {
+        "type": "example",
+        "text": "Magnesium: Mg → Mg²⁺ + 2 e⁻ (Oxidation). Sauerstoff: O₂ + 4 e⁻ → 2 O²⁻ (Reduktion).",
+        "icon": "🎇"
+       },
+       {
+        "type": "fillgap",
+        "text": "Bei der Oxidation werden Elektronen ___.",
+        "chips": [
+         "aufgenommen",
+         "abgegeben",
+         "verdoppelt"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "Damit die Elektronen aufgehen, nimmst du die Magnesium-Gleichung mal 2. Gesamt: 2 Mg + O₂ → 2 MgO.",
+        "icon": "🧮"
+       },
+       {
+        "type": "quiz",
+        "question": "Wie viele Elektronen wandern bei 2 Mg + O₂ → 2 MgO insgesamt?",
+        "options": [
+         "4",
+         "2",
+         "1",
+         "8"
+        ],
+        "answer": 0,
+        "explanation": "Jedes der 2 Mg-Atome gibt 2 Elektronen ab: 2 · 2 = 4. O₂ nimmt genau diese 4 auf."
+       },
+       {
+        "type": "idea",
+        "text": "Das Reduktionsmittel gibt Elektronen ab und wird selbst oxidiert. Das Oxidationsmittel nimmt Elektronen auf und wird selbst reduziert.",
+        "icon": "🤝"
+       },
+       {
+        "type": "classify",
+        "prompt": "Wer ist was?",
+        "buckets": [
+         "Oxidationsmittel",
+         "Reduktionsmittel"
+        ],
+        "items": [
+         {
+          "text": "O₂ beim Verbrennen von Magnesium",
+          "bucket": 0
+         },
+         {
+          "text": "Mg im brennenden Magnesiumband",
+          "bucket": 1
+         },
+         {
+          "text": "Cu²⁺, das zu Cu wird",
+          "bucket": 0
+         },
+         {
+          "text": "Al, das zu Al³⁺ wird",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Das Oxidationsmittel nimmt Elektronen auf. Das Reduktionsmittel liefert sie."
+       },
+       {
+        "type": "example",
+        "text": "Du wirfst ein Stück Magnesiumband in Salzsäure. Es sprudelt: Wasserstoffgas entsteht. Mg + 2 H⁺ → Mg²⁺ + H₂",
+        "icon": "🫧"
+       },
+       {
+        "type": "binary",
+        "question": "Was ist bei Mg + 2 H⁺ → Mg²⁺ + H₂ das Oxidationsmittel?",
+        "options": [
+         "H⁺",
+         "Mg"
+        ],
+        "answer": 0,
+        "explanation": "H⁺ nimmt Elektronen auf und wird zu H₂. Also ist H⁺ das Oxidationsmittel."
+       },
+       {
+        "type": "steps",
+        "intro": "Aluminium löst sich in Säure. Baue die Gesamtgleichung.",
+        "steps": [
+         {
+          "prompt": "Welche Oxidation passt?",
+          "options": [
+           "Al → Al³⁺ + 3 e⁻",
+           "Al + 3 e⁻ → Al³⁺",
+           "Al → Al²⁺ + 2 e⁻"
+          ],
+          "answer": 0,
+          "explanation": "Aluminium bildet Al³⁺ und gibt dabei 3 Elektronen ab."
+         },
+         {
+          "prompt": "Welche Reduktion passt?",
+          "options": [
+           "H₂ → 2 H⁺ + 2 e⁻",
+           "2 H⁺ + 2 e⁻ → H₂",
+           "H⁺ + 2 e⁻ → H"
+          ],
+          "answer": 1,
+          "explanation": "Zwei H⁺ nehmen zusammen 2 Elektronen auf."
+         },
+         {
+          "prompt": "Mit welchen Faktoren gehen die Elektronen auf?",
+          "options": [
+           "Oxidation · 3, Reduktion · 2",
+           "Oxidation · 1, Reduktion · 1",
+           "Oxidation · 2, Reduktion · 3"
+          ],
+          "answer": 2,
+          "explanation": "Das kleinste gemeinsame Vielfache von 3 und 2 ist 6."
+         }
+        ],
+        "outro": "Gesamt: 2 Al + 6 H⁺ → 2 Al³⁺ + 3 H₂"
+       },
+       {
+        "type": "predict",
+        "question": "Du legst ein Stück Kupferdraht in Salzsäure. Was beobachtest du?",
+        "options": [
+         "Es sprudelt heftig",
+         "Praktisch nichts",
+         "Der Draht löst sich sofort auf"
+        ],
+        "answer": 1,
+        "reveal": "Kupfer ist ein edles Metall. Es gibt seine Elektronen nicht an H⁺ ab."
+       },
+       {
+        "type": "binary",
+        "question": "Kann es eine Oxidation ganz ohne Reduktion geben?",
+        "options": [
+         "Ja",
+         "Nein"
+        ],
+        "answer": 1,
+        "explanation": "Abgegebene Elektronen bleiben nicht frei herumliegen. Ein anderes Teilchen muss sie aufnehmen."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Oxidation: Elektronen abgeben. Reduktion: Elektronen aufnehmen.",
+         "Reduktionsmittel geben ab, Oxidationsmittel nehmen auf.",
+         "Am Ende darf kein Elektron übrig bleiben oder fehlen.",
+         "Unedle Metalle lösen sich in Säure und bilden H₂."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u1l2",
+      "title": "Oxidationszahlen und Teilgleichungen",
+      "topic": "redox",
+      "cards": [
+       {
+        "type": "binary",
+        "question": "In SO₂ gibt es keine fertigen Ionen. Kann man trotzdem verfolgen, wohin Elektronen wandern?",
+        "options": [
+         "Ja, mit einem Zählwerkzeug",
+         "Nein, das geht nur bei Ionen"
+        ],
+        "answer": 0,
+        "explanation": "Das Werkzeug heißt Oxidationszahl. Sie tut so, als gehörten die Bindungselektronen ganz dem stärkeren Partner."
+       },
+       {
+        "type": "idea",
+        "text": "Regeln: Elemente haben die Oxidationszahl 0. Bei einfachen Ionen ist sie gleich der Ladung.",
+        "icon": "📏"
+       },
+       {
+        "type": "idea",
+        "text": "Meist hat Sauerstoff −II und Wasserstoff +I. Alle Oxidationszahlen zusammen ergeben die Ladung des Teilchens.",
+        "icon": "➕"
+       },
+       {
+        "type": "example",
+        "text": "SO₂: Zweimal Sauerstoff ergibt −4. Das Teilchen ist neutral. Also hat Schwefel +IV.",
+        "icon": "🌋"
+       },
+       {
+        "type": "quiz",
+        "question": "Welche Oxidationszahl hat Stickstoff im Nitrat-Ion NO₃⁻?",
+        "options": [
+         "+V",
+         "+III",
+         "+VI",
+         "−III"
+        ],
+        "answer": 0,
+        "explanation": "3 · (−2) = −6. Die Summe muss −1 sein. Also hat N die Zahl +V."
+       },
+       {
+        "type": "fillgap",
+        "text": "Steigt die Oxidationszahl, liegt eine ___ vor.",
+        "chips": [
+         "Oxidation",
+         "Reduktion",
+         "Neutralisation"
+        ],
+        "answer": 0
+       },
+       {
+        "type": "classify",
+        "prompt": "Oxidation, Reduktion oder keins von beiden?",
+        "buckets": [
+         "Oxidation",
+         "Reduktion",
+         "keins"
+        ],
+        "items": [
+         {
+          "text": "Fe²⁺ wird zu Fe³⁺",
+          "bucket": 0
+         },
+         {
+          "text": "Cl₂ wird zu Cl⁻",
+          "bucket": 1
+         },
+         {
+          "text": "SO₃ wird mit Wasser zu H₂SO₄",
+          "bucket": 2
+         },
+         {
+          "text": "C wird zu CO₂",
+          "bucket": 0
+         }
+        ],
+        "explanation": "Schau auf die Oxidationszahl: steigt sie, ist es Oxidation. Beim Schwefel bleibt sie +VI."
+       },
+       {
+        "type": "idea",
+        "text": "Teilgleichung in saurer Lösung: 1. Hauptatome ausgleichen. 2. O mit H₂O. 3. H mit H⁺. 4. Ladung mit e⁻.",
+        "icon": "🪜"
+       },
+       {
+        "type": "steps",
+        "intro": "Nitrat-Ionen werden zu Stickstoffmonooxid NO. Start: NO₃⁻ → NO",
+        "steps": [
+         {
+          "prompt": "Wie viele H₂O ergänzt du rechts?",
+          "options": [
+           "1",
+           "2",
+           "3"
+          ],
+          "answer": 1,
+          "explanation": "Links 3 O, rechts 1 O. Es fehlen 2 O."
+         },
+         {
+          "prompt": "Wie viele H⁺ ergänzt du links?",
+          "options": [
+           "4",
+           "2",
+           "3"
+          ],
+          "answer": 0,
+          "explanation": "Rechts stehen in 2 H₂O genau 4 H."
+         },
+         {
+          "prompt": "Wie viele Elektronen fehlen links?",
+          "options": [
+           "1",
+           "5",
+           "3"
+          ],
+          "answer": 2,
+          "explanation": "Links: −1 + 4 = +3. Rechts: 0. Drei Elektronen gleichen das aus."
+         }
+        ],
+        "outro": "Ergebnis: NO₃⁻ + 4 H⁺ + 3 e⁻ → NO + 2 H₂O"
+       },
+       {
+        "type": "binary",
+        "question": "Passt die Zahl der Elektronen zur Oxidationszahl? N geht von +V auf +II.",
+        "options": [
+         "Ja, 3 Elektronen werden aufgenommen",
+         "Nein, es müssten 7 sein"
+        ],
+        "answer": 0,
+        "explanation": "Von +5 auf +2 sind es 3 Schritte nach unten. Jeder Schritt ist ein aufgenommenes Elektron."
+       },
+       {
+        "type": "example",
+        "text": "Eisen rostet an einem feuchten Fahrradrahmen. Vereinfacht: Fe → Fe²⁺ + 2 e⁻ und O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻",
+        "icon": "🚲"
+       },
+       {
+        "type": "idea",
+        "text": "Luftsauerstoff oxidiert das Eisen(II) weiter. Rost ist ein wasserhaltiges Gemisch aus Eisen(III)-Verbindungen. Er ist porös und schützt nicht.",
+        "icon": "🟤"
+       },
+       {
+        "type": "sort",
+        "prompt": "Vom blanken Eisen zum Rost: Bring die Schritte in Reihenfolge.",
+        "items": [
+         "Wasser und Sauerstoff erreichen das Eisen",
+         "Eisenatome geben Elektronen ab und werden zu Fe²⁺",
+         "Fe²⁺ wird weiter zu Fe³⁺ oxidiert",
+         "Rost lagert sich als braune, poröse Schicht ab"
+        ],
+        "explanation": "Erst braucht es Wasser und Sauerstoff, dann läuft die Oxidation in zwei Stufen."
+       },
+       {
+        "type": "example",
+        "text": "Knopfzelle im Hörgerät: Zink gibt Elektronen ab, Sauerstoff aus der Luft nimmt sie auf. Die Elektronen fließen durch das Gerät. 2 Zn + O₂ → 2 ZnO",
+        "icon": "🔋"
+       },
+       {
+        "type": "quiz",
+        "question": "Warum liefert eine Batterie Strom?",
+        "options": [
+         "Oxidation und Reduktion laufen räumlich getrennt ab",
+         "Sie speichert fertige Elektronen wie ein Eimer",
+         "In ihr entstehen Elektronen aus dem Nichts",
+         "Protonen fließen durch das Kabel"
+        ],
+        "answer": 0,
+        "explanation": "Weil beide Vorgänge getrennt sind, müssen die Elektronen den Weg durch das Gerät nehmen."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Element: 0. Ion: Ladung. Meist O = −II und H = +I.",
+         "Oxidationszahl steigt: Oxidation. Sie sinkt: Reduktion.",
+         "Ausgleichen: Atome, H₂O, H⁺, e⁻.",
+         "Rost und Batterie sind Redoxreaktionen."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "u2",
+    "title": "Form und Ladung",
+    "lessons": [
+     {
+      "id": "u2l1",
+      "title": "Molekülformen",
+      "topic": "epa",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "CO₂ und H₂O haben beide drei Atome. Haben sie auch dieselbe Form?",
+        "options": [
+         "Ja, beide sind gerade",
+         "Nein, eines ist geknickt",
+         "Ja, beide sind geknickt"
+        ],
+        "answer": 1,
+        "reveal": "CO₂ ist gerade, H₂O ist gewinkelt. Den Grund liefern die Elektronenpaare am mittleren Atom."
+       },
+       {
+        "type": "idea",
+        "text": "Elektronenpaare sind negativ geladen. Sie stoßen sich ab und halten so viel Abstand wie möglich. Das ist das EPA-Modell.",
+        "icon": "🎈"
+       },
+       {
+        "type": "idea",
+        "text": "Zähle am Zentralatom die Elektronenbereiche: Jede Bindung zählt einmal, auch eine Doppelbindung. Jedes freie Paar zählt auch.",
+        "icon": "🔢"
+       },
+       {
+        "type": "example",
+        "text": "CO₂: Zwei Doppelbindungen, kein freies Paar am C. Zwei Bereiche stehen sich gegenüber: linear, 180°.",
+        "icon": "📐"
+       },
+       {
+        "type": "fillgap",
+        "text": "Drei Bereiche ohne freies Paar ergeben eine ___ Form.",
+        "chips": [
+         "tetraedrische",
+         "lineare",
+         "trigonal-planare"
+        ],
+        "answer": 2
+       },
+       {
+        "type": "idea",
+        "text": "Trigonal-planar: flaches Dreieck, 120°. Tetraedrisch: vier Ecken im Raum, etwa 109,5°.",
+        "icon": "🔺",
+        "visual": "epa-geometrien"
+       },
+       {
+        "type": "quiz",
+        "question": "Welche Form hat Methan CH₄?",
+        "options": [
+         "tetraedrisch",
+         "quadratisch und flach",
+         "trigonal-planar",
+         "pyramidal"
+        ],
+        "answer": 0,
+        "explanation": "Vier Bindungen und kein freies Paar. Als Tetraeder im Raum haben die Bindungen mehr Abstand als in einem flachen Quadrat."
+       },
+       {
+        "type": "idea",
+        "text": "Freie Paare brauchen mehr Platz als Bindungspaare. Sie drücken die Bindungen zusammen. Zur Molekülform zählen aber nur die Atome.",
+        "icon": "👐"
+       },
+       {
+        "type": "example",
+        "text": "NH₃: drei Bindungen und ein freies Paar. Form: trigonal-pyramidal, etwa 107°.",
+        "icon": "🧴"
+       },
+       {
+        "type": "binary",
+        "question": "H₂O hat am O zwei Bindungen und zwei freie Paare. Ist der Winkel größer oder kleiner als bei NH₃?",
+        "options": [
+         "Größer",
+         "Kleiner"
+        ],
+        "answer": 1,
+        "explanation": "Zwei freie Paare drücken stärker. In H₂O sind es etwa 104,5°."
+       },
+       {
+        "type": "sort",
+        "prompt": "Ordne nach dem Bindungswinkel, vom größten zum kleinsten.",
+        "items": [
+         "CO₂",
+         "BF₃",
+         "CH₄",
+         "NH₃",
+         "H₂O"
+        ],
+        "explanation": "180°, 120°, etwa 109,5°, etwa 107°, etwa 104,5°."
+       },
+       {
+        "type": "classify",
+        "prompt": "Welche Form?",
+        "buckets": [
+         "linear",
+         "gewinkelt",
+         "pyramidal"
+        ],
+        "items": [
+         {
+          "text": "HCN",
+          "bucket": 0
+         },
+         {
+          "text": "H₂S",
+          "bucket": 1
+         },
+         {
+          "text": "PH₃",
+          "bucket": 2
+         },
+         {
+          "text": "SO₂",
+          "bucket": 1
+         }
+        ],
+        "explanation": "HCN hat zwei Bereiche ohne freies Paar. H₂S und SO₂ haben freie Paare und sind geknickt. PH₃ ist wie NH₃ gebaut."
+       },
+       {
+        "type": "steps",
+        "intro": "Formaldehyd CH₂O: C ist in der Mitte, mit zwei H und einem doppelt gebundenen O.",
+        "steps": [
+         {
+          "prompt": "Wie viele Elektronenbereiche hat das C?",
+          "options": [
+           "4",
+           "3",
+           "2"
+          ],
+          "answer": 1,
+          "explanation": "Zwei Einfachbindungen und eine Doppelbindung sind drei Bereiche."
+         },
+         {
+          "prompt": "Wie viele freie Paare hat das C?",
+          "options": [
+           "0",
+           "1",
+           "2"
+          ],
+          "answer": 0,
+          "explanation": "Alle vier Außenelektronen des C stecken in Bindungen."
+         },
+         {
+          "prompt": "Welche Form folgt?",
+          "options": [
+           "pyramidal",
+           "tetraedrisch",
+           "trigonal-planar"
+          ],
+          "answer": 2,
+          "explanation": "Drei Bereiche ohne freies Paar liegen flach in einer Ebene."
+         }
+        ],
+        "outro": "Der Winkel liegt bei ungefähr 120°."
+       },
+       {
+        "type": "binary",
+        "question": "Zählt eine Dreifachbindung beim EPA-Modell als drei Bereiche?",
+        "options": [
+         "Ja",
+         "Nein, als einer"
+        ],
+        "answer": 1,
+        "explanation": "Alle Elektronen einer Mehrfachbindung zeigen in dieselbe Richtung."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Elektronenbereiche halten möglichst großen Abstand.",
+         "2 Bereiche: 180°. 3 Bereiche: 120°. 4 Bereiche: etwa 109,5°.",
+         "Freie Paare verkleinern die Bindungswinkel.",
+         "Die Form beschreibt nur die Lage der Atome."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u2l2",
+      "title": "Polar oder unpolar",
+      "topic": "polaritaet",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Ein dünner Wasserstrahl läuft neben einem geriebenen Luftballon vorbei. Was passiert?",
+        "options": [
+         "Der Strahl wird abgelenkt",
+         "Der Strahl läuft völlig gerade",
+         "Das Wasser gefriert"
+        ],
+        "answer": 0,
+        "reveal": "Der Strahl biegt sich zum Ballon. Wassermoleküle haben eine positive und eine negative Seite."
+       },
+       {
+        "type": "idea",
+        "text": "Die Elektronegativität (EN) sagt, wie kräftig ein Atom an gemeinsamen Elektronenpaaren zerrt. Fluor zieht am stärksten.",
+        "icon": "🧲"
+       },
+       {
+        "type": "example",
+        "text": "Werte: H 2,2 · C 2,6 · N 3,0 · O 3,4 · Cl 3,2 · F 4,0",
+        "icon": "📋"
+       },
+       {
+        "type": "fillgap",
+        "text": "Zieht ein Partner stärker, ist die Bindung ___.",
+        "chips": [
+         "unpolar",
+         "polar",
+         "doppelt"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "binary",
+        "question": "Ist die Bindung im Chlormolekül Cl−Cl polar?",
+        "options": [
+         "Ja",
+         "Nein"
+        ],
+        "answer": 1,
+        "explanation": "Beide Atome ziehen gleich stark. Die Differenz ist 0, die Bindung ist unpolar."
+       },
+       {
+        "type": "idea",
+        "text": "Das stärkere Atom bekommt eine Teilladung δ−, das schwächere δ+. Eine Teilladung ist kleiner als eine ganze Ladung.",
+        "icon": "δ"
+       },
+       {
+        "type": "manipulate",
+        "prompt": "Stelle die EN-Differenz der O−H-Bindung ein (O 3,4 und H 2,2).",
+        "visual": "dipol-meter",
+        "min": 0,
+        "max": 2,
+        "step": 0.1,
+        "start": 0,
+        "target": {
+         "min": 1.15,
+         "max": 1.25
+        },
+        "liveLabel": "ΔEN: {v}",
+        "explanation": "3,4 − 2,2 = 1,2. Das Elektronenpaar ist deutlich zum Sauerstoff verschoben."
+       },
+       {
+        "type": "binary",
+        "question": "Welche Bindung ist polarer?",
+        "options": [
+         "C−H",
+         "N−H"
+        ],
+        "answer": 1,
+        "explanation": "C−H: 2,6 − 2,2 = 0,4. N−H: 3,0 − 2,2 = 0,8."
+       },
+       {
+        "type": "idea",
+        "text": "Je größer die Differenz, desto polarer. Der Übergang zur Ionenbindung ist fließend.",
+        "icon": "🌈"
+       },
+       {
+        "type": "idea",
+        "text": "Ein Molekül ist ein Dipol, wenn die Schwerpunkte der positiven und negativen Teilladungen nicht zusammenfallen.",
+        "icon": "🧭",
+        "visual": "dipol-vergleich"
+       },
+       {
+        "type": "binary",
+        "question": "CO₂ hat zwei polare Bindungen. Ist das Molekül ein Dipol?",
+        "options": [
+         "Ja",
+         "Nein"
+        ],
+        "answer": 1,
+        "explanation": "CO₂ ist linear. Die beiden Verschiebungen zeigen in Gegenrichtungen und heben sich auf."
+       },
+       {
+        "type": "classify",
+        "prompt": "Dipol oder kein Dipol?",
+        "buckets": [
+         "Dipol",
+         "kein Dipol"
+        ],
+        "items": [
+         {
+          "text": "H₂O",
+          "bucket": 0
+         },
+         {
+          "text": "CCl₄",
+          "bucket": 1
+         },
+         {
+          "text": "NH₃",
+          "bucket": 0
+         },
+         {
+          "text": "BF₃",
+          "bucket": 1
+         },
+         {
+          "text": "CHCl₃",
+          "bucket": 0
+         }
+        ],
+        "explanation": "Bei symmetrischem Bau mit gleichen Partnern heben sich die Bindungsdipole auf."
+       },
+       {
+        "type": "steps",
+        "intro": "Prüfe Chlormethan CH₃Cl.",
+        "steps": [
+         {
+          "prompt": "Ist die C−Cl-Bindung polar?",
+          "options": [
+           "Nein",
+           "Ja, Cl ist δ−",
+           "Ja, Cl ist δ+"
+          ],
+          "answer": 1,
+          "explanation": "Chlor (3,2) zieht stärker als Kohlenstoff (2,6)."
+         },
+         {
+          "prompt": "Welche Grundform hat das Molekül?",
+          "options": [
+           "tetraedrisch",
+           "linear",
+           "flach"
+          ],
+          "answer": 0,
+          "explanation": "Vier Bindungen am C, kein freies Paar."
+         },
+         {
+          "prompt": "Heben sich die Bindungsdipole auf?",
+          "options": [
+           "Ja",
+           "Nein"
+          ],
+          "answer": 1,
+          "explanation": "An einer Ecke sitzt Cl statt H. Die Symmetrie fehlt."
+         }
+        ],
+        "outro": "CH₃Cl ist ein Dipol."
+       },
+       {
+        "type": "quiz",
+        "question": "Welches Molekül hat polare Bindungen, ist aber kein Dipol?",
+        "options": [
+         "CF₄",
+         "HF",
+         "H₂S",
+         "N₂"
+        ],
+        "answer": 0,
+        "explanation": "Die vier C−F-Bindungen sind polar und gleichen sich im Tetraeder aus. N₂ hat keine polare Bindung."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "EN: Zugkraft auf Bindungselektronen.",
+         "Unterschiedliche EN ergibt Teilladungen δ+ und δ−.",
+         "Dipol nur, wenn sich die Bindungsdipole nicht aufheben.",
+         "Zuerst die Form klären, dann die Polarität."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "u3",
+    "title": "Kräfte zwischen Teilchen",
+    "lessons": [
+     {
+      "id": "u3l1",
+      "title": "London- und Dipolkräfte",
+      "topic": "ww",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Butan im Feuerzeug wird unter Druck flüssig. Was hält die unpolaren Moleküle dann zusammen?",
+        "options": [
+         "Gar nichts",
+         "Schwache Anziehung durch kurzzeitige Ladungsverschiebungen",
+         "Ionenbindungen"
+        ],
+        "answer": 1,
+        "reveal": "Auch unpolare Moleküle ziehen sich an. Sonst könnten sie nie flüssig werden."
+       },
+       {
+        "type": "idea",
+        "text": "Kräfte zwischen Molekülen sind viel schwächer als Bindungen im Molekül. Beim Sieden trennst du Moleküle, du zerlegst sie nicht.",
+        "icon": "🔗"
+       },
+       {
+        "type": "binary",
+        "question": "Wasser verdampft im Topf. Was steigt auf?",
+        "options": [
+         "H₂O-Moleküle",
+         "H₂ und O₂"
+        ],
+        "answer": 0,
+        "explanation": "Nur die Kräfte zwischen den Molekülen werden überwunden. Die O−H-Bindungen bleiben."
+       },
+       {
+        "type": "idea",
+        "text": "Elektronen sind ständig in Bewegung. Kurz sitzen mehr auf einer Seite. Dieser Dipol erzeugt beim Nachbarn auch einen: London-Kräfte.",
+        "icon": "⚡",
+        "visual": "london-dispersion"
+       },
+       {
+        "type": "fillgap",
+        "text": "London-Kräfte wirken zwischen ___ Teilchen.",
+        "chips": [
+         "nur unpolaren",
+         "allen",
+         "nur geladenen"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "London-Kräfte werden stärker, je mehr Elektronen ein Teilchen hat und je größer seine Berührungsfläche ist.",
+        "icon": "📈"
+       },
+       {
+        "type": "example",
+        "text": "Fluor F₂ und Chlor Cl₂ sind bei Raumtemperatur Gase, Brom Br₂ ist flüssig, Iod I₂ fest.",
+        "icon": "🧫"
+       },
+       {
+        "type": "sort",
+        "prompt": "Ordne nach steigender Siedetemperatur.",
+        "items": [
+         "F₂",
+         "Cl₂",
+         "Br₂",
+         "I₂"
+        ],
+        "explanation": "Von F₂ zu I₂ wächst die Elektronenzahl. Damit wachsen die London-Kräfte."
+       },
+       {
+        "type": "predict",
+        "question": "Pentan ist eine lange Kette. 2,2-Dimethylpropan hat dieselbe Summenformel, ist aber fast kugelig. Was siedet höher?",
+        "options": [
+         "Pentan",
+         "2,2-Dimethylpropan",
+         "Beide gleich"
+        ],
+        "answer": 0,
+        "reveal": "Pentan siedet bei etwa 36 °C, 2,2-Dimethylpropan bei etwa 10 °C. Lange Ketten berühren sich auf größerer Fläche."
+       },
+       {
+        "type": "idea",
+        "text": "Dipolmoleküle haben dauerhafte Teilladungen. δ+ des einen zieht δ− des anderen an: Dipol-Dipol-Kräfte.",
+        "icon": "🧲"
+       },
+       {
+        "type": "quiz",
+        "question": "Welche Teilchen ziehen sich auch durch Dipol-Dipol-Kräfte an?",
+        "options": [
+         "HCl-Moleküle",
+         "CH₄-Moleküle",
+         "Cl₂-Moleküle",
+         "Argonatome"
+        ],
+        "answer": 0,
+        "explanation": "Nur HCl ist ein dauerhafter Dipol. London-Kräfte haben alle vier."
+       },
+       {
+        "type": "classify",
+        "prompt": "Welche Kräfte wirken?",
+        "buckets": [
+         "nur London",
+         "London und Dipol-Dipol"
+        ],
+        "items": [
+         {
+          "text": "Methan",
+          "bucket": 0
+         },
+         {
+          "text": "Chlormethan",
+          "bucket": 1
+         },
+         {
+          "text": "Iod",
+          "bucket": 0
+         },
+         {
+          "text": "Schwefeldioxid",
+          "bucket": 1
+         },
+         {
+          "text": "CO₂",
+          "bucket": 0
+         }
+        ],
+        "explanation": "Entscheidend ist, ob das ganze Molekül ein Dipol ist."
+       },
+       {
+        "type": "steps",
+        "intro": "Propan (C₃H₈) und Ethanal (CH₃CHO) sind ähnlich groß. Wer siedet höher?",
+        "steps": [
+         {
+          "prompt": "Welches Molekül ist deutlich ein Dipol?",
+          "options": [
+           "Propan",
+           "Ethanal"
+          ],
+          "answer": 1,
+          "explanation": "Ethanal hat eine stark polare C=O-Bindung."
+         },
+         {
+          "prompt": "Welche Kraft kommt bei Ethanal dazu?",
+          "options": [
+           "Dipol-Dipol",
+           "Wasserstoffbrücke",
+           "Ionenbindung"
+          ],
+          "answer": 0,
+          "explanation": "Am O sitzt kein H. Deshalb gibt es zwischen Ethanal-Molekülen keine Wasserstoffbrücken."
+         },
+         {
+          "prompt": "Wer hat die höhere Siedetemperatur?",
+          "options": [
+           "Propan",
+           "Ethanal"
+          ],
+          "answer": 1,
+          "explanation": "Mehr Anziehung braucht mehr Energie."
+         }
+        ],
+        "outro": "Propan siedet bei etwa −42 °C, Ethanal bei etwa 20 °C."
+       },
+       {
+        "type": "binary",
+        "question": "Ein sehr großes unpolares Molekül kann höher sieden als ein kleiner Dipol. Stimmt das?",
+        "options": [
+         "Ja",
+         "Nein"
+        ],
+        "answer": 0,
+        "explanation": "London-Kräfte wachsen mit der Größe. Kerzenwachs ist unpolar und trotzdem fest."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "London-Kräfte wirken immer.",
+         "Sie wachsen mit Elektronenzahl und Berührungsfläche.",
+         "Dipole ziehen sich zusätzlich an.",
+         "Stärkere Anziehung bedeutet höhere Siedetemperatur."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u3l2",
+      "title": "Wasserstoffbrücken und Löslichkeit",
+      "topic": "ww",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "H₂S ist schwerer als H₂O. Welcher Stoff ist bei Raumtemperatur flüssig?",
+        "options": [
+         "H₂S",
+         "H₂O",
+         "Beide"
+        ],
+        "answer": 1,
+        "reveal": "Wasser ist flüssig, H₂S ist ein Gas. Wasser hat eine besondere Anziehung."
+       },
+       {
+        "type": "idea",
+        "text": "Wasserstoffbrücke: Ein H an F, O oder N zieht ein freies Elektronenpaar an einem F, O oder N eines Nachbarn an.",
+        "icon": "🌉",
+        "visual": "h-bruecke"
+       },
+       {
+        "type": "fillgap",
+        "text": "Für eine Wasserstoffbrücke muss das H an F, O oder ___ gebunden sein.",
+        "chips": [
+         "N",
+         "C",
+         "S"
+        ],
+        "answer": 0
+       },
+       {
+        "type": "binary",
+        "question": "Ist die O−H-Bindung im Wassermolekül eine Wasserstoffbrücke?",
+        "options": [
+         "Ja",
+         "Nein"
+        ],
+        "answer": 1,
+        "explanation": "O−H ist eine Atombindung im Molekül. Die Brücke liegt zwischen zwei Molekülen."
+       },
+       {
+        "type": "classify",
+        "prompt": "Gibt es zwischen den Molekülen des reinen Stoffs Wasserstoffbrücken?",
+        "buckets": [
+         "ja",
+         "nein"
+        ],
+        "items": [
+         {
+          "text": "Ethanol",
+          "bucket": 0
+         },
+         {
+          "text": "Ammoniak",
+          "bucket": 0
+         },
+         {
+          "text": "Methan",
+          "bucket": 1
+         },
+         {
+          "text": "Methoxymethan CH₃−O−CH₃",
+          "bucket": 1
+         },
+         {
+          "text": "Essigsäure",
+          "bucket": 0
+         }
+        ],
+        "explanation": "Im Ether sind alle H an C gebunden. Es fehlt ein H an O."
+       },
+       {
+        "type": "manipulate",
+        "prompt": "Stelle die stärkste Anziehung zwischen Ethanol-Molekülen ein: 0 = nur London-Kräfte, 1 = Dipol-Dipol-Kräfte, 2 = Wasserstoffbrücken.",
+        "visual": "imf-thermometer",
+        "min": 0,
+        "max": 2,
+        "step": 1,
+        "start": 0,
+        "target": {
+         "min": 2,
+         "max": 2
+        },
+        "liveLabel": "Stufe: {v}",
+        "explanation": "Stufe 2 steht für Wasserstoffbrücken. Ethanol hat eine O−H-Gruppe."
+       },
+       {
+        "type": "example",
+        "text": "Ethanol siedet bei etwa 78 °C, Methoxymethan bei etwa −24 °C. Beide haben die Formel C₂H₆O.",
+        "icon": "🌡️"
+       },
+       {
+        "type": "sort",
+        "prompt": "Ordne nach steigender Siedetemperatur: ähnlich große Moleküle.",
+        "items": [
+         "Propan",
+         "Ethanal",
+         "Ethanol"
+        ],
+        "explanation": "Nur London, dann zusätzlich Dipol-Dipol, dann zusätzlich Wasserstoffbrücken."
+       },
+       {
+        "type": "idea",
+        "text": "Merkregel: Ähnliches löst sich in Ähnlichem. Polare Stoffe mischen sich gut mit Wasser, unpolare gut mit Fetten und Benzin.",
+        "icon": "🥣"
+       },
+       {
+        "type": "binary",
+        "question": "Du rührst Speiseöl in Wasser. Löst es sich?",
+        "options": [
+         "Ja",
+         "Nein"
+        ],
+        "answer": 1,
+        "explanation": "Öl ist weitgehend unpolar. Es kann die Wasserstoffbrücken zwischen den Wassermolekülen nicht ersetzen."
+       },
+       {
+        "type": "classify",
+        "prompt": "Gut oder schlecht in Wasser löslich?",
+        "buckets": [
+         "gut",
+         "schlecht"
+        ],
+        "items": [
+         {
+          "text": "Ethanol",
+          "bucket": 0
+         },
+         {
+          "text": "Hexan",
+          "bucket": 1
+         },
+         {
+          "text": "Ammoniak",
+          "bucket": 0
+         },
+         {
+          "text": "Methan",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Wer Wasserstoffbrücken mit Wasser bilden kann, löst sich meist gut."
+       },
+       {
+        "type": "steps",
+        "intro": "Warum löst sich Butan-1-ol schlechter in Wasser als Ethanol?",
+        "steps": [
+         {
+          "prompt": "Welcher Teil passt zu Wasser?",
+          "options": [
+           "die OH-Gruppe",
+           "die Kohlenstoffkette"
+          ],
+          "answer": 0,
+          "explanation": "Die OH-Gruppe bildet Wasserstoffbrücken."
+         },
+         {
+          "prompt": "Welcher Teil ist unpolar?",
+          "options": [
+           "die OH-Gruppe",
+           "die Kohlenstoffkette"
+          ],
+          "answer": 1,
+          "explanation": "C−C und C−H sind kaum polar."
+         },
+         {
+          "prompt": "Was passiert bei längerer Kette?",
+          "options": [
+           "Der unpolare Teil überwiegt stärker",
+           "Die OH-Gruppe verschwindet"
+          ],
+          "answer": 0,
+          "explanation": "Je länger die Kette, desto schlechter die Löslichkeit in Wasser."
+         }
+        ],
+        "outro": "Ethanol mischt sich unbegrenzt mit Wasser, Butan-1-ol nur begrenzt."
+       },
+       {
+        "type": "quiz",
+        "question": "Eis schwimmt auf Wasser. Woran liegt das?",
+        "options": [
+         "Wasserstoffbrücken bilden im Eis ein weitmaschiges Gitter",
+         "Im Eis sind die Moleküle leichter",
+         "Eis enthält immer Luft",
+         "Im Eis gibt es keine Anziehung"
+        ],
+        "answer": 0,
+        "explanation": "Das offene Gitter braucht mehr Platz. Eis hat deshalb eine kleinere Dichte als flüssiges Wasser."
+       },
+       {
+        "type": "binary",
+        "question": "Kann Methoxymethan mit Wasser Wasserstoffbrücken bilden?",
+        "options": [
+         "Ja, über sein O",
+         "Nein, gar nicht"
+        ],
+        "answer": 0,
+        "explanation": "Sein O hat freie Paare. Ein H des Wassers kann dort andocken."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Wasserstoffbrücke: H an F, O, N plus freies Paar am Nachbarn.",
+         "Sie erhöht die Siedetemperatur deutlich.",
+         "Ähnliches löst sich in Ähnlichem.",
+         "Lange Ketten senken die Wasserlöslichkeit."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "u4",
+    "title": "Organische Stoffe",
+    "lessons": [
+     {
+      "id": "u4l1",
+      "title": "Alkane, Alkene, Isomere",
+      "topic": "kw",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Campinggas enthält Propan und Butan. Aus welchen Atomsorten bestehen diese Moleküle?",
+        "options": [
+         "nur C und H",
+         "C, H und O",
+         "C und O"
+        ],
+        "answer": 0,
+        "reveal": "Stoffe nur aus Kohlenstoff und Wasserstoff heißen Kohlenwasserstoffe."
+       },
+       {
+        "type": "idea",
+        "text": "Alkane haben nur Einfachbindungen. Bei offener Kette ist ihre Summenformel CₙH₂ₙ₊₂. Kohlenstoff bildet immer vier Bindungen.",
+        "icon": "⛓️"
+       },
+       {
+        "type": "example",
+        "text": "Methan (1 C), Ethan (2), Propan (3), Butan (4), Pentan (5), Hexan (6), Heptan (7), Octan (8)",
+        "icon": "🔤"
+       },
+       {
+        "type": "fillgap",
+        "text": "Hexan hat die Summenformel C₆H___.",
+        "chips": [
+         "12",
+         "14",
+         "16"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "Alkene haben eine C=C-Doppelbindung. Bei einer Doppelbindung und offener Kette gilt CₙH₂ₙ. Die Endung ist -en.",
+        "icon": "🍌"
+       },
+       {
+        "type": "example",
+        "text": "Ethen C₂H₄ ist ein Reifegas. Reife Äpfel geben es ab, und grüne Bananen daneben werden schneller gelb.",
+        "icon": "🍎"
+       },
+       {
+        "type": "classify",
+        "prompt": "Alkan oder Alken? Alle Ketten sind offen.",
+        "buckets": [
+         "Alkan",
+         "Alken"
+        ],
+        "items": [
+         {
+          "text": "C₅H₁₂",
+          "bucket": 0
+         },
+         {
+          "text": "C₃H₆",
+          "bucket": 1
+         },
+         {
+          "text": "C₈H₁₈",
+          "bucket": 0
+         },
+         {
+          "text": "C₄H₈",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Alkane: 2n + 2 H-Atome. Alkene mit einer Doppelbindung: 2n."
+       },
+       {
+        "type": "idea",
+        "text": "Isomere haben dieselbe Summenformel, sind aber anders aufgebaut. Sind die Atome anders verknüpft, heißen sie Konstitutionsisomere. Um die geht es hier.",
+        "icon": "🧩"
+       },
+       {
+        "type": "binary",
+        "question": "Du knickst die Kette von Butan in der Zeichnung. Ist das ein neues Konstitutionsisomer?",
+        "options": [
+         "Ja",
+         "Nein"
+        ],
+        "answer": 1,
+        "explanation": "Die Reihenfolge der Verknüpfung bleibt gleich. Um Einfachbindungen kann sich das Molekül drehen."
+       },
+       {
+        "type": "example",
+        "text": "C₄H₁₀ gibt es zweimal: Butan und 2-Methylpropan (verzweigt).",
+        "icon": "🌿"
+       },
+       {
+        "type": "idea",
+        "text": "Name: längste Kette suchen, so nummerieren, dass der Seitenzweig eine kleine Zahl bekommt. CH₃ als Zweig heißt Methyl.",
+        "icon": "🏷️"
+       },
+       {
+        "type": "steps",
+        "intro": "Benenne CH₃−CH₂−CH(CH₃)−CH₃.",
+        "steps": [
+         {
+          "prompt": "Wie lang ist die längste Kette?",
+          "options": [
+           "3 C",
+           "4 C",
+           "5 C"
+          ],
+          "answer": 1,
+          "explanation": "Die Hauptkette hat vier C-Atome: Butan."
+         },
+         {
+          "prompt": "An welchem C sitzt der Zweig?",
+          "options": [
+           "an C2",
+           "an C3"
+          ],
+          "answer": 0,
+          "explanation": "Du zählst von dem Ende, das die kleinere Zahl ergibt."
+         },
+         {
+          "prompt": "Wie heißt der Stoff?",
+          "options": [
+           "3-Methylbutan",
+           "Pentan",
+           "2-Methylbutan"
+          ],
+          "answer": 2,
+          "explanation": "Zweig Methyl an C2 der Butankette."
+         }
+        ],
+        "outro": "Der Stoff ist ein Konstitutionsisomer von Pentan."
+       },
+       {
+        "type": "sort",
+        "prompt": "So benennst du ein verzweigtes Alkan.",
+        "items": [
+         "Längste Kette finden",
+         "Kette vom passenden Ende nummerieren",
+         "Zweige mit Nummer benennen",
+         "Alles zum Namen zusammensetzen"
+        ],
+        "explanation": "Erst die Kette, dann die Nummern, dann die Zweige."
+       },
+       {
+        "type": "quiz",
+        "question": "Wodurch unterscheiden sich But-1-en und But-2-en?",
+        "options": [
+         "durch die Lage der Doppelbindung",
+         "durch die Zahl der C-Atome",
+         "durch die Zahl der H-Atome",
+         "gar nicht"
+        ],
+        "answer": 0,
+        "explanation": "Beide sind C₄H₈. Die Zahl nennt, an welchem C die Doppelbindung beginnt."
+       },
+       {
+        "type": "binary",
+        "question": "Du gibst Bromwasser zu einem Alken. Was passiert?",
+        "options": [
+         "Die braune Farbe verschwindet",
+         "Nichts"
+        ],
+        "answer": 0,
+        "explanation": "Brom lagert sich an die Doppelbindung an, zum Beispiel C₂H₄ + Br₂ → C₂H₄Br₂."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Alkane: nur Einfachbindungen, CₙH₂ₙ₊₂.",
+         "Alkene: C=C, Endung -en.",
+         "Isomere: gleiche Summenformel, anderer Aufbau.",
+         "Name: längste Kette, kleine Nummern, Zweige."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u4l2",
+      "title": "Funktionelle Gruppen",
+      "topic": "kw",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Essig, Desinfektionsmittel, Nagellackentferner: Was haben die wichtigen Stoffe darin neben C und H?",
+        "options": [
+         "Sauerstoff",
+         "Gold",
+         "nichts weiter"
+        ],
+        "answer": 0,
+        "reveal": "Sie enthalten Sauerstoff in bestimmten Atomgruppen. Diese Gruppen prägen die Eigenschaften."
+       },
+       {
+        "type": "idea",
+        "text": "Eine funktionelle Gruppe ist ein Baustein, der das Verhalten eines Moleküls stark bestimmt.",
+        "icon": "🔧"
+       },
+       {
+        "type": "idea",
+        "text": "Hydroxygruppe: −OH. Stoffe mit ihr an einer Kohlenstoffkette heißen Alkohole, Endung -ol.",
+        "icon": "💧"
+       },
+       {
+        "type": "example",
+        "text": "Propan-2-ol steckt in vielen Desinfektionsmitteln. Die OH-Gruppe sitzt am mittleren C.",
+        "icon": "🧴"
+       },
+       {
+        "type": "fillgap",
+        "text": "Die Endung -ol zeigt eine ___gruppe an.",
+        "chips": [
+         "Carboxy",
+         "Hydroxy",
+         "Carbonyl"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "Carbonylgruppe: C=O. Am Kettenende mit H heißt der Stoff Aldehyd (-al). Mitten in der Kette heißt er Keton (-on).",
+        "icon": "🎯"
+       },
+       {
+        "type": "example",
+        "text": "Propanon (Aceton) entfernt Nagellack. Das C=O sitzt am mittleren C.",
+        "icon": "💅"
+       },
+       {
+        "type": "binary",
+        "question": "Ethanal hat sein C=O am Kettenende. Was ist es?",
+        "options": [
+         "ein Keton",
+         "ein Aldehyd"
+        ],
+        "answer": 1,
+        "explanation": "Am Ende trägt das C der C=O-Gruppe noch ein H. Das ist typisch für Aldehyde."
+       },
+       {
+        "type": "idea",
+        "text": "Carboxygruppe: −COOH, also C=O und OH am selben C. Solche Stoffe sind Carbonsäuren.",
+        "icon": "🍋"
+       },
+       {
+        "type": "example",
+        "text": "Ethansäure (Essigsäure): CH₃COOH. Sie gibt ein H⁺ ab: CH₃COOH → CH₃COO⁻ + H⁺",
+        "icon": "🥗"
+       },
+       {
+        "type": "classify",
+        "prompt": "Welche Gruppe?",
+        "buckets": [
+         "Hydroxy",
+         "Carbonyl",
+         "Carboxy"
+        ],
+        "items": [
+         {
+          "text": "Methanol",
+          "bucket": 0
+         },
+         {
+          "text": "Butanon",
+          "bucket": 1
+         },
+         {
+          "text": "Methansäure",
+          "bucket": 2
+         },
+         {
+          "text": "Propanal",
+          "bucket": 1
+         },
+         {
+          "text": "Propan-1-ol",
+          "bucket": 0
+         }
+        ],
+        "explanation": "Die Endung verrät die Gruppe: -ol, -al oder -on, -säure."
+       },
+       {
+        "type": "quiz",
+        "question": "Welches H-Atom der Ethansäure wird als H⁺ abgegeben?",
+        "options": [
+         "das H der OH-Gruppe",
+         "ein H der CH₃-Gruppe",
+         "jedes beliebige",
+         "keines"
+        ],
+        "answer": 0,
+        "explanation": "Die O−H-Bindung ist stark polar. Die C−H-Bindungen sind es kaum."
+       },
+       {
+        "type": "steps",
+        "intro": "Ordne CH₃−CH₂−COOH ein.",
+        "steps": [
+         {
+          "prompt": "Welche Gruppe siehst du?",
+          "options": [
+           "Hydroxy",
+           "Carboxy",
+           "nur Carbonyl"
+          ],
+          "answer": 1,
+          "explanation": "C=O und OH am selben C bilden zusammen die Carboxygruppe."
+         },
+         {
+          "prompt": "Wie viele C-Atome hat die Kette?",
+          "options": [
+           "3",
+           "2",
+           "4"
+          ],
+          "answer": 0,
+          "explanation": "Das C der COOH-Gruppe zählt mit."
+         },
+         {
+          "prompt": "Wie heißt der Stoff?",
+          "options": [
+           "Propanol",
+           "Ethansäure",
+           "Propansäure"
+          ],
+          "answer": 2,
+          "explanation": "Drei C und eine Carboxygruppe: Propansäure."
+         }
+        ],
+        "outro": "Die Carboxygruppe bekommt immer die Nummer 1."
+       },
+       {
+        "type": "sort",
+        "prompt": "Ordne nach steigender Siedetemperatur.",
+        "items": [
+         "Butan",
+         "Propan-1-ol",
+         "Ethansäure"
+        ],
+        "explanation": "Etwa 0 °C, 97 °C und 118 °C. Butan hat nur London-Kräfte, Ethansäure bildet besonders wirksame Wasserstoffbrücken."
+       },
+       {
+        "type": "binary",
+        "question": "Alkohole kann man oxidieren. Was entsteht zuerst aus Ethanol?",
+        "options": [
+         "Ethanal",
+         "Ethan"
+        ],
+        "answer": 0,
+        "explanation": "Ethanol wird zu Ethanal oxidiert, danach weiter zu Ethansäure. So wird offener Wein zu Essig."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Hydroxy −OH: Alkohole (-ol).",
+         "Carbonyl C=O: Aldehyde (-al) und Ketone (-on).",
+         "Carboxy −COOH: Carbonsäuren.",
+         "Funktionelle Gruppen bestimmen Löslichkeit und Siedetemperatur."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "flashcards": [
+  {
+   "id": "ch-c1",
+   "topic": "redox",
+   "type": "cloze",
+   "cloze": "Oxidation bedeutet, dass ein Teilchen Elektronen {{abgibt}}."
+  },
+  {
+   "id": "ch-c2",
+   "topic": "redox",
+   "type": "cloze",
+   "cloze": "Holt sich ein Stoff Elektronen von einem Partner, wird er {{reduziert}} und heißt Oxidationsmittel."
+  },
+  {
+   "id": "ch-c3",
+   "topic": "redox",
+   "type": "classic",
+   "front": "Was tut ein Reduktionsmittel?",
+   "back": "Es liefert die Elektronen. Dabei wird es oxidiert."
+  },
+  {
+   "id": "ch-c4",
+   "topic": "redox",
+   "type": "classic",
+   "front": "Welche Oxidationszahl hat ein Atom in einem reinen Element?",
+   "back": "0, zum Beispiel in O₂, Fe oder S₈."
+  },
+  {
+   "id": "ch-c5",
+   "topic": "redox",
+   "type": "cloze",
+   "cloze": "Die Summe aller Oxidationszahlen in einem Ion ist gleich seiner {{Ladung}}."
+  },
+  {
+   "id": "ch-c6",
+   "topic": "redox",
+   "type": "classic",
+   "front": "In welcher Reihenfolge gleichst du eine Teilgleichung in saurer Lösung aus?",
+   "back": "Hauptatome, dann O mit H₂O, dann H mit H⁺, dann Ladung mit e⁻."
+  },
+  {
+   "id": "ch-c7",
+   "topic": "redox",
+   "type": "cloze",
+   "cloze": "Löst sich ein unedles Metall in Säure, entsteht das Gas {{Wasserstoff}}."
+  },
+  {
+   "id": "ch-c8",
+   "topic": "redox",
+   "type": "classic",
+   "front": "Warum kann eine Batterie Strom liefern?",
+   "back": "Oxidation und Reduktion sind getrennt. Die Elektronen müssen durch den äußeren Stromkreis."
+  },
+  {
+   "id": "ch-c9",
+   "topic": "epa",
+   "type": "classic",
+   "front": "Was ist die Grundidee des EPA-Modells?",
+   "back": "Elektronenpaare stoßen sich ab und halten möglichst großen Abstand."
+  },
+  {
+   "id": "ch-c10",
+   "topic": "epa",
+   "type": "cloze",
+   "cloze": "Eine Doppelbindung zählt beim EPA-Modell wie {{ein}} Elektronenbereich."
+  },
+  {
+   "id": "ch-c11",
+   "topic": "epa",
+   "type": "cloze",
+   "cloze": "Ein tetraedrisches Molekül hat Bindungswinkel von etwa {{109,5°}}."
+  },
+  {
+   "id": "ch-c12",
+   "topic": "epa",
+   "type": "classic",
+   "front": "Welche Form und welcher Winkel: zwei Bereiche, kein freies Paar?",
+   "back": "Linear, 180°."
+  },
+  {
+   "id": "ch-c13",
+   "topic": "epa",
+   "type": "classic",
+   "front": "Welche Form hat NH₃ und warum?",
+   "back": "Trigonal-pyramidal: drei Bindungen und ein freies Paar am N."
+  },
+  {
+   "id": "ch-c14",
+   "topic": "epa",
+   "type": "cloze",
+   "cloze": "Wasser ist {{gewinkelt}} gebaut, weil am O zwei freie Elektronenpaare sitzen."
+  },
+  {
+   "id": "ch-c15",
+   "topic": "epa",
+   "type": "cloze",
+   "cloze": "Freie Elektronenpaare brauchen {{mehr}} Platz als Bindungspaare."
+  },
+  {
+   "id": "ch-c16",
+   "topic": "polaritaet",
+   "type": "classic",
+   "front": "Was gibt die Elektronegativität an?",
+   "back": "Wie kräftig ein Atom an gemeinsamen Elektronenpaaren zerrt."
+  },
+  {
+   "id": "ch-c17",
+   "topic": "polaritaet",
+   "type": "cloze",
+   "cloze": "In einer polaren Bindung trägt das elektronegativere Atom die Teilladung {{δ−}}."
+  },
+  {
+   "id": "ch-c18",
+   "topic": "polaritaet",
+   "type": "classic",
+   "front": "Wann ist ein Molekül ein Dipol?",
+   "back": "Wenn die Schwerpunkte der positiven und negativen Teilladungen nicht zusammenfallen."
+  },
+  {
+   "id": "ch-c19",
+   "topic": "polaritaet",
+   "type": "cloze",
+   "cloze": "CO₂ ist kein Dipol, weil es {{linear}} gebaut ist und sich die Bindungsdipole aufheben."
+  },
+  {
+   "id": "ch-c20",
+   "topic": "polaritaet",
+   "type": "cloze",
+   "cloze": "Der Übergang von der polaren Atombindung zur Ionenbindung ist {{fließend}}."
+  },
+  {
+   "id": "ch-c21",
+   "topic": "polaritaet",
+   "type": "classic",
+   "front": "Ist CCl₄ ein Dipol?",
+   "back": "Nein. Die Bindungen sind polar, heben sich im Tetraeder aber auf."
+  },
+  {
+   "id": "ch-c22",
+   "topic": "ww",
+   "type": "classic",
+   "front": "Wie entstehen London-Kräfte?",
+   "back": "Elektronen verschieben sich kurzzeitig. Der Dipol erzeugt beim Nachbarn einen weiteren Dipol."
+  },
+  {
+   "id": "ch-c23",
+   "topic": "ww",
+   "type": "cloze",
+   "cloze": "London-Kräfte nehmen mit der Zahl der {{Elektronen}} zu."
+  },
+  {
+   "id": "ch-c24",
+   "topic": "ww",
+   "type": "cloze",
+   "cloze": "Verzweigte Moleküle sieden meist {{niedriger}} als unverzweigte mit gleicher Summenformel."
+  },
+  {
+   "id": "ch-c25",
+   "topic": "ww",
+   "type": "classic",
+   "front": "Zwischen welchen Molekülen wirken Dipol-Dipol-Kräfte?",
+   "back": "Zwischen Molekülen mit dauerhaftem Dipol."
+  },
+  {
+   "id": "ch-c26",
+   "topic": "ww",
+   "type": "cloze",
+   "cloze": "Eine Wasserstoffbrücke braucht ein H an {{F, O oder N}} und ein freies Elektronenpaar am Nachbarn."
+  },
+  {
+   "id": "ch-c27",
+   "topic": "ww",
+   "type": "classic",
+   "front": "Warum siedet Wasser viel höher als H₂S?",
+   "back": "Wassermoleküle bilden Wasserstoffbrücken, H₂S-Moleküle praktisch nicht."
+  },
+  {
+   "id": "ch-c28",
+   "topic": "ww",
+   "type": "cloze",
+   "cloze": "Unpolare Stoffe lösen sich gut in {{unpolaren}} Lösungsmitteln."
+  },
+  {
+   "id": "ch-c29",
+   "topic": "ww",
+   "type": "classic",
+   "front": "Werden beim Verdampfen von Wasser die O−H-Bindungen gespalten?",
+   "back": "Nein. Nur die Kräfte zwischen den Molekülen werden überwunden."
+  },
+  {
+   "id": "ch-c30",
+   "topic": "kw",
+   "type": "cloze",
+   "cloze": "Offenkettige Alkane haben die allgemeine Summenformel {{CₙH₂ₙ₊₂}}."
+  },
+  {
+   "id": "ch-c31",
+   "topic": "kw",
+   "type": "cloze",
+   "cloze": "Das Kennzeichen der Alkene ist die {{C=C-Doppelbindung}}."
+  },
+  {
+   "id": "ch-c32",
+   "topic": "kw",
+   "type": "classic",
+   "front": "Was sind Isomere?",
+   "back": "Stoffe mit gleicher Summenformel, aber anderem Aufbau. Bei Konstitutionsisomeren sind die Atome anders verknüpft."
+  },
+  {
+   "id": "ch-c33",
+   "topic": "kw",
+   "type": "classic",
+   "front": "Wie heißen die Alkane mit 5, 6, 7 und 8 C-Atomen?",
+   "back": "Pentan, Hexan, Heptan, Octan."
+  },
+  {
+   "id": "ch-c34",
+   "topic": "kw",
+   "type": "classic",
+   "front": "Welche Gruppe haben Alkohole?",
+   "back": "Die Hydroxygruppe −OH."
+  },
+  {
+   "id": "ch-c35",
+   "topic": "kw",
+   "type": "classic",
+   "front": "Worin unterscheiden sich Aldehyd und Keton?",
+   "back": "Beim Aldehyd sitzt C=O am Kettenende, beim Keton zwischen zwei C-Atomen."
+  },
+  {
+   "id": "ch-c36",
+   "topic": "kw",
+   "type": "cloze",
+   "cloze": "Die Gruppe −COOH heißt {{Carboxygruppe}}."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "ch-q1",
+   "topic": "redox",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Angelaufenes Silberbesteck liegt in heißem Salzwasser auf Alufolie. Vereinfacht: Al + 3 Ag⁺ → Al³⁺ + 3 Ag. Was ist das Reduktionsmittel?",
+   "options": [
+    "Al",
+    "Ag⁺",
+    "Al³⁺",
+    "Ag"
+   ],
+   "answer": 0,
+   "explanation": "Aluminium gibt 3 Elektronen an die Silber-Ionen ab. Wer abgibt, ist das Reduktionsmittel."
+  },
+  {
+   "id": "ch-q2",
+   "topic": "redox",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Welche Oxidationszahl hat Chrom im Dichromat-Ion Cr₂O₇²⁻? Gib nur die Zahl an.",
+   "answer": 6,
+   "tolerance": 0,
+   "explanation": "7 O ergeben 7 · (−2) = −14. Die Summe muss −2 sein: 2 · x − 14 = −2, also x = +6.",
+   "tips": [
+    "Es sind zwei Cr-Atome."
+   ]
+  },
+  {
+   "id": "ch-q3",
+   "topic": "redox",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Wie viele Elektronen werden insgesamt übertragen bei 4 Al + 3 O₂ → 2 Al₂O₃? Gib die Anzahl an.",
+   "answer": 12,
+   "tolerance": 0,
+   "explanation": "Jedes der 4 Al-Atome gibt 3 Elektronen ab: 4 · 3 = 12. Die 6 O-Atome nehmen je 2 auf: 6 · 2 = 12."
+  },
+  {
+   "id": "ch-q4",
+   "topic": "redox",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Welche Teilgleichung für Wasserstoffperoxid als Oxidationsmittel ist richtig ausgeglichen?",
+   "options": [
+    "H₂O₂ + 2 H⁺ + 2 e⁻ → 2 H₂O",
+    "H₂O₂ + H⁺ + e⁻ → 2 H₂O",
+    "H₂O₂ + 2 H⁺ → 2 H₂O + 2 e⁻",
+    "H₂O₂ + 2 e⁻ → 2 H₂O"
+   ],
+   "answer": 0,
+   "explanation": "Links und rechts 4 H und 2 O. Ladung links 2 − 2 = 0, rechts 0. Die Elektronen stehen links, weil H₂O₂ sie aufnimmt."
+  },
+  {
+   "id": "ch-q5",
+   "topic": "redox",
+   "type": "number",
+   "difficulty": 3,
+   "question": "Cr₂O₇²⁻ wird in saurer Lösung zu Cr³⁺. Wie viele H₂O-Moleküle stehen rechts in der ausgeglichenen Teilgleichung?",
+   "answer": 7,
+   "tolerance": 0,
+   "explanation": "Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O. Links stehen 7 O, also braucht es rechts 7 H₂O.",
+   "tips": [
+    "Gleiche zuerst Cr, dann O aus."
+   ]
+  },
+  {
+   "id": "ch-q6",
+   "topic": "redox",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Eine verzinkte Gießkanne bekommt einen Kratzer bis aufs Eisen. Erkläre, warum das Eisen trotzdem lange nicht rostet.",
+   "answer": "Zink ist unedler als Eisen. Es gibt leichter Elektronen ab und wird zuerst oxidiert.",
+   "explanation": "Zink opfert sich: Zn → Zn²⁺ + 2 e⁻. Die Elektronen fließen zum Eisen, sodass dieses nicht dauerhaft oxidiert wird."
+  },
+  {
+   "id": "ch-q7",
+   "topic": "epa",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Welche Form hat BF₃? Das Bor hat drei Bindungen und kein freies Paar.",
+   "options": [
+    "trigonal-planar",
+    "pyramidal",
+    "tetraedrisch",
+    "gewinkelt"
+   ],
+   "answer": 0,
+   "explanation": "Drei Bereiche verteilen sich flach mit 120°."
+  },
+  {
+   "id": "ch-q8",
+   "topic": "epa",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Welches Molekül ist pyramidal gebaut?",
+   "options": [
+    "PCl₃",
+    "BCl₃",
+    "SO₃",
+    "CH₂O"
+   ],
+   "answer": 0,
+   "explanation": "P in PCl₃ hat drei Bindungen und ein freies Paar. Die anderen drei haben drei Bereiche ohne freies Paar und sind flach."
+  },
+  {
+   "id": "ch-q9",
+   "topic": "epa",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Wie viele freie Elektronenpaare hat das Sauerstoffatom im Oxonium-Ion H₃O⁺? Gib die Anzahl an.",
+   "answer": 1,
+   "tolerance": 0,
+   "explanation": "O hat 6 Außenelektronen, wegen der positiven Ladung bleiben rechnerisch 5. Drei stecken in Bindungen, 2 bilden ein freies Paar.",
+   "tips": [
+    "H₃O⁺ ist gebaut wie NH₃."
+   ]
+  },
+  {
+   "id": "ch-q10",
+   "topic": "epa",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Vergleiche die Bindungswinkel von CH₄, NH₃ und H₂O und begründe.",
+   "answer": "CH₄ etwa 109,5°, NH₃ etwa 107°, H₂O etwa 104,5°.",
+   "explanation": "Alle haben vier Elektronenbereiche. Mit jedem freien Paar werden die Bindungen stärker zusammengedrückt: 0, 1, 2 freie Paare."
+  },
+  {
+   "id": "ch-q11",
+   "topic": "polaritaet",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Welche Bindung ist am stärksten polar? EN: H 2,2 · C 2,6 · N 3,0 · O 3,4 · F 4,0",
+   "options": [
+    "H−F",
+    "H−O",
+    "H−N",
+    "H−C"
+   ],
+   "answer": 0,
+   "explanation": "Differenzen: H−F 1,8; H−O 1,2; H−N 0,8; H−C 0,4."
+  },
+  {
+   "id": "ch-q12",
+   "topic": "polaritaet",
+   "type": "number",
+   "difficulty": 1,
+   "question": "Berechne die EN-Differenz der C=O-Bindung. EN: C 2,6 und O 3,4. Eine Nachkommastelle.",
+   "answer": 0.8,
+   "tolerance": 0.01,
+   "explanation": "3,4 − 2,6 = 0,8."
+  },
+  {
+   "id": "ch-q13",
+   "topic": "polaritaet",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Welches Molekül ist ein Dipol?",
+   "options": [
+    "SO₂",
+    "CO₂",
+    "CCl₄",
+    "BF₃"
+   ],
+   "answer": 0,
+   "explanation": "SO₂ ist gewinkelt, die Bindungsdipole heben sich nicht auf. Die anderen sind symmetrisch."
+  },
+  {
+   "id": "ch-q14",
+   "topic": "polaritaet",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "CH₂Cl₂ ist tetraedrisch gebaut. Ist es ein Dipol? Begründe.",
+   "answer": "Ja, es ist ein Dipol.",
+   "explanation": "Die C−Cl-Bindungen sind deutlich polar, die C−H-Bindungen kaum. Im Tetraeder liegen die beiden Cl nie genau gegenüber, die Bindungsdipole heben sich nicht auf."
+  },
+  {
+   "id": "ch-q15",
+   "topic": "ww",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Welche Anziehung wirkt zwischen Argonatomen?",
+   "options": [
+    "London-Kräfte",
+    "Dipol-Dipol-Kräfte",
+    "Wasserstoffbrücken",
+    "Ionenbindungen"
+   ],
+   "answer": 0,
+   "explanation": "Edelgasatome sind unpolar. Es bleiben nur die London-Kräfte."
+  },
+  {
+   "id": "ch-q16",
+   "topic": "ww",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Welcher Stoff hat die höchste Siedetemperatur? Alle Moleküle sind ähnlich groß.",
+   "options": [
+    "Ethanol",
+    "Propan",
+    "Methoxymethan",
+    "Ethanal"
+   ],
+   "answer": 0,
+   "explanation": "Nur Ethanol kann zwischen seinen Molekülen Wasserstoffbrücken bilden."
+  },
+  {
+   "id": "ch-q17",
+   "topic": "ww",
+   "type": "number",
+   "difficulty": 2,
+   "question": "Ethanol siedet bei 78 °C, Methoxymethan bei −24 °C. Wie groß ist der Unterschied in °C? Ganze Zahl.",
+   "answer": 102,
+   "tolerance": 0,
+   "explanation": "78 − (−24) = 78 + 24 = 102. Der große Abstand kommt von den Wasserstoffbrücken."
+  },
+  {
+   "id": "ch-q18",
+   "topic": "ww",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Ein Fettfleck auf der Jacke geht mit Wasser nicht weg, mit Waschbenzin schon. Erkläre das.",
+   "answer": "Fett und Waschbenzin sind unpolar, Wasser ist stark polar.",
+   "explanation": "Unpolare Moleküle ziehen sich durch London-Kräfte an und mischen sich. Fett kann die Wasserstoffbrücken des Wassers nicht ersetzen."
+  },
+  {
+   "id": "ch-q19",
+   "topic": "kw",
+   "type": "number",
+   "difficulty": 1,
+   "question": "Wie viele H-Atome hat ein Alkan mit 9 C-Atomen? Gib die Anzahl an.",
+   "answer": 20,
+   "tolerance": 0,
+   "explanation": "CₙH₂ₙ₊₂: 2 · 9 + 2 = 20."
+  },
+  {
+   "id": "ch-q20",
+   "topic": "kw",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Welche Summenformel passt zu einem Alken mit offener Kette und einer Doppelbindung?",
+   "options": [
+    "C₅H₁₀",
+    "C₅H₁₂",
+    "C₅H₈",
+    "C₄H₁₀"
+   ],
+   "answer": 0,
+   "explanation": "Für solche Alkene gilt CₙH₂ₙ, also C₅H₁₀."
+  },
+  {
+   "id": "ch-q21",
+   "topic": "kw",
+   "type": "number",
+   "difficulty": 3,
+   "question": "Wie viele Konstitutionsisomere mit der Summenformel C₅H₁₂ gibt es? Gib die Anzahl an.",
+   "answer": 3,
+   "tolerance": 0,
+   "explanation": "Pentan, 2-Methylbutan und 2,2-Dimethylpropan.",
+   "tips": [
+    "Beginne mit der langen Kette und kürze sie schrittweise."
+   ]
+  },
+  {
+   "id": "ch-q22",
+   "topic": "kw",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Wie heißt CH₃−CH(CH₃)−CH(CH₃)−CH₃?",
+   "options": [
+    "2,3-Dimethylbutan",
+    "2,2-Dimethylbutan",
+    "2-Methylpentan",
+    "Hexan"
+   ],
+   "answer": 0,
+   "explanation": "Längste Kette: 4 C. Je ein Methylzweig an C2 und C3."
+  },
+  {
+   "id": "ch-q23",
+   "topic": "kw",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Welcher Stoff ist ein Keton?",
+   "options": [
+    "Butanon",
+    "Butanal",
+    "Butan-2-ol",
+    "Butansäure"
+   ],
+   "answer": 0,
+   "explanation": "Die Endung -on steht für eine Carbonylgruppe innerhalb der Kette."
+  },
+  {
+   "id": "ch-q24",
+   "topic": "kw",
+   "type": "selfcheck",
+   "difficulty": 2,
+   "question": "Nenne zwei Konstitutionsisomere mit der Formel C₂H₆O und ihre Gruppen.",
+   "answer": "Ethanol (Hydroxygruppe) und Methoxymethan (Ether, O zwischen zwei C).",
+   "explanation": "Beide haben 2 C, 6 H und 1 O. Nur Ethanol hat ein H am O."
+  }
+ ],
+ "drills": [
+  {
+   "id": "ch-d1",
+   "topic": "redox",
+   "title": "Iod-Test mit Zitronensaft",
+   "question": "Vitamin C (C₆H₈O₆) entfärbt braune Iodlösung. Dabei entstehen C₆H₆O₆ und I⁻. Stelle beide Teilgleichungen und die Gesamtgleichung auf.",
+   "steps": [
+    "Oxidation, Atome vergleichen: Rechts fehlen 2 H, ergänze 2 H⁺.",
+    "Ladung ausgleichen: C₆H₈O₆ → C₆H₆O₆ + 2 H⁺ + 2 e⁻",
+    "Reduktion: I₂ + 2 e⁻ → 2 I⁻",
+    "Beide übertragen 2 Elektronen. Addiere und streiche die Elektronen.",
+    "Benenne: Vitamin C ist Reduktionsmittel, I₂ ist Oxidationsmittel."
+   ],
+   "result": "C₆H₈O₆ + I₂ → C₆H₆O₆ + 2 I⁻ + 2 H⁺",
+   "difficulty": 2
+  },
+  {
+   "id": "ch-d2",
+   "topic": "redox",
+   "title": "Bleichmittel und Iodid",
+   "question": "Hypochlorit ClO⁻ reagiert in saurer Lösung mit Iodid I⁻ zu Chlorid und Iod. Stelle die Gesamtgleichung auf und gib die Oxidationszahlen von Cl an.",
+   "steps": [
+    "Cl in ClO⁻ hat +I, in Cl⁻ hat es −I.",
+    "Reduktion: ClO⁻ + 2 H⁺ + 2 e⁻ → Cl⁻ + H₂O",
+    "Oxidation: 2 I⁻ → I₂ + 2 e⁻",
+    "Die Elektronenzahlen passen schon. Addiere die Teilgleichungen.",
+    "Prüfe die Ladung: links −1 − 2 + 2 = −1, rechts −1."
+   ],
+   "result": "ClO⁻ + 2 I⁻ + 2 H⁺ → Cl⁻ + I₂ + H₂O",
+   "tips": [
+    "Beginne mit den Oxidationszahlen."
+   ],
+   "difficulty": 3
+  },
+  {
+   "id": "ch-d3",
+   "topic": "epa",
+   "title": "Vier Moleküle, vier Formen",
+   "question": "Zeichne die Valenzstrichformeln von SiCl₄, NF₃, SCl₂ und COCl₂. Bestimme jeweils die Form.",
+   "steps": [
+    "SiCl₄: vier Bindungen am Si, kein freies Paar, also tetraedrisch.",
+    "NF₃: drei Bindungen und ein freies Paar am N, also pyramidal.",
+    "SCl₂: zwei Bindungen und zwei freie Paare am S, also gewinkelt.",
+    "COCl₂: C mit doppelt gebundenem O und zwei Cl, drei Bereiche, also trigonal-planar.",
+    "Zeichne auch die freien Paare an den Außenatomen ein."
+   ],
+   "result": "tetraedrisch, pyramidal, gewinkelt, trigonal-planar",
+   "difficulty": 2
+  },
+  {
+   "id": "ch-d4",
+   "topic": "polaritaet",
+   "title": "Dipol-Check",
+   "question": "Entscheide für HBr, CS₂ und NF₃, ob ein Dipol vorliegt. EN: H 2,2 · Br 3,0 · C 2,6 · S 2,6 · N 3,0 · F 4,0",
+   "steps": [
+    "HBr: Differenz 0,8, nur eine Bindung, also Dipol.",
+    "CS₂: Differenz 0, die Bindungen sind unpolar, also kein Dipol.",
+    "NF₃: Differenz 1,0, die Bindungen sind polar.",
+    "NF₃ ist pyramidal, die Bindungsdipole heben sich nicht auf.",
+    "Schreibe bei jedem Dipol δ+ und δ− an die Atome."
+   ],
+   "result": "HBr und NF₃ sind Dipole, CS₂ nicht.",
+   "difficulty": 2
+  },
+  {
+   "id": "ch-d5",
+   "topic": "ww",
+   "title": "Drei Flaschen im Labor",
+   "question": "Pentan, Butanal und Butan-1-ol sind ähnlich groß. Ordne sie nach steigender Siedetemperatur und begründe.",
+   "steps": [
+    "Pentan ist unpolar: nur London-Kräfte.",
+    "Butanal ist ein Dipol: London- und Dipol-Dipol-Kräfte.",
+    "Butan-1-ol hat eine OH-Gruppe: zusätzlich Wasserstoffbrücken.",
+    "Je stärker die Anziehung, desto höher die Siedetemperatur."
+   ],
+   "result": "Pentan < Butanal < Butan-1-ol",
+   "difficulty": 2
+  },
+  {
+   "id": "ch-d6",
+   "topic": "ww",
+   "title": "Frostschutz im Wischwasser",
+   "question": "Ethanol im Scheibenwischwasser mischt sich vollständig mit Wasser. Zeichne eine Wasserstoffbrücke zwischen beiden Molekülen und erkläre die Mischbarkeit.",
+   "steps": [
+    "Zeichne H₂O und Ethanol mit allen freien Paaren an den O-Atomen.",
+    "Markiere δ+ am H der OH-Gruppen und δ− an den O.",
+    "Ziehe eine gestrichelte Linie von einem δ+-H zu einem freien Paar des anderen O.",
+    "Begründe: Neue Brücken zwischen Wasser und Ethanol ersetzen die alten.",
+    "Ergänze: Die kurze Kette stört kaum."
+   ],
+   "result": "Ethanol und Wasser bilden untereinander Wasserstoffbrücken.",
+   "difficulty": 3
+  },
+  {
+   "id": "ch-d7",
+   "topic": "kw",
+   "title": "Sechs Kohlenstoffatome",
+   "question": "Zeichne alle Konstitutionsisomere von C₆H₁₄ und benenne sie.",
+   "steps": [
+    "Beginne mit der unverzweigten Kette: Hexan.",
+    "Kette mit 5 C und einem Methylzweig: 2-Methylpentan und 3-Methylpentan.",
+    "Kette mit 4 C und zwei Zweigen: 2,2-Dimethylbutan und 2,3-Dimethylbutan.",
+    "Prüfe jede Zeichnung: 14 H, jedes C mit vier Bindungen."
+   ],
+   "result": "5 Konstitutionsisomere",
+   "tips": [
+    "Gehe von lang nach kurz."
+   ],
+   "difficulty": 2
+  },
+  {
+   "id": "ch-d8",
+   "topic": "kw",
+   "title": "Vom Alkohol zur Säure",
+   "question": "Schreibe die Strukturformeln von Propan-1-ol, Propanal und Propansäure. Markiere die funktionellen Gruppen und gib die Summenformeln an.",
+   "steps": [
+    "Propan-1-ol: CH₃−CH₂−CH₂−OH, Hydroxygruppe, C₃H₈O.",
+    "Propanal: CH₃−CH₂−CHO, Carbonylgruppe am Ende, C₃H₆O.",
+    "Propansäure: CH₃−CH₂−COOH, Carboxygruppe, C₃H₆O₂.",
+    "Vergleiche: Erst gehen 2 H weg, dann kommt 1 O dazu.",
+    "Ordne zu: Beides sind Oxidationen."
+   ],
+   "result": "Summenformeln der Reihe nach: C₃H₈O, C₃H₆O, C₃H₆O₂",
+   "difficulty": 2
+  }
+ ]
+}

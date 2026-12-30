@@ -1,0 +1,1375 @@
+{
+ "subject": "deutsch",
+ "name": "Deutsch",
+ "emoji": "📖",
+ "active": true,
+ "hasSchulaufgaben": true,
+ "topics": [
+  {
+   "id": "argument",
+   "name": "Argumente bauen"
+  },
+  {
+   "id": "diskutieren",
+   "name": "Diskutieren"
+  },
+  {
+   "id": "eroerterung",
+   "name": "Schriftlich erörtern"
+  }
+ ],
+ "path": {
+  "units": [
+   {
+    "id": "u1",
+    "title": "Argumente prüfen",
+    "lessons": [
+     {
+      "id": "u1l1",
+      "title": "Argumente bauen",
+      "topic": "argument",
+      "cards": [
+       {
+        "type": "binary",
+        "question": "Deine Schwester sagt: „Wir sollten einen Hund haben. Ist einfach so.“ Überzeugt dich das?",
+        "options": [
+         "Ja, sie klingt sicher",
+         "Nein, es fehlt ein Grund"
+        ],
+        "answer": 1,
+        "explanation": "Sie sagt nur, was sie will. Warum das richtig sein soll, bleibt offen."
+       },
+       {
+        "type": "idea",
+        "text": "Eine Behauptung sagt, was deiner Meinung nach stimmt oder passieren soll. Allein überzeugt sie selten.",
+        "icon": "📣"
+       },
+       {
+        "type": "idea",
+        "text": "Ein vollständiges Argument hat drei Bausteine: Behauptung, Grund und Beleg.",
+        "visual": "argument-bausteine"
+       },
+       {
+        "type": "quiz",
+        "question": "Welche Frage beantwortet der Grund?",
+        "options": [
+         "Warum soll das so sein?",
+         "Wer sagt das am lautesten?",
+         "Seit wann denke ich das?"
+        ],
+        "answer": 0,
+        "explanation": "Der Grund erklärt, warum die Behauptung stimmen soll. Meist beginnt er mit „weil“ oder „denn“."
+       },
+       {
+        "type": "example",
+        "text": "Behauptung: Wir sollten einen Hund haben. Grund: Dann kommen wir öfter raus. Beleg: Unsere Nachbarin geht, seit sie einen Hund hat, dreimal täglich spazieren.",
+        "icon": "🐕"
+       },
+       {
+        "type": "fillgap",
+        "text": "Der ___ zeigt an einem Beispiel, einer Zahl oder einer Quelle, dass der Grund stimmt.",
+        "chips": [
+         "Titel",
+         "Beleg",
+         "Einwand"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "classify",
+        "prompt": "Behauptung, Grund oder Beleg? Es geht um eine Sitzbank an der Bushaltestelle. Die Zahlen sind für die Übung erfunden.",
+        "buckets": [
+         "Behauptung",
+         "Grund",
+         "Beleg"
+        ],
+        "items": [
+         {
+          "text": "An die Haltestelle gehört eine Bank.",
+          "bucket": 0
+         },
+         {
+          "text": "Weil viele dort schlecht lange stehen können.",
+          "bucket": 1
+         },
+         {
+          "text": "Gestern zählte ich sechs ältere Leute, die sich an die Mauer lehnten.",
+          "bucket": 2
+         },
+         {
+          "text": "Die Gemeinde soll eine Bank aufstellen.",
+          "bucket": 0
+         },
+         {
+          "text": "Denn die Busse kommen oft spät.",
+          "bucket": 1
+         },
+         {
+          "text": "Meine Liste zeigt: Der Bus war an vier von fünf Tagen verspätet.",
+          "bucket": 2
+         }
+        ],
+        "explanation": "Die Behauptung sagt, was sein soll. Der Grund sagt warum. Der Beleg zeigt etwas, das man prüfen kann."
+       },
+       {
+        "type": "idea",
+        "text": "Ein guter Beleg passt genau zum Grund, lässt sich nachprüfen und hat eine erkennbare Herkunft.",
+        "icon": "🔎"
+       },
+       {
+        "type": "binary",
+        "question": "Grund: „Der Weg zum Sportplatz ist abends zu dunkel.“ Welcher Beleg passt besser? (Zahl erfunden)",
+        "options": [
+         "Auf 300 Metern steht nur eine Laterne.",
+         "Der Sportplatz hat einen neuen Rasen."
+        ],
+        "answer": 0,
+        "explanation": "Die Laterne hat mit der Dunkelheit zu tun. Der neue Rasen kann stimmen, sagt darüber aber nichts."
+       },
+       {
+        "type": "quiz",
+        "question": "Welcher Beleg ist am schwächsten?",
+        "options": [
+         "„Das weiß doch jeder.“",
+         "Eine selbst geführte Strichliste über zwei Wochen",
+         "Eine Auskunft der Leiterin der Bücherei",
+         "Ein Plan mit den Öffnungszeiten"
+        ],
+        "answer": 0,
+        "explanation": "„Das weiß doch jeder“ nennt weder Beispiel noch Quelle. Niemand kann es prüfen."
+       },
+       {
+        "type": "idea",
+        "text": "Eigene Erlebnisse machen ein Argument anschaulich. Sie zeigen aber nur, was einmal oder bei dir passiert ist.",
+        "icon": "🪞"
+       },
+       {
+        "type": "predict",
+        "question": "Du fragst nur deine drei besten Freunde, ob der Jugendraum ein Sofa braucht. Alle sagen Ja. Was gilt?",
+        "options": [
+         "Damit ist es für alle bewiesen",
+         "Es zeigt nur, was diese drei denken",
+         "Die Antworten sind wertlos"
+        ],
+        "answer": 1,
+        "reveal": "Drei Freunde denken vielleicht ähnlich wie du. Für „alle wollen das“ musst du mehr und verschiedene Leute fragen."
+       },
+       {
+        "type": "steps",
+        "intro": "Baue ein Argument zum Vorschlag: In unserem Hausflur soll ein Tauschregal stehen.",
+        "steps": [
+         {
+          "prompt": "Welcher Satz ist der Grund?",
+          "options": [
+           "Ein Regal ist ein Möbelstück.",
+           "Weil brauchbare Dinge dann nicht im Müll landen.",
+           "Ich will das Regal unbedingt."
+          ],
+          "answer": 1,
+          "explanation": "Nur dieser Satz erklärt, warum das Regal gut wäre."
+         },
+         {
+          "prompt": "Welcher Beleg stützt genau diesen Grund?",
+          "options": [
+           "Im Flur ist die Wand weiß.",
+           "Regale gibt es in vielen Farben.",
+           "Letzte Woche lagen zwei heile Lampen in der Mülltonne."
+          ],
+          "answer": 2,
+          "explanation": "Die Lampen zeigen, dass Brauchbares weggeworfen wird."
+         }
+        ],
+        "outro": "Jetzt hast du Behauptung, Grund und Beleg."
+       },
+       {
+        "type": "binary",
+        "question": "„Wir sollten später essen, weil es besser wäre, später zu essen.“ Ist das ein Grund?",
+        "options": [
+         "Ja, da steht „weil“",
+         "Nein, es wiederholt nur die Behauptung"
+        ],
+        "answer": 1,
+        "explanation": "Das Wort „weil“ reicht nicht. Der Grund muss etwas Neues sagen, sonst drehst du dich im Kreis."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Argument = Behauptung + Grund + Beleg",
+         "Der Grund sagt warum, der Beleg macht es prüfbar",
+         "Gute Belege passen genau und haben eine Herkunft",
+         "Ein Erlebnis allein beweist keine Regel"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u1l2",
+      "title": "Denkfehler erkennen",
+      "topic": "argument",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "„Entweder wir kaufen einen neuen Fernseher, oder der Filmabend ist für immer vorbei.“ Was stimmt daran nicht?",
+        "options": [
+         "Filmabende sind unwichtig",
+         "Es gibt mehr als diese zwei Wege",
+         "Fernseher darf man nie neu kaufen"
+        ],
+        "answer": 1,
+        "reveal": "Man könnte reparieren, ausleihen oder den Laptop nutzen. Der Satz blendet das aus."
+       },
+       {
+        "type": "idea",
+        "text": "Ein Denkfehler ist ein Schritt, der überzeugend klingt, aber die Behauptung gar nicht stützt.",
+        "icon": "🕳️"
+       },
+       {
+        "type": "idea",
+        "text": "Falsches Entweder-oder: Jemand tut so, als gäbe es nur zwei Möglichkeiten, obwohl es weitere gibt.",
+        "icon": "🔀"
+       },
+       {
+        "type": "binary",
+        "question": "„Das Licht ist entweder an oder aus.“ Ist das ein falsches Entweder-oder?",
+        "options": [
+         "Ja, denn es nennt zwei Möglichkeiten",
+         "Nein, hier gibt es bei einem normalen Schalter nur diese zwei"
+        ],
+        "answer": 1,
+        "explanation": "Falsch ist das Entweder-oder nur, wenn weitere Möglichkeiten verschwiegen werden."
+       },
+       {
+        "type": "idea",
+        "text": "Angriff auf die Person: Statt das Argument zu prüfen, macht man den Menschen schlecht, der es vorbringt.",
+        "icon": "🎯"
+       },
+       {
+        "type": "example",
+        "text": "Ben schlägt vor, das Training auf Samstag zu legen. Lea antwortet: „Du kommst doch selbst immer zu spät.“ Ob Samstag besser passt, bleibt völlig offen."
+       },
+       {
+        "type": "quiz",
+        "question": "Welche Antwort auf Bens Vorschlag geht auf die Sache ein?",
+        "options": [
+         "„Samstags haben viele aus der Gruppe Musikunterricht.“",
+         "„Von dir kommt nie etwas Gutes.“",
+         "„Du willst doch nur ausschlafen.“",
+         "„Typisch Ben.“"
+        ],
+        "answer": 0,
+        "explanation": "Nur der Hinweis auf den Musikunterricht betrifft den Vorschlag. Die anderen Antworten zielen auf Ben."
+       },
+       {
+        "type": "idea",
+        "text": "Einzelfall als Regel: Aus einem einzigen Erlebnis wird gleich „immer“, „nie“ oder „alle“.",
+        "icon": "☝️"
+       },
+       {
+        "type": "fillgap",
+        "text": "„Mein Onkel hat ein E-Bike, das kaputtging. Also taugen ___ E-Bikes nichts.“ Dieses Wort macht aus einem Fall eine Regel.",
+        "chips": [
+         "manche",
+         "alle",
+         "seine"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "Zwei weitere Fallen: „Alle machen das“ ersetzt keinen Grund. Ein Kreisschluss begründet die Behauptung mit sich selbst.",
+        "icon": "🔁"
+       },
+       {
+        "type": "classify",
+        "prompt": "Welcher Denkfehler steckt darin?",
+        "buckets": [
+         "Entweder-oder",
+         "Angriff auf die Person",
+         "Einzelfall als Regel"
+        ],
+        "items": [
+         {
+          "text": "„Entweder du hilfst jeden Tag, oder dir ist die Familie egal.“",
+          "bucket": 0
+         },
+         {
+          "text": "„Deine Idee zählt nicht, du bist ja erst neu im Verein.“",
+          "bucket": 1
+         },
+         {
+          "text": "„Einmal war der Kuchen vom Bäcker trocken. Dort schmeckt nichts.“",
+          "bucket": 2
+         },
+         {
+          "text": "„Wer so chaotisch ist, hat beim Putzplan nichts zu melden.“",
+          "bucket": 1
+         },
+         {
+          "text": "„Nehmen wir den Hund nicht, werden wir nie wieder etwas zusammen machen. Hund oder gar nichts!“",
+          "bucket": 0
+         },
+         {
+          "text": "„Meine Cousine wurde beim Schwimmen krank. Schwimmen macht also krank.“",
+          "bucket": 2
+         }
+        ],
+        "explanation": "Frag dich: Werden Wege verschwiegen? Wird der Mensch angegriffen? Wird aus einem Fall eine Regel?"
+       },
+       {
+        "type": "steps",
+        "intro": "Jemand sagt: „Ich habe einmal im Bus keinen Platz bekommen. Der Bus ist immer überfüllt.“",
+        "steps": [
+         {
+          "prompt": "Welcher Denkfehler ist das?",
+          "options": [
+           "Einzelfall als Regel",
+           "Angriff auf die Person",
+           "Falsches Entweder-oder"
+          ],
+          "answer": 0,
+          "explanation": "Aus einer Fahrt wird „immer“."
+         },
+         {
+          "prompt": "Welche Rückfrage hilft weiter?",
+          "options": [
+           "„Warum fährst du überhaupt Bus?“",
+           "„Wie oft war das bei deinen letzten Fahrten so?“",
+           "„Stehst du nicht gern?“"
+          ],
+          "answer": 1,
+          "explanation": "Die Frage holt mehr als einen Fall ans Licht."
+         }
+        ],
+        "outro": "Mit einer ruhigen Nachfrage deckst du den Fehler auf, ohne jemanden bloßzustellen."
+       },
+       {
+        "type": "binary",
+        "question": "Du hast einen Denkfehler entdeckt. Ist damit bewiesen, dass die Behauptung falsch ist?",
+        "options": [
+         "Ja, sie ist widerlegt",
+         "Nein, nur diese Begründung trägt nicht"
+        ],
+        "answer": 1,
+        "explanation": "Eine Behauptung kann stimmen, obwohl sie schlecht begründet wurde. Vielleicht gibt es einen besseren Grund."
+       },
+       {
+        "type": "quiz",
+        "question": "Wie sagst du fair, dass dir ein Schluss zu schnell geht?",
+        "options": [
+         "„Das war ein Fall. Gilt das auch sonst?“",
+         "„Du redest Unsinn.“",
+         "„Mit dir kann man nicht reden.“",
+         "„Egal, ich habe trotzdem recht.“"
+        ],
+        "answer": 0,
+        "explanation": "Die Nachfrage bleibt bei der Sache und lässt dem anderen die Möglichkeit, mehr zu belegen."
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Entweder-oder: Weitere Wege werden verschwiegen",
+         "Angriff auf die Person: Die Sache bleibt ungeprüft",
+         "Einzelfall als Regel: Aus einmal wird immer",
+         "Erst nachfragen, dann urteilen"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "u2",
+    "title": "Diskutieren und schreiben",
+    "lessons": [
+     {
+      "id": "u2l1",
+      "title": "Fair diskutieren",
+      "topic": "diskutieren",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Du erklärst, warum du einen Kochabend willst. Dein Freund tippt dabei aufs Handy. Wie antwortet er vermutlich?",
+        "options": [
+         "Genau auf deine Gründe",
+         "An deinen Gründen vorbei",
+         "Mit einer guten Zusammenfassung"
+        ],
+        "answer": 1,
+        "reveal": "Wer nicht zuhört, antwortet auf das, was er vermutet. Gutes Diskutieren beginnt beim Zuhören."
+       },
+       {
+        "type": "idea",
+        "text": "Aktiv zuhören heißt: ausreden lassen, zum Sprecher schauen und erst verstehen, dann antworten.",
+        "icon": "👂"
+       },
+       {
+        "type": "idea",
+        "text": "Gib kurz in eigenen Worten wieder, was du verstanden hast: „Du meinst also, dass …?“ So klärst du Missverständnisse früh.",
+        "icon": "🔁"
+       },
+       {
+        "type": "quiz",
+        "question": "Mia sagt: „Ein Kochabend ist mir zu viel, ich habe mittwochs spät Training.“ Was gibt das richtig wieder?",
+        "options": [
+         "„Dir passt es mittwochs wegen des Trainings nicht?“",
+         "„Du kochst also überhaupt nicht gern?“",
+         "„Dir ist die Familie egal?“",
+         "„Du willst, dass nie gekocht wird?“"
+        ],
+        "answer": 0,
+        "explanation": "Die erste Antwort bleibt bei dem, was Mia gesagt hat. Die anderen legen Mia etwas in den Mund."
+       },
+       {
+        "type": "idea",
+        "text": "Offene Fragen beginnen oft mit Wie, Was oder Warum. Sie laden zum Erklären ein.",
+        "icon": "❓"
+       },
+       {
+        "type": "classify",
+        "prompt": "Offene oder geschlossene Frage?",
+        "buckets": [
+         "offen",
+         "geschlossen"
+        ],
+        "items": [
+         {
+          "text": "Wie stellst du dir das vor?",
+          "bucket": 0
+         },
+         {
+          "text": "Kommst du am Freitag?",
+          "bucket": 1
+         },
+         {
+          "text": "Was stört dich an dem Plan?",
+          "bucket": 0
+         },
+         {
+          "text": "Hast du den Zettel gelesen?",
+          "bucket": 1
+         },
+         {
+          "text": "Warum wäre dir Sonntag lieber?",
+          "bucket": 0
+         }
+        ],
+        "explanation": "Auf geschlossene Fragen reicht oft Ja oder Nein. Offene Fragen bringen Gründe ans Licht."
+       },
+       {
+        "type": "idea",
+        "text": "Fair widersprechen: Nenne den Punkt, sag, dass du ihn anders siehst, und begründe es. Bleib bei der Sache.",
+        "icon": "🤝"
+       },
+       {
+        "type": "binary",
+        "question": "Welcher Widerspruch ist fair?",
+        "options": [
+         "„Beim Preis sehe ich das anders, denn wir können Reste verwenden.“",
+         "„So etwas Dummes kannst auch nur du sagen.“"
+        ],
+        "answer": 0,
+        "explanation": "Der erste Satz nennt den Punkt und begründet. Der zweite greift die Person an."
+       },
+       {
+        "type": "idea",
+        "text": "Ein Zugeständnis gibt der anderen Seite in einem Punkt recht und hält trotzdem an deiner Meinung fest.",
+        "icon": "⚖️"
+       },
+       {
+        "type": "fillgap",
+        "text": "„Du hast recht, das kostet Zeit. ___ lohnt es sich, weil wir dann zusammen essen.“",
+        "chips": [
+         "Deshalb",
+         "Trotzdem",
+         "Nämlich"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "Eine kurze Rede hat drei Teile: Du nennst deinen Standpunkt, begründest ihn und ziehst am Ende einen Schluss.",
+        "icon": "🎤"
+       },
+       {
+        "type": "sort",
+        "prompt": "Bring die kurze Rede in eine sinnvolle Reihenfolge.",
+        "items": [
+         "Ich bin für einen Kochabend pro Woche.",
+         "Erstens lernen dabei alle ein paar Gerichte.",
+         "Zweitens sitzen wir endlich wieder zusammen am Tisch.",
+         "Zwar kostet das Zeit, aber zu viert geht es schnell.",
+         "Deshalb sollten wir es vier Wochen lang ausprobieren."
+        ],
+        "explanation": "Standpunkt, Gründe (erstens, zweitens), Zugeständnis, Schlussfolgerung."
+       },
+       {
+        "type": "quiz",
+        "question": "Was gehört in den Schlusssatz einer kurzen Rede?",
+        "options": [
+         "Was aus deinen Gründen folgt",
+         "Ein ganz neuer Grund",
+         "Eine Entschuldigung für die Rede",
+         "Ein Angriff auf die Gegenseite"
+        ],
+        "answer": 0,
+        "explanation": "Am Ende bündelst du. Ein neuer Grund gehört in den Mittelteil, sonst bleibt er unerklärt."
+       },
+       {
+        "type": "steps",
+        "intro": "Dein Freund sagt: „Ein Flohmarkt im Hof bringt nur Arbeit.“ Du bist trotzdem dafür.",
+        "steps": [
+         {
+          "prompt": "Womit beginnst du?",
+          "options": [
+           "Mit einer Nachfrage: „Welche Arbeit meinst du?“",
+           "Mit „Du bist nur faul.“",
+           "Mit einem Themenwechsel"
+          ],
+          "answer": 0,
+          "explanation": "So verstehst du den Einwand, bevor du antwortest."
+         },
+         {
+          "prompt": "Er meint das Aufbauen. Welche Antwort passt?",
+          "options": [
+           "„Aufbauen ist gar keine Arbeit.“",
+           "„Stimmt, das macht Mühe. Zu sechst ist es aber schnell erledigt.“",
+           "„Dann eben nicht.“"
+          ],
+          "answer": 1,
+          "explanation": "Das ist ein Zugeständnis mit Gegengrund."
+         }
+        ]
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Erst verstehen, dann antworten",
+         "Offene Fragen holen Gründe hervor",
+         "Widersprich der Sache, nicht der Person",
+         "Rede: Standpunkt, Gründe, Schluss"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u2l2",
+      "title": "Sammeln und ordnen",
+      "topic": "eroerterung",
+      "cards": [
+       {
+        "type": "binary",
+        "question": "Frage: „Soll unser Verein beim Sommerfest Mehrweggeschirr nutzen?“ Fängst du sofort mit dem Schreiben an?",
+        "options": [
+         "Ja, die Ideen kommen beim Schreiben",
+         "Nein, erst sammeln und ordnen"
+        ],
+        "answer": 1,
+        "explanation": "Ohne Plan vergisst du Punkte oder wiederholst dich. Ein paar Minuten Sammeln sparen später Zeit."
+       },
+       {
+        "type": "idea",
+        "text": "Erörtern heißt: eine Streitfrage mit Gründen prüfen und am Ende begründet Stellung nehmen.",
+        "icon": "📝"
+       },
+       {
+        "type": "idea",
+        "text": "Die These ist deine Antwort auf die Streitfrage in einem klaren Satz, zum Beispiel: „Beim Sommerfest sollte es Mehrweggeschirr geben.“",
+        "icon": "📌"
+       },
+       {
+        "type": "quiz",
+        "question": "Welcher Satz taugt als These?",
+        "options": [
+         "Der Verein sollte beim Sommerfest Mehrweggeschirr nutzen.",
+         "Es gibt verschiedenes Geschirr.",
+         "Soll es Mehrweggeschirr geben?",
+         "Das Sommerfest findet im Hof statt."
+        ],
+        "answer": 0,
+        "explanation": "Eine These nimmt Stellung und kann bestritten werden. Eine Frage oder reine Angabe tut das nicht."
+       },
+       {
+        "type": "idea",
+        "text": "Bei der Stoffsammlung notierst du zuerst alles in Stichworten, was für und was gegen den Vorschlag in der Streitfrage spricht. Bewertet wird später.",
+        "icon": "🗒️"
+       },
+       {
+        "type": "classify",
+        "prompt": "Ordne die Stichworte zur These „Mehrweggeschirr beim Sommerfest“.",
+        "buckets": [
+         "dafür",
+         "dagegen"
+        ],
+        "items": [
+         {
+          "text": "weniger Müll",
+          "bucket": 0
+         },
+         {
+          "text": "jemand muss spülen",
+          "bucket": 1
+         },
+         {
+          "text": "Teller knicken nicht durch",
+          "bucket": 0
+         },
+         {
+          "text": "Geschirr kann zerbrechen",
+          "bucket": 1
+         },
+         {
+          "text": "volle Mülleimer bleiben aus",
+          "bucket": 0
+         },
+         {
+          "text": "Pfand macht an der Kasse Aufwand",
+          "bucket": 1
+         }
+        ],
+        "explanation": "Die Gegenpunkte brauchst du auch: Nur so kannst du auf Einwände antworten."
+       },
+       {
+        "type": "idea",
+        "text": "Danach sortierst du: Was gehört zusammen? Was ist stark, was schwach? Doppeltes streichst du.",
+        "icon": "🧺"
+       },
+       {
+        "type": "binary",
+        "question": "„weniger Müll“ und „volle Mülleimer bleiben aus“: Sind das zwei Argumente?",
+        "options": [
+         "Ja, zwei verschiedene",
+         "Nein, im Kern derselbe Gedanke"
+        ],
+        "answer": 1,
+        "explanation": "Beides sagt, dass weniger Abfall anfällt. Fass solche Punkte zusammen."
+       },
+       {
+        "type": "idea",
+        "text": "Bewährt ist die steigende Reihenfolge: Du beginnst mit einem soliden Argument und hebst das stärkste für den Schluss des Hauptteils auf.",
+        "icon": "📈"
+       },
+       {
+        "type": "example",
+        "text": "Schwach: Bunte Teller sehen nett aus. Mittel: Feste Teller knicken nicht. Stark: Es entsteht viel weniger Müll. In dieser Folge steigt die Kraft."
+       },
+       {
+        "type": "predict",
+        "question": "Wo wirkt dein stärkstes Argument bei steigender Reihenfolge?",
+        "options": [
+         "Ganz am Anfang",
+         "Am Ende des Hauptteils",
+         "Irgendwo versteckt in der Mitte"
+        ],
+        "answer": 1,
+        "reveal": "Was zuletzt kommt, bleibt gut im Gedächtnis und führt direkt zu deinem Schluss."
+       },
+       {
+        "type": "steps",
+        "intro": "Plane eine Erörterung zur Frage: Soll die Bücherei einen Abend länger öffnen?",
+        "steps": [
+         {
+          "prompt": "Wähle eine These.",
+          "options": [
+           "Die Bücherei hat viele Regale.",
+           "Die Bücherei sollte donnerstags länger öffnen.",
+           "Wann hat die Bücherei offen?"
+          ],
+          "answer": 1,
+          "explanation": "Nur dieser Satz nimmt klar Stellung."
+         },
+         {
+          "prompt": "Welches Argument wirkt am stärksten und kommt zuletzt?",
+          "options": [
+           "Abends ist das Licht dort gemütlich.",
+           "Berufstätige und Auszubildende könnten überhaupt erst kommen.",
+           "Die Tür ließe sich öfter benutzen."
+          ],
+          "answer": 1,
+          "explanation": "Es betrifft viele und den Kern der Sache: den Zugang."
+         }
+        ]
+       },
+       {
+        "type": "sort",
+        "prompt": "In welcher Reihenfolge bereitest du dich vor?",
+        "items": [
+         "Streitfrage genau lesen",
+         "Stichworte für und gegen sammeln",
+         "Eigene These festlegen",
+         "Argumente auswählen und nach Stärke ordnen",
+         "Text ausformulieren"
+        ],
+        "explanation": "Hier sammelst du zuerst offen und legst dich dann fest. Geschrieben wird zum Schluss."
+       },
+       {
+        "type": "fillgap",
+        "text": "Bei der steigenden Reihenfolge steht das ___ Argument am Ende des Hauptteils.",
+        "chips": [
+         "kürzeste",
+         "stärkste",
+         "erste"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "recap",
+        "points": [
+         "These: klare Antwort auf die Streitfrage",
+         "Erst sammeln, dann bewerten",
+         "Gleiches zusammenfassen",
+         "Das stärkste Argument zuletzt"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "u2l3",
+      "title": "Die Erörterung schreiben",
+      "topic": "eroerterung",
+      "cards": [
+       {
+        "type": "predict",
+        "question": "Ein Text beginnt so: „Erstens entsteht weniger Müll.“ Was fehlt wohl davor?",
+        "options": [
+         "Eine Einleitung zum Thema",
+         "Der Schluss",
+         "Gar nichts"
+        ],
+        "answer": 0,
+        "reveal": "Ohne Einleitung weiß niemand, um welche Frage es geht."
+       },
+       {
+        "type": "idea",
+        "text": "Eine Erörterung steht auf drei Teilen: Einleitung, Hauptteil mit mehreren Argumenten und Schluss.",
+        "visual": "eroerterung-aufbau"
+       },
+       {
+        "type": "idea",
+        "text": "Die Einleitung weckt Interesse, etwa mit einer Beobachtung, und führt zur Streitfrage.",
+        "icon": "🚪"
+       },
+       {
+        "type": "example",
+        "text": "„Nach dem letzten Sommerfest quollen die Mülltonnen über. Da stellt sich die Frage, ob der Verein künftig Mehrweggeschirr nutzen sollte.“"
+       },
+       {
+        "type": "quiz",
+        "question": "Welcher Satz eignet sich als Einstieg zur Frage nach einer Sitzbank an der Haltestelle?",
+        "options": [
+         "„Wer morgens auf den Bus wartet, sieht oft Menschen an der Mauer lehnen.“",
+         "„Hiermit beginne ich meine Einleitung.“",
+         "„Wie gesagt, die Bank muss her.“",
+         "„Zum Schluss lässt sich sagen: Bänke sind gut.“"
+        ],
+        "answer": 0,
+        "explanation": "Eine Beobachtung führt zum Thema. „Wie gesagt“ und „zum Schluss“ passen nicht an den Anfang."
+       },
+       {
+        "type": "idea",
+        "text": "Überleitungen zeigen, wie Sätze zusammenhängen: außerdem (noch ein Punkt), allerdings (Einwand), deshalb (Folge).",
+        "icon": "🌉"
+       },
+       {
+        "type": "classify",
+        "prompt": "Was leistet das Wort?",
+        "buckets": [
+         "fügt hinzu",
+         "schränkt ein",
+         "zieht eine Folge"
+        ],
+        "items": [
+         {
+          "text": "außerdem",
+          "bucket": 0
+         },
+         {
+          "text": "allerdings",
+          "bucket": 1
+         },
+         {
+          "text": "deshalb",
+          "bucket": 2
+         },
+         {
+          "text": "darüber hinaus",
+          "bucket": 0
+         },
+         {
+          "text": "jedoch",
+          "bucket": 1
+         },
+         {
+          "text": "folglich",
+          "bucket": 2
+         }
+        ],
+        "explanation": "Wähle die Überleitung nach dem Zusammenhang, nicht nur zur Abwechslung."
+       },
+       {
+        "type": "fillgap",
+        "text": "„Mehrweggeschirr spart Müll. ___ muss jemand spülen.“",
+        "chips": [
+         "Deshalb",
+         "Allerdings",
+         "Außerdem"
+        ],
+        "answer": 1
+       },
+       {
+        "type": "idea",
+        "text": "Im Hauptteil bekommt jedes Argument einen eigenen Absatz mit Behauptung, Grund und Beleg.",
+        "icon": "🧱"
+       },
+       {
+        "type": "binary",
+        "question": "Soll ein Absatz drei Argumente auf einmal enthalten?",
+        "options": [
+         "Ja, das wirkt dicht",
+         "Nein, ein Argument je Absatz"
+        ],
+        "answer": 1,
+        "explanation": "Ein Absatz, ein Gedanke. So bleibt Platz für Grund und Beleg."
+       },
+       {
+        "type": "idea",
+        "text": "Der Schluss fasst dein Ergebnis knapp zusammen und nimmt Stellung. Ein Ausblick ist möglich, neue Argumente gehören nicht hinein.",
+        "icon": "🏁"
+       },
+       {
+        "type": "quiz",
+        "question": "Welcher Satz passt in den Schluss?",
+        "options": [
+         "„Insgesamt überwiegen für mich die Vorteile, deshalb sollte der Verein es ausprobieren.“",
+         "„Ein neuer Punkt ist übrigens der Lärm beim Spülen.“",
+         "„Kommen wir nun zum ersten Argument.“",
+         "„Worum es geht, erkläre ich später.“"
+        ],
+        "answer": 0,
+        "explanation": "Er wägt ab und nimmt Stellung. Die anderen Sätze eröffnen etwas Neues."
+       },
+       {
+        "type": "sort",
+        "prompt": "Bring die Sätze einer Mini-Erörterung in die richtige Reihenfolge.",
+        "items": [
+         "Nach dem Sommerfest quollen die Tonnen über: Brauchen wir Mehrweggeschirr?",
+         "Zunächst sind feste Teller beim Essen stabiler.",
+         "Noch wichtiger ist, dass dadurch viel weniger Müll anfällt.",
+         "Insgesamt spricht daher mehr für Mehrweggeschirr."
+        ],
+        "explanation": "Einleitung, erstes Argument, stärkeres Argument, Schluss. „Zunächst“, „noch wichtiger“ und „insgesamt“ zeigen den Weg."
+       },
+       {
+        "type": "steps",
+        "intro": "Verbinde zwei Gedanken zum Garten hinter dem Haus.",
+        "steps": [
+         {
+          "prompt": "„Ein Gemüsebeet ist schön. ___ macht es auch Arbeit.“",
+          "options": [
+           "Allerdings",
+           "Folglich",
+           "Zum Beispiel"
+          ],
+          "answer": 0,
+          "explanation": "Der zweite Satz schränkt das Lob ein."
+         },
+         {
+          "prompt": "„Alle helfen mit. ___ bleibt für jeden nur wenig zu tun.“",
+          "options": [
+           "Trotzdem",
+           "Deshalb",
+           "Dagegen"
+          ],
+          "answer": 1,
+          "explanation": "Wenig Arbeit ist die Folge der Mithilfe."
+         }
+        ]
+       },
+       {
+        "type": "recap",
+        "points": [
+         "Einleitung führt zur Streitfrage",
+         "Ein Argument je Absatz",
+         "Überleitungen zeigen den Zusammenhang",
+         "Schluss: Ergebnis und Stellung, nichts Neues"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "flashcards": [
+  {
+   "id": "de-c1",
+   "topic": "argument",
+   "type": "cloze",
+   "cloze": "Ein vollständiges Argument besteht aus Behauptung, {{Grund}} und Beleg."
+  },
+  {
+   "id": "de-c2",
+   "topic": "argument",
+   "type": "cloze",
+   "cloze": "Die {{Behauptung}} sagt, was deiner Meinung nach stimmt oder passieren soll."
+  },
+  {
+   "id": "de-c3",
+   "topic": "argument",
+   "type": "cloze",
+   "cloze": "Ein {{Beleg}} stützt den Grund mit etwas Prüfbarem, etwa einem Beispiel, einer Zahl oder einer Quelle."
+  },
+  {
+   "id": "de-c4",
+   "topic": "argument",
+   "type": "classic",
+   "front": "Woran erkennst du einen guten Beleg?",
+   "back": "Er passt genau zum Grund, lässt sich nachprüfen und seine Herkunft ist bekannt."
+  },
+  {
+   "id": "de-c5",
+   "topic": "argument",
+   "type": "classic",
+   "front": "Warum ist „Das weiß doch jeder“ ein schwacher Beleg?",
+   "back": "Es nennt weder Beispiel noch Quelle. Niemand kann es prüfen."
+  },
+  {
+   "id": "de-c6",
+   "topic": "argument",
+   "type": "cloze",
+   "cloze": "Wer so tut, als gäbe es nur zwei Möglichkeiten, obwohl es mehr gibt, baut ein falsches {{Entweder-oder}}."
+  },
+  {
+   "id": "de-c7",
+   "topic": "argument",
+   "type": "cloze",
+   "cloze": "Beim Angriff auf die {{Person}} wird der Mensch schlechtgemacht, statt sein Argument zu prüfen."
+  },
+  {
+   "id": "de-c8",
+   "topic": "argument",
+   "type": "classic",
+   "front": "Was heißt „Einzelfall als Regel“?",
+   "back": "Aus einem einzigen Erlebnis wird eine allgemeine Aussage mit „immer“, „nie“ oder „alle“."
+  },
+  {
+   "id": "de-c9",
+   "topic": "argument",
+   "type": "cloze",
+   "cloze": "Begründet man eine Behauptung nur mit sich selbst, ist das ein {{Kreisschluss}}.",
+   "hint": "Man dreht sich …"
+  },
+  {
+   "id": "de-c10",
+   "topic": "argument",
+   "type": "classic",
+   "front": "Ist eine Behauptung falsch, wenn ihre Begründung einen Denkfehler hat?",
+   "back": "Nicht unbedingt. Nur diese Begründung trägt nicht."
+  },
+  {
+   "id": "de-c11",
+   "topic": "diskutieren",
+   "type": "classic",
+   "front": "Was gehört zum aktiven Zuhören?",
+   "back": "Ausreden lassen, zum Sprecher schauen, nachfragen und das Gehörte in eigenen Worten wiedergeben."
+  },
+  {
+   "id": "de-c12",
+   "topic": "diskutieren",
+   "type": "cloze",
+   "cloze": "Fragen, die man nicht nur mit Ja oder Nein beantwortet, heißen {{offene}} Fragen."
+  },
+  {
+   "id": "de-c13",
+   "topic": "diskutieren",
+   "type": "classic",
+   "front": "Wozu gibst du das Gehörte in eigenen Worten wieder?",
+   "back": "Um zu prüfen, ob du richtig verstanden hast, und Missverständnisse früh zu klären."
+  },
+  {
+   "id": "de-c14",
+   "topic": "diskutieren",
+   "type": "cloze",
+   "cloze": "Gibst du der anderen Seite in einem Punkt recht, machst du ein {{Zugeständnis}}."
+  },
+  {
+   "id": "de-c15",
+   "topic": "diskutieren",
+   "type": "classic",
+   "front": "Wie widersprichst du fair?",
+   "back": "Den Punkt nennen, sagen, dass du ihn anders siehst, und begründen. Bei der Sache bleiben."
+  },
+  {
+   "id": "de-c16",
+   "topic": "diskutieren",
+   "type": "cloze",
+   "cloze": "Zu einem Zugeständnis passt: „Du hast recht, {{aber}} …“",
+   "back": "Auch möglich: doch.",
+   "hint": "Ein kleines Wort"
+  },
+  {
+   "id": "de-c17",
+   "topic": "diskutieren",
+   "type": "classic",
+   "front": "Welche drei Teile hat eine kurze Rede?",
+   "back": "Standpunkt, Begründung und Schlussfolgerung."
+  },
+  {
+   "id": "de-c18",
+   "topic": "diskutieren",
+   "type": "cloze",
+   "cloze": "Aus deinen Gründen ziehst du am Ende einen {{Schluss}}."
+  },
+  {
+   "id": "de-c19",
+   "topic": "eroerterung",
+   "type": "cloze",
+   "cloze": "Die {{These}} ist deine klare Antwort auf die Streitfrage."
+  },
+  {
+   "id": "de-c20",
+   "topic": "eroerterung",
+   "type": "cloze",
+   "cloze": "Das Aufschreiben aller Ideen in Stichworten vor dem Schreiben heißt {{Stoffsammlung}}."
+  },
+  {
+   "id": "de-c21",
+   "topic": "eroerterung",
+   "type": "classic",
+   "front": "Wie ordnest du Argumente in steigender Reihenfolge?",
+   "back": "Mit einem soliden beginnen und das stärkste ans Ende des Hauptteils setzen."
+  },
+  {
+   "id": "de-c22",
+   "topic": "eroerterung",
+   "type": "classic",
+   "front": "Was leistet die Einleitung?",
+   "back": "Sie weckt Interesse und führt zur Streitfrage."
+  },
+  {
+   "id": "de-c23",
+   "topic": "eroerterung",
+   "type": "cloze",
+   "cloze": "Die drei großen Teile der Erörterung sind Einleitung, {{Hauptteil}} und Schluss."
+  },
+  {
+   "id": "de-c24",
+   "topic": "eroerterung",
+   "type": "cloze",
+   "cloze": "„Außerdem“ fügt etwas hinzu, „{{allerdings}}“ schränkt ein.",
+   "hint": "Beginnt mit „all“"
+  },
+  {
+   "id": "de-c25",
+   "topic": "eroerterung",
+   "type": "classic",
+   "front": "Was gehört in den Schluss und was nicht?",
+   "back": "Hinein: Ergebnis und eigene Stellung, eventuell ein Ausblick. Nicht hinein: neue Argumente."
+  },
+  {
+   "id": "de-c26",
+   "topic": "eroerterung",
+   "type": "classic",
+   "front": "Was ist eine Überleitung?",
+   "back": "Ein Wort oder Satz, der zeigt, wie ein Gedanke mit dem nächsten zusammenhängt."
+  }
+ ],
+ "quiz": [
+  {
+   "id": "de-q1",
+   "topic": "argument",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "„Der Hof sollte mehr Fahrradständer bekommen, denn die vorhandenen reichen nicht.“ Was ist hier der Grund?",
+   "options": [
+    "Die vorhandenen reichen nicht",
+    "Der Hof sollte mehr Fahrradständer bekommen",
+    "Das Wort „Hof“",
+    "Es gibt keinen Grund"
+   ],
+   "answer": 0,
+   "explanation": "Der Grund folgt auf „denn“ und erklärt, warum mehr Ständer nötig sind. Der erste Teilsatz ist die Behauptung."
+  },
+  {
+   "id": "de-q2",
+   "topic": "argument",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Grund: „Viele warten lange auf einen Platz am Tischkicker.“ Welcher Beleg stützt das am besten? (Die Zahlen sind für die Übung erfunden.)",
+   "options": [
+    "An drei Nachmittagen standen jeweils mindestens sieben Leute an.",
+    "Tischkicker machen Spaß.",
+    "Ich habe einmal kurz warten müssen.",
+    "Der Kicker hat rote und blaue Figuren."
+   ],
+   "answer": 0,
+   "explanation": "Die Zählung an mehreren Tagen ist prüfbar und passt zum Grund. Spaß und Farben sagen nichts über Wartezeiten, ein einzelnes kurzes Warten ist zu wenig."
+  },
+  {
+   "id": "de-q3",
+   "topic": "argument",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "„Du hast doch selbst ein unordentliches Zimmer, also ist dein Putzplan Quatsch.“ Welcher Fehler ist das?",
+   "options": [
+    "Angriff auf die Person",
+    "Falsches Entweder-oder",
+    "Einzelfall als Regel",
+    "Gar keiner"
+   ],
+   "answer": 0,
+   "explanation": "Der Plan wird nicht geprüft. Stattdessen wird die Person angegriffen."
+  },
+  {
+   "id": "de-q4",
+   "topic": "argument",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "In welchem Satz steckt ein falsches Entweder-oder?",
+   "options": [
+    "„Entweder wir fahren ans Meer, oder die Ferien sind verloren.“",
+    "„Ich komme mit dem Rad oder mit dem Bus, beides geht.“",
+    "„Eine ganze Zahl ist entweder gerade oder ungerade.“",
+    "„Du kannst Tee haben, Saft, Wasser oder nichts.“"
+   ],
+   "answer": 0,
+   "explanation": "Die Ferien können auch anders schön werden. Bei geraden und ungeraden Zahlen gibt es wirklich nur zwei Fälle."
+  },
+  {
+   "id": "de-q5",
+   "topic": "argument",
+   "type": "selfcheck",
+   "difficulty": 2,
+   "question": "Baue ein vollständiges Argument zu: „Im Treppenhaus sollte ein Regal zum Büchertauschen stehen.“",
+   "answer": "Beispiel: Behauptung: Ein Tauschregal wäre gut. Grund: Gelesene Bücher finden so neue Leser. Beleg: In einem anderen Tauschregal waren nach einer Woche fünf von zehn Büchern mitgenommen (Zahl erfunden).",
+   "explanation": "Prüfe: Steht die Behauptung da? Sagt der Grund warum? Ist der Beleg nachprüfbar und passt er zum Grund?",
+   "tips": [
+    "Beginne den Grund mit „weil“."
+   ]
+  },
+  {
+   "id": "de-q6",
+   "topic": "argument",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "„Mein Nachbar hat eine Katze, die Möbel zerkratzt. Katzen ruinieren jede Wohnung.“ Nenne den Fehler und eine faire Rückfrage.",
+   "answer": "Einzelfall als Regel. Rückfrage etwa: „Kennst du noch andere Katzen? Ist das bei ihnen auch so?“",
+   "explanation": "Aus einer Katze wird eine Aussage über alle („jede Wohnung“). Eine gute Rückfrage sucht nach weiteren Fällen, ohne die Person anzugreifen."
+  },
+  {
+   "id": "de-q7",
+   "topic": "diskutieren",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Welche Frage ist offen?",
+   "options": [
+    "„Was würde dir die Sache leichter machen?“",
+    "„Bist du dafür?“",
+    "„Hast du Zeit?“",
+    "„Kommst du mit?“"
+   ],
+   "answer": 0,
+   "explanation": "Nur auf die erste Frage kann man nicht sinnvoll mit Ja oder Nein antworten."
+  },
+  {
+   "id": "de-q8",
+   "topic": "diskutieren",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Welcher Satz ist ein Zugeständnis mit eigener Haltung?",
+   "options": [
+    "„Der Weg ist zwar weiter, aber dafür sicherer.“",
+    "„Der Weg ist sicherer, Punkt.“",
+    "„Mach, was du willst.“",
+    "„Du hast in allem recht, ich gebe auf.“"
+   ],
+   "answer": 0,
+   "explanation": "„Zwar … aber“ gibt in einem Punkt recht und hält trotzdem an der Meinung fest. Wer ganz aufgibt, behält keine eigene Haltung."
+  },
+  {
+   "id": "de-q9",
+   "topic": "diskutieren",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Jonas sagt: „Ich bin gegen den Filmabend am Sonntag, weil ich Montag früh raus muss.“ Was ist die beste Wiedergabe?",
+   "options": [
+    "„Dir ist Sonntag wegen des frühen Montags zu spät?“",
+    "„Du magst keine Filme?“",
+    "„Du willst uns den Abend verderben?“",
+    "„Also bist du gegen jeden Filmabend?“"
+   ],
+   "answer": 0,
+   "explanation": "Die erste Wiedergabe nennt genau Jonas’ Einwand und Grund. Die anderen erfinden etwas dazu."
+  },
+  {
+   "id": "de-q10",
+   "topic": "diskutieren",
+   "type": "selfcheck",
+   "difficulty": 2,
+   "question": "Deine Freundin sagt: „Zusammen lernen bringt nichts, wir quatschen nur.“ Du siehst das anders. Antworte fair mit Zugeständnis.",
+   "answer": "Beispiel: „Stimmt, wir schweifen oft ab. Aber wenn wir vorher ein Ziel festlegen, können wir uns gegenseitig abfragen.“",
+   "explanation": "Gut ist die Antwort, wenn sie einen Punkt anerkennt, mit „aber“ oder „trotzdem“ weitergeht, einen Grund oder Vorschlag nennt und niemanden angreift."
+  },
+  {
+   "id": "de-q11",
+   "topic": "diskutieren",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Schreibe eine Mini-Rede in vier Sätzen: Soll die Familie einen Abend pro Woche ohne Bildschirme verbringen?",
+   "answer": "Beispiel: Ich bin dafür. Wir würden mehr miteinander reden. Außerdem käme das Spieleregal wieder zum Einsatz. Deshalb sollten wir es einen Monat lang testen.",
+   "explanation": "Prüfe: erster Satz Standpunkt, Mitte Gründe, letzter Satz Folgerung ohne neuen Grund. Auch eine Gegenmeinung ist richtig, wenn sie so gebaut ist."
+  },
+  {
+   "id": "de-q12",
+   "topic": "eroerterung",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Welcher Satz ist eine These?",
+   "options": [
+    "„Die Gemeinde sollte am See einen Trinkbrunnen bauen.“",
+    "„Am See gibt es einen Steg.“",
+    "„Wo ist der See?“",
+    "„Viele Seen sind tief.“"
+   ],
+   "answer": 0,
+   "explanation": "Die These nimmt zu einer Streitfrage Stellung und kann bestritten werden."
+  },
+  {
+   "id": "de-q13",
+   "topic": "eroerterung",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Du ordnest steigend. Argument X ist sehr stark, Y eher schwach, Z mittel. Welche Folge ist richtig?",
+   "options": [
+    "Y, Z, X",
+    "X, Z, Y",
+    "Z, X, Y",
+    "X, Y, Z"
+   ],
+   "answer": 0,
+   "explanation": "Steigend heißt: vom schwächeren zum stärkeren. Also zuerst Y, dann Z, zuletzt X."
+  },
+  {
+   "id": "de-q14",
+   "topic": "eroerterung",
+   "type": "choice",
+   "difficulty": 2,
+   "question": "Du hast gerade für den Hund argumentiert. Welches Wort leitet zu einem Einwand dagegen über?",
+   "options": [
+    "Allerdings",
+    "Außerdem",
+    "Folglich",
+    "Zum Beispiel"
+   ],
+   "answer": 0,
+   "explanation": "„Allerdings“ schränkt ein und kündigt so den Einwand an. „Außerdem“ fügt einen Punkt hinzu, „folglich“ zieht eine Folge, „zum Beispiel“ veranschaulicht."
+  },
+  {
+   "id": "de-q15",
+   "topic": "eroerterung",
+   "type": "choice",
+   "difficulty": 1,
+   "question": "Was gehört nicht in den Schluss?",
+   "options": [
+    "Ein neues Argument",
+    "Eine knappe Zusammenfassung",
+    "Die eigene Stellungnahme",
+    "Ein kurzer Ausblick"
+   ],
+   "answer": 0,
+   "explanation": "Neue Argumente gehören in den Hauptteil, wo du sie begründen und belegen kannst."
+  },
+  {
+   "id": "de-q16",
+   "topic": "eroerterung",
+   "type": "selfcheck",
+   "difficulty": 3,
+   "question": "Schreibe eine Einleitung in zwei Sätzen zur Frage: Soll unser Wohnblock ein gemeinsames Gemüsebeet anlegen?",
+   "answer": "Beispiel: Hinter unserem Haus liegt ein Rasenstück, das kaum jemand nutzt. Sollten die Bewohner dort gemeinsam ein Gemüsebeet anlegen?",
+   "explanation": "Der erste Satz führt mit einer Beobachtung zum Thema, der zweite nennt die Streitfrage. Argumente kommen erst im Hauptteil.",
+   "tips": [
+    "Starte mit etwas, das man sehen oder erleben kann."
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "id": "de-d1",
+   "topic": "argument",
+   "title": "Ein Argument ausbauen",
+   "difficulty": 1,
+   "question": "Behauptung: „Der Jugendraum braucht bessere Lampen.“ Ergänze einen Grund und einen Beleg.",
+   "steps": [
+    "Frage dich: Warum braucht er bessere Lampen? Schreibe einen Weil-Satz.",
+    "Überlege, was man zählen, messen oder beobachten kann.",
+    "Schreibe den Beleg auf und nenne, woher du ihn hast.",
+    "Prüfe: Passt der Beleg genau zum Grund?"
+   ],
+   "result": "Beispiel: Weil man abends kaum lesen kann. Beleg: Von vier Lampen brennen nur zwei (selbst nachgesehen)."
+  },
+  {
+   "id": "de-d2",
+   "topic": "argument",
+   "title": "Denkfehler reparieren",
+   "difficulty": 2,
+   "question": "Verbessere: „Entweder wir schaffen ein Trampolin an, oder die Kinder sitzen nur noch drinnen.“",
+   "steps": [
+    "Benenne den Denkfehler.",
+    "Sammle mindestens zwei weitere Möglichkeiten, nach draußen zu kommen.",
+    "Formuliere die Behauptung vorsichtiger.",
+    "Füge einen passenden Grund an."
+   ],
+   "result": "Falsches Entweder-oder. Besser: „Ein Trampolin wäre ein möglicher Anreiz, rauszugehen, weil man sich dort auf kleinem Raum bewegen kann.“"
+  },
+  {
+   "id": "de-d3",
+   "topic": "diskutieren",
+   "title": "Gespräch vorbereiten",
+   "difficulty": 2,
+   "question": "Du möchtest, dass deine Familie samstags zusammen auf den Wochenmarkt geht. Bereite das Gespräch vor.",
+   "steps": [
+    "Notiere deinen Standpunkt in einem Satz.",
+    "Schreibe zwei Gründe auf.",
+    "Überlege den wahrscheinlichsten Einwand.",
+    "Formuliere dazu eine offene Nachfrage.",
+    "Antworte mit einem Zugeständnis und schließe mit einem Vorschlag."
+   ],
+   "tips": [
+    "Ein Probelauf ist ein guter Schlussvorschlag."
+   ]
+  },
+  {
+   "id": "de-d4",
+   "topic": "eroerterung",
+   "title": "Stoff sammeln und ordnen",
+   "difficulty": 2,
+   "question": "Streitfrage: „Soll der Sportverein seine Halle auch für einen Spieleabend öffnen?“ Plane den Hauptteil.",
+   "steps": [
+    "Zieh zwei Spalten: dafür und dagegen.",
+    "Notiere je drei Stichworte.",
+    "Lege deine These fest.",
+    "Wähle drei Argumente, die deine These stützen.",
+    "Ordne sie vom schwächsten zum stärksten.",
+    "Notiere einen Einwand und deine Antwort darauf."
+   ]
+  },
+  {
+   "id": "de-d5",
+   "topic": "eroerterung",
+   "title": "Kurze Erörterung schreiben",
+   "difficulty": 3,
+   "question": "Schreibe eine kurze Erörterung zur Frage: „Sollte jede Person im Haushalt einmal pro Woche kochen?“",
+   "steps": [
+    "Schreibe die Einleitung: Beobachtung und Streitfrage.",
+    "Lege deine These fest.",
+    "Schreibe zwei Absätze mit je Behauptung, Grund und Beleg.",
+    "Setze das stärkere Argument an den zweiten Platz.",
+    "Verbinde die Absätze mit Überleitungen.",
+    "Schreibe den Schluss ohne neues Argument.",
+    "Lies laut und prüfe, ob jeder Übergang passt."
+   ],
+   "tips": [
+    "Erfundene Zahlen nur als Beispiel kennzeichnen."
+   ]
+  }
+ ]
+}
