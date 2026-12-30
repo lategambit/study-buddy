@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Mobile-first study app: flashcards, quizzes, grades, reader. Works offline, no account.",
   "license": "MIT",
-  "author": "Linus Aaron Stiegler",
+  "author": "lategambit",
   "engines": {
     "node": ">=22"
   },
